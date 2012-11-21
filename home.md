@@ -4,5 +4,10 @@ Note: This wiki uses Markdown.  For information see http://daringfireball.net/pr
 
 Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format
 
+[Setting up a Development Environment](/dev_environment/)
+
+[Compiling OSG](/osg/)
+
+[About PhoenixPilot](/about/)
 ## Links
 [[_TOC_]]
