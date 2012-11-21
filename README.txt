@@ -3,6 +3,9 @@ This is a git backed wiki that uses gollum on the front end.  Right now we don't
 Installing gollum: 
 https://github.com/github/gollum#readme
 
+Clone the wiki:
+git clone git@github.com:PhoenixPilot/PhoenixWiki.git
+
 Change to the directory where you cloned the wiki and run "gollum"
 
 Open browser and navigate to http://localhost:4567/Home
