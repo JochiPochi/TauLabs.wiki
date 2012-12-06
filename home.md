@@ -1,6 +1,6 @@
 # PhoenixPilot Wiki
 
-[Giving a hand](PhoenixPilot/PhoenixPilot/wiki/Contributing/)
+[Giving a hand](/PhoenixPilot/PhoenixPilot/wiki/Contributing/)
 
 [Compiling OSG](/osg/)
 
