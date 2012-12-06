@@ -1,10 +1,6 @@
 # PhoenixPilot Wiki
 
-Note: This wiki uses Markdown.  For information see http://daringfireball.net/projects/markdown/syntax 
-
-Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format
-
-[Contributing](PhoenixPilot/PhoenixPilot/wiki/Contributing/)
+[Chipping in a hand](PhoenixPilot/PhoenixPilot/wiki/Contributing/)
 
 [Compiling OSG](/osg/)
 
@@ -13,3 +9,6 @@ Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor
 
 ## Links
 [[_TOC_]]
+
+####Note: 
+This wiki uses Markdown. Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format: http://daringfireball.net/projects/markdown/syntax 
