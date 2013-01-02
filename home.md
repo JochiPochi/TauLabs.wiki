@@ -1,10 +1,15 @@
 # PhoenixPilot Wiki
 
+## Developer Documentation ##
+
 [Contributing](Contributing)
+
+[Setting up a Development Environment](Development Environments/)
 
 [Compiling OSG](osg/)
 
 [Modules](Modules/)
+
 
 
 ## Links
