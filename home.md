@@ -1,10 +1,10 @@
 # PhoenixPilot Wiki
 
-[Giving a hand](/PhoenixPilot/PhoenixPilot/wiki/Contributing/)
+[Contributing](Contributing)
 
-[Compiling OSG](/osg/)
+[Compiling OSG](osg/)
 
-[About PhoenixPilot](/about/)
+[Modules](Modules/)
 
 
 ## Links
