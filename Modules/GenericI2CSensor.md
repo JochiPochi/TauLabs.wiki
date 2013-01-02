@@ -18,7 +18,7 @@ If you have selected one of the built-in programs, congratulations, your board s
 
 If you want to provide your own custom program to run on the virtual machine, you need a few more steps.
 
-**NOTE**: There is currently no GUI for making a program and compiling it to the bytecode for the virtual machine.  You will currently need to hand-assemble the bytecode if you really, really want to run your own program.
+**NOTE**: The GUI for making an I2C program and compiling it to the bytecode for the virtual machine has not been updated.  You will currently need to hand-assemble the bytecode if you really, really want to run your own program.
 
 Populate the bytecode in the `I2CVMUserProgram.Program` UAVO field.
 
