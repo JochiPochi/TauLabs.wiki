@@ -2,13 +2,13 @@
 
 ## Developer Documentation ##
 
-[Contributing](Contributing)
+[Contributing](./Contributing)
 
-[Setting up a Development Environment](Development Environments/)
+[Setting up a Development Environment](./Development Environments/)
 
-[Compiling OSG](osg/)
+[Compiling OSG](./osg/)
 
-[Modules](Modules/)
+[Modules](./Modules/)
 
 
 
