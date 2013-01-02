@@ -8,7 +8,7 @@ This is accomplished by running a "program" on an embedded virtual machine insid
 
 ## Using the module ##
 
-First, make sure the module is enabled.  This module may be compiled as an Optional Module and may need to be specifically enabled before it does anything.  See [Optional Modules](README#Optional-Modules).
+First, make sure the module is enabled.  This module may be compiled as an Optional Module and may need to be specifically enabled before it does anything.  See [Optional Modules](Modules#Optional-Modules).
 
 Select the program that you want to run on the virtual machine.  This is set via the `ModuleSettings.I2CVMProgramSelect` field.
 
