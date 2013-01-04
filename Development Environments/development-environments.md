@@ -42,9 +42,9 @@ If you have direct commit to the PhoenixPilot repo, you can clone like this to g
 
 The github workflow for contributing means that most developers will work primarily in their own fork of the source tree.  To see their feature branches, you'll need to add their fork as a "remote" in your git clone.
 
-You can see a list of all github forks of the source tree here on the [Network View](/network/members).
+You can see a list of all github forks of the source tree here on the [Network Members Page](/PhoenixPilot/PhoenixPilot/network/members).
 
-Here are the git commands to add remotes for the most active forks (alphabetical order):
+Here are the git commands to add remotes for the recently active forks (alphabetical order):
 
 	git remote add gh-kubark42 git://github.com/kubark42/PhoenixPilot.git
 	git remote add gh-lilvinz git://github.com/lilvinz/PhoenixPilot.git
