@@ -1,6 +1,5 @@
-This is a work in progress.
+_**This is a work in progress. If you see anything wrong or have extra info feel free to fix or add it.**_
 
-# Windows: Building #
 
 This page describes the procedures for setting up a Windows machine to compile _PhoenixPilot_ firmware and GCS software. This setup is based on the [OpenPilot Windows setup](http://wiki.openpilot.org/display/Doc/Windows%3A+Building+and+Packaging).
 
@@ -29,9 +28,13 @@ Install all the downloaded programs.
 
 ## Setup to build
 
-1. Clone the repository
-1. After downloading the code from the repo you need to copy a few files from the code into Git’s install directory.
+Clone the repository to your computer.
+
+After downloading the code from the repo you need to copy a few files from the code into Git’s install directory.
 
 	<top>\make\winx86\bin\* (all files)  to  C:\Program Files\Git\bin
 	<top>\make\winx86\cmd\* (all files)  to  C:\Program Files\Git\cmd
-1. Edit the copied file C:\Program Files\Git\cmd\sh.cmd to ensure the paths to the installed tools are correct
+
+Edit the copied file **C:\Program Files\Git\cmd\sh.cmd** to ensure the paths to the installed tools are correct.
+
+To enter the build environment, you should be able to type "sh" (without quotes) into command prompt.
