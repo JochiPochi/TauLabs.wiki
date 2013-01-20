@@ -1,5 +1,4 @@
-_**This is a work in progress. If you see anything wrong or have extra info feel free to fix or add it.**_
-
+_**This is a work in progress. If you see anything wrong or have extra info, please to fix or add it.**_
 
 This page describes the procedures for setting up a Windows machine to compile _PhoenixPilot_ firmware and GCS software. This setup is based on the [OpenPilot Windows setup](http://wiki.openpilot.org/display/Doc/Windows%3A+Building+and+Packaging).
 
@@ -7,20 +6,16 @@ This page describes the procedures for setting up a Windows machine to compile _
 
 Download these programs.
 
-Git
-http://git-scm.com/downloads
+Git - http://git-scm.com/downloads
 
-Python 2.7.3
-http://www.python.org/download/releases/2.7.3/
+Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
 
 Qt SDK 4.8 or higher but not greater than 5.0
 (not sure where to download the SDK anymore)
 
-Arm Toolchain
-https://launchpad.net/gcc-arm-embedded/+download
+Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
 
-SDL (not sure if needed)
-http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
+SDL (not sure if needed) - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 
 ## Install Required Programs ##
 
