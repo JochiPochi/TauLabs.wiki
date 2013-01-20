@@ -1,0 +1,37 @@
+This is a work in progress.
+
+# Windows: Building #
+
+This page describes the procedures for setting up a Windows machine to compile _PhoenixPilot_ firmware and GCS software. This setup is based on the [OpenPilot Windows setup](http://wiki.openpilot.org/display/Doc/Windows%3A+Building+and+Packaging).
+
+## Download Required Programs ##
+
+Download these programs.
+
+Git
+http://git-scm.com/downloads
+
+Python 2.7.3
+http://www.python.org/download/releases/2.7.3/
+
+Qt SDK 4.8 or higher but not greater than 5.0
+(not sure where to download the SDK anymore)
+
+Arm Toolchain
+https://launchpad.net/gcc-arm-embedded/+download
+
+SDL (not sure if needed)
+http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
+
+## Install Required Programs ##
+
+Install all the downloaded programs.
+
+## Setup to build
+
+1. Clone the repository
+1. After downloading the code from the repo you need to copy a few files from the code into Git’s install directory.
+
+	<top>\make\winx86\bin\* (all files)  to  C:\Program Files\Git\bin
+	<top>\make\winx86\cmd\* (all files)  to  C:\Program Files\Git\cmd
+1. Edit the copied file C:\Program Files\Git\cmd\sh.cmd to ensure the paths to the installed tools are correct
