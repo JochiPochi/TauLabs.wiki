@@ -4,8 +4,6 @@ This page describes the procedures for setting up a Windows machine to compile _
 
 ## Download Required Programs ##
 
-Download these programs.
-
 Git - http://git-scm.com/downloads
 
 Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
