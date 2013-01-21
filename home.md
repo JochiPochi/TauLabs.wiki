@@ -10,7 +10,7 @@
 
 [Modules](wiki/Modules/)
 
-[Nightly builds]
+[Next builds](http://jenkins.taulabs.org/artifacts/)
 
 ## Links
 [[_TOC_]]
