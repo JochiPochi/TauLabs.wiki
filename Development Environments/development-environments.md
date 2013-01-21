@@ -2,7 +2,7 @@
 
 The following pages provide OS-specific instructions for setting up a development environment:
 * [Linux](linux)
-* [Mac](mac)
+* [Mac OSX](osx)
 * [Windows](windows)
 
 All of these platforms are fully supported and are expected to be viable environments in which to develop and test software for this project.
