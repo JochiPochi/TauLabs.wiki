@@ -14,7 +14,7 @@ Qt SDK 4.8 or higher but not 5.0 - http://www.developer.nokia.com/info/sw.nokia.
 
 Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
 
-SDL (not sure if needed) - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
+SDL - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 
 ## Install Required Programs ##
 
