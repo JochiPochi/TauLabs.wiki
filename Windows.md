@@ -10,7 +10,9 @@ Git - http://git-scm.com/downloads
 
 Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
 
-Qt SDK 4.8 or higher but not 5.0 - http://www.developer.nokia.com/info/sw.nokia.com/id/da8df288-e615-443d-be5c-00c8a72435f8/Qt_SDK.html
+Qt 4.8.1 or higher but not 5.0 - http://qt-project.org/downloads
+
+Qt Creator - http://qt-project.org/downloads
 
 Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
 
