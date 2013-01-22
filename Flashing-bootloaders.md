@@ -42,4 +42,4 @@ This assumes you have already installed the ARM-none-eabi tool chain
 
 * You can now leave gdb with `quit`
 
-You can check that the bootloader was successfully written by unplugging and replugging the USB cable. LED R47 should begin slowly pulsing. This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [rescue the firmware](wiki/flash#rescue).
+You can check that the bootloader was successfully written by unplugging and replugging the USB cable. LED R47 should begin slowly pulsing. This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [rescue the firmware](wiki/Flashing-firmware#rescue).
