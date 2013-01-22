@@ -1,3 +1,7 @@
+The bootloader is what allows you to upgrade your firmware at any time. Before we can install the firmware, we first have to flash the bootloader.
+
+These steps assume you have already gotten a compiled firmware and GCS for your target board. If you have not, please go to www.taulabs.org and request help, as these wiki instructions will need to be updated.
+
 # Windows
 
 * Install the ST-Link Utility from here [stm32_st-link_utility.zip](http://www.st.com/internet/com/SOFTWARE_RESOURCES/TOOL/DEVICE_PROGRAMMER/stm32_st-link_utility.zip)
