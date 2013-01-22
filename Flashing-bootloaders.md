@@ -1,5 +1,3 @@
->! Testing spoilers
-
 # Windows
 
 * Install the ST-Link Utility from here [stm32_st-link_utility.zip](http://www.st.com/internet/com/SOFTWARE_RESOURCES/TOOL/DEVICE_PROGRAMMER/stm32_st-link_utility.zip)
