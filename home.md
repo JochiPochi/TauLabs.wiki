@@ -8,6 +8,8 @@
 
 [Compiling OSG](wiki/osg/)
 
+[Creating a FlyingF3](wiki/Creating-a-FlyingF3-from-scratch/)
+
 [Modules](wiki/Modules/)
 
 [Next builds](http://jenkins.taulabs.org/artifacts/)
