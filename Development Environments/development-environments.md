@@ -17,32 +17,32 @@ The code for this project is stored in github.  There are various ways to get th
 
 You can grab a read-only clone of the source like this:
 
-    git clone git://github.com/PhoenixPilot/PhoenixPilot.git
+    git clone git://github.com/TauLabs/TauLabs.git
 
 ## If you would like to contribute back to the project ##
 
 * [Create an account on github](https://github.com/signup/free).
-* Go to the [PhoenixPilot](https://github.com/PhoenixPilot/PhoenixPilot) github page.
+* Go to the [TauLabs](https://github.com/TauLabs/TauLabs) github page.
 * Follow the github [instructions for forking](https://help.github.com/articles/fork-a-repo) the repository into your account.
-  * Forks the repository
+  * Forkz the repository
   * Shows you how to get a local clone of your fork
   * Adds a remote called `upstream` so you can keep up to date with the main repository
 
 You may also want to take a look at some of the other articles in the [BootCamp series](https://help.github.com/categories/54/articles) at github.
 
-## If you have direct commit access to the PhoenixPilot project ##
+## If you have direct commit access to the TauLabs project ##
 
-**NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for PhoenixPilot, you should skip this section.
+**NOTE**: This section only applies to a few people who are admins of the project.  If you aren't an admin for TauLabs, you should skip this section.
 
-If you have direct commit to the PhoenixPilot repo, you can clone like this to get a read-write copy:
+If you have direct commit to the TauLabs repo, you can clone like this to get a read-write copy:
 
-	git clone git@github.com:PhoenixPilot/PhoenixPilot.git
+	git clone git@github.TauLabs/TauLabs.git
 
 # Adding git remotes for other developers #
 
 The github workflow for contributing means that most developers will work primarily in their own fork of the source tree.  To see their feature branches, you'll need to add their fork as a "remote" in your git clone.
 
-You can see a list of all github forks of the source tree here on the [Network Members Page](/PhoenixPilot/PhoenixPilot/network/members).
+You can see a list of all github forks of the source tree here on the [Network Members Page](/TauLabs/TauLabs/network/members).
 
 Here are the git commands to add remotes for the recently active forks (alphabetical order):
 
@@ -58,6 +58,6 @@ You can update all of your remotes like this:
 
 You can create a branch from one of these remotes like this:
 
-    git checkout -tb myfeaturebranch gh-peabody/somebranch
+    git checkout -tb myfeaturebranch gh-peabody124/somebranch
 
-**NOTE**: Some of the admins of the project work directly within the PhoenixPilot repository.  You will find their feature branches in the `upstream` remote named like `<username>/somefeature`.
+**NOTE**: Some of the admins of the project work directly within the TauLabs repository.  You will find their feature branches in the `upstream` remote named like `<username>/somefeature`.
