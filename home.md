@@ -14,8 +14,5 @@
 
 [Next builds](http://jenkins.taulabs.org/artifacts/)
 
-## Links
-[[_TOC_]]
-
 ####Note: 
 This wiki uses Markdown. Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format: http://daringfireball.net/projects/markdown/syntax 
