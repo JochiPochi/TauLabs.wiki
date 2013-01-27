@@ -24,9 +24,11 @@ You can grab a read-only clone of the source like this:
 * [Create an account on github](https://github.com/signup/free).
 * Go to the [TauLabs](https://github.com/TauLabs/TauLabs) github page.
 * Follow the github [instructions for forking](https://help.github.com/articles/fork-a-repo) the repository into your account.
-  * Forkz the repository
+  * Forks the repository
   * Shows you how to get a local clone of your fork
   * Adds a remote called `upstream` so you can keep up to date with the main repository
+  
+Code submissions are made easy by github's interface. Github encourages forks, so the process is easy and straightforward. If necessary, first make a new github account, and then click the "Fork" button in the top right corner. A new fork of TauLabs will be generated in your user account.
 
 You may also want to take a look at some of the other articles in the [BootCamp series](https://help.github.com/categories/54/articles) at github.
 
@@ -60,3 +62,7 @@ You can create a branch from one of these remotes like this:
     git checkout -tb myfeaturebranch gh-peabody124/somebranch
 
 **NOTE**: Some of the admins of the project work directly within the TauLabs repository.  You will find their feature branches in the `upstream` remote named like `<username>/somefeature`.
+
+# Submitting Code To TauLabs #
+
+Found a bug?  Want to add a new feature?  Please read over the [Contributing Page](Contributing) for some helpful advice before you start coding.
