@@ -1,6 +1,6 @@
 _**This is a work in progress. If you see anything wrong or have extra info, please fix or add it.**_
 
-This page describes the procedures for setting up a OSX machine to compile _PhoenixPilot_ firmware and GCS software. This setup is based on the [OpenPilot OSX setup]http://wiki.openpilot.org/display/Doc/OS+X%3A+Building+and+Packaging).
+This page describes the procedures for setting up a OSX machine to compile _TauLabs_ firmware and GCS software. This setup is based on the [OpenPilot OSX setup]http://wiki.openpilot.org/display/Doc/OS+X%3A+Building+and+Packaging).
 
 ## Get Home Brew ##
 

@@ -1,6 +1,6 @@
 # Linux: Building and Packaging #
 
-This page describes the procedures for setting up a Linux machine to compile _PhoenixPilot_ software (GCS, firmware and complete packages).
+This page describes the procedures for setting up a Linux machine to compile _TauLabs_ software (GCS, firmware and complete packages).
 
 ## Prerequisites ##
 
@@ -42,13 +42,13 @@ Learn more about git on its [official website](http://git-scm.com/), the [Git Co
 
 Initial clone:
 
-	git clone git://github.com/PhoenixPilot/PhoenixPilot.git
+	git clone git://github.com/TauLabs/TauLabs.git
 
-Change current directory to ~/code/PhoenixPilot:
+Change current directory to ~/code/TauLabs:
 
-	cd ~/code/PhoenixPilot
+	cd ~/code/TauLabs
 
-From here this tutorial will assume that your current working directory is `~/code/PhoenixPilot`.
+From here this tutorial will assume that your current working directory is `~/code/TauLabs`.
 
 To pull the latest changes:
 
@@ -75,11 +75,11 @@ The steps in this section:
 Installing these tools only within your workspace (rather than for the entire system) is a design goal.  This provides two main features:
 
 * The tools in your workspace can evolve separately from the versions required by your distribution.
-* Installing tools for PhoenixPilot does not destabilize any of the other tools already installed on your PC.
+* Installing tools for TauLabs does not destabilize any of the other tools already installed on your PC.
 
 ### Installing the QT build tools ###
 
-The QT tools are a required component for compiling and running the PhoenixPilot software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
+The QT tools are a required component for compiling and running the TauLabs software.  The Makefile will automatically download and install the required version by running this command from the top of your workspace:
 
 	make qt_sdk_install
 
@@ -111,7 +111,7 @@ The GCS software depends on libudev so you'll need to install the development ve
 
 **This step is only required if you plan to build new firmware for one of the flight controllers or modems**. It might also come in handy if you want to test any modifications made to code shared between the GCS and the boards.
 
-In order to produce binaries for the embedded ARM core in the STM32 SoC that is on the flight controller boards, you'll need a cross-compiler. We'll download and install a prebuilt cross-compiler into the "tools" directory of our OpenPilot workspace.
+In order to produce binaries for the embedded ARM core in the STM32 SoC that is on the flight controller boards, you'll need a cross-compiler. We'll download and install a prebuilt cross-compiler into the "tools" directory of our development workspace.
 
 Install ARM tools:
 
@@ -119,7 +119,7 @@ Install ARM tools:
 
 ## Android GCS Tools ##
 
-**This step is only required if you plan to build the OpenPilot Android GCS app.**
+**This step is only required if you plan to build the TauLabs Android GCS app.**
 
 First, we need to install a java compiler and ant build tool.  We use the default for your distribution:
 

@@ -4,7 +4,7 @@ Installing gollum:
 https://github.com/github/gollum#readme
 
 Clone the wiki:
-git clone git@github.com:PhoenixPilot/PhoenixWiki.git
+git clone git@github.com:TauLabs/TauLabs.wiki.git
 
 Change to the directory where you cloned the wiki and run "gollum"
 

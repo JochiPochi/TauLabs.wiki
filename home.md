@@ -1,4 +1,4 @@
-# PhoenixPilot Wiki
+# TauLabs Wiki
 
 ## Developer Documentation ##
 

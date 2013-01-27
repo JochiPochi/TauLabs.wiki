@@ -1,6 +1,6 @@
 _**This is a work in progress. If you see anything wrong or have extra info, please fix or add it.**_
 
-This page describes the procedures for setting up a Windows machine to compile _PhoenixPilot_ firmware and GCS software. This setup is based on the [OpenPilot Windows setup](http://wiki.openpilot.org/display/Doc/Windows%3A+Building+and+Packaging).
+This page describes the procedures for setting up a Windows machine to compile _TauLabs_ firmware and GCS software. This setup is based on the [OpenPilot Windows setup](http://wiki.openpilot.org/display/Doc/Windows%3A+Building+and+Packaging).
 
 ## Download Required Programs ##
 
