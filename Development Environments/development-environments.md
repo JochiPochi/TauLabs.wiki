@@ -47,7 +47,7 @@ You can see a list of all github forks of the source tree here on the [Network M
 Here are the git commands to add remotes for the recently active forks (alphabetical order):
 
 	git remote add gh-lilvinz git://github.com/lilvinz/TauLabs.git
-	git remote add gh-peabody124 git://github.com/peabody124/PhoenixPilot.git
+	git remote add gh-peabody124 git://github.com/peabody124/TauLabs.git
 	git remote add gh-ptdreamer git://github.com/PTDreamer/PhoenixPilot.git
 	git remote add gh-stac git://github.com/solidgoldbomb/TauLabs.git
 
