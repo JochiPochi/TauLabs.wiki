@@ -1,5 +1,4 @@
-* [[Development-Environments]]
-* [[Contributing]] 
+* [Development Environments](Development-Environments)
 * [[Linux]] 
 * [[OSX]] 
 * [[Windows]] 
