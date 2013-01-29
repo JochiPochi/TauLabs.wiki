@@ -12,3 +12,12 @@ Admins can ask Jenkins to perform various tasks by using the following commands:
 * `test this please`
   * This triggers Jenkins to build and retest this pull request against the latest `next` branch.
 
+# Triggering manual builds using Jekins UI #
+
+User owning a jenkins account can login to the jenkins UI and trigger a manual build.
+
+To do this, the following steps have to be performed:
+* Login using your jenkins username and password at jenkins.taulabs.org:8080
+* Go to the respective build job you want to manually trigger
+* Hit the "Build now" button (text may be localized according to your browser language settings)
+* If the build is a parametrized build, enter the git ref you want to build into the text box
