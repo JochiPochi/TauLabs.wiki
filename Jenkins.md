@@ -1,4 +1,4 @@
-Tau Labs uses a [Jenkins](http://jenkins.taulabs.org/) server to provide [Continuous Integration](http://en.wikipedia.org/wiki/Continuous_integration)(CI) services for the project.
+Tau Labs uses a [Jenkins](http://jenkins.taulabs.org:8080/) server to provide [Continuous Integration](http://en.wikipedia.org/wiki/Continuous_integration)(CI) services for the project.
 
 # Interacting with Jenkins via GitHub pull requests #
 
