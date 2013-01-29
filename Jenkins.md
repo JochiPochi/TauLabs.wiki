@@ -14,7 +14,7 @@ Admins can ask Jenkins to perform various tasks by using the following commands:
 
 # Triggering manual builds using Jekins UI #
 
-User owning a jenkins account can login to the jenkins UI and trigger a manual build.
+Users owning a jenkins account can login to the jenkins UI and trigger a manual build.
 
 To do this, the following steps have to be performed:
 * Login using your jenkins username and password at [Jenkins](http://jenkins.taulabs.org:8080/)
