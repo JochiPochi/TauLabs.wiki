@@ -97,6 +97,10 @@ Install development libraries and tools:
 
 This may give a warning that there is no phonon backend, which can be ignored.
 
+Mind needs libusb 1.0.0 instead of libusb 0.1
+
+	sudo apt-get install libusb-1.0-0-dev
+
 The GCS software also depends on the Simple DirectMedia Layer (SDL) so you'll need to install the development versions of that set of libraries in order to build the GCS.
 
 	sudo apt-get install libsdl1.2-dev
@@ -111,7 +115,11 @@ The GCS software depends on libudev so you'll need to install the development ve
 
 ## builing GCS ##
 
-you can do `make all` or run `make` to get a list of possible targets to build.
+you can do `make gcs` or run `make` to get a list of possible targets to build.
+also `make all` will produce almost everything you ever need (or may not need)
+
+running: `build/ground/gcs/bin/taulabsgcs`
+
 
 ## ARM Cross-Compiler Toolchain ##
 
