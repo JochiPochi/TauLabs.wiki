@@ -89,11 +89,13 @@ This will download the large QT installer, and will run it with all of the right
 
 ### Installing Extra Dependencies Required by the GCS ###
 
-#### Ubuntu 12.04 (Lucid) Installation ####
+#### Ubuntu 12.04 (Lucid) (and also Mint 12) Installation ####
 
 Install development libraries and tools:
 
 	sudo apt-get install qt4-dev-tools libglib2.0-dev libSM-dev libxrender-dev libfontconfig1-dev libxext-dev libusb-dev libphonon-dev
+
+This may give a warning that there is no phonon backend, which can be ignored.
 
 The GCS software also depends on the Simple DirectMedia Layer (SDL) so you'll need to install the development versions of that set of libraries in order to build the GCS.
 
@@ -106,6 +108,10 @@ The GCS also depends on JPEG libraries to render the tiles in the map widget.
 The GCS software depends on libudev so you'll need to install the development version of this library to pick up the header files.
 
 	sudo apt-get install libudev-dev
+
+## builing GCS ##
+
+you can do `make all` or run `make` to get a list of possible targets to build.
 
 ## ARM Cross-Compiler Toolchain ##
 
