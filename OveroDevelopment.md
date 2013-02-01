@@ -1,0 +1,180 @@
+# Setting up Overo Development
+
+This page contains notes on getting an overo system up and running and using the spi_server to communicate with revo.
+
+## Build Environment Setup
+The build environment for the OpenPilot DataLogger is based on the Yocto embedded Linux build system.
+
+Get the metadata for yocto and the op-datalogger build
+
+    mkdir ~/yocto
+    cd ~/yocto
+    git clone git://git.yoctoproject.org/poky.git
+    cd poky   # make sure the clone is done inside the "poky" directory
+    git clone gitolite@git.openpilot.org:meta-op-datalogger
+    source ./oe-init-build-env
+
+You should end up in ~/yocto/poky/build at this point.
+
+Set up to build for the op-datalogger platform:
+
+    vi conf/bblayers.conf
+    # Add the full path of the meta-op-datalogger layer into the BBLAYERS list
+    # e.g     /home/ssheldon/yocto/poky/meta-op-datalogger \
+    # Note the "\" at the end of the line for continuation
+     
+    vi conf/local.conf
+    # Set MACHINE = "op-datalogger" at the end of the MACHINE =? list
+    # Change to EXTRA_IMAGE_FEATURES = "debug-tweaks tools-debug"
+
+OPTIONAL setup to speed up builds and have a shared cache for your downloads and your package build output:
+
+    vi conf/local.conf
+    # You may also want to set these variables:
+    #    BB_NUMBER_THREADS
+    #    PARALLEL_MAKE
+    # to speed things up for your machine.
+    
+    # Shared caches
+    # Set DL_DIR ?= "/home/<userid>/yocto/downloads"
+    # Set SSTATE_DIR ?= "/home/<userid>/yocto/sstate-cache"
+
+## Prepare an SD card (one-time setup)
+Plug your SD card into your PC.  If there were any preexisting partitions or filesystems on the SD card, they will have automounted.  You'll need to unmount them so we can wipe and repartition the SD card.
+
+    umount /dev/mmcblk0p1
+    umount /dev/mmcblk0p2
+    ...
+
+Wipe the existing partition table
+
+    sudo dd if=/dev/zero of=/dev/mmcblk0 bs=1024 count=1024
+    sudo parted -s -a minimal /dev/mmcblk0 -- mklabel msdos
+    sudo parted -s -a minimal /dev/mmcblk0 -- mkpart primary fat32 128s 131071s
+    sudo parted -s -a minimal /dev/mmcblk0 -- set 1 boot on
+    sudo parted -s -a minimal /dev/mmcblk0 -- mkpart primary ext3 131072s -1s
+
+Create filesystems on the newly partitioned disk
+
+    sudo mkfs.vfat -F 32 /dev/mmcblk0p1 -n boot
+    sudo mke2fs -j -L rootfs /dev/mmcblk0p2
+
+**IMPORTANT: Eject and reinsert the SD card**
+
+## Build the images
+Start the build:
+
+    time bitbake core-image-minimal
+
+This will take a long time the first time but will be quicker on subsequent rebuilds.
+
+## Write the images to the SD card
+Output images are in:
+
+    ./tmp/deploy/images
+
+Insert your SD card.  The Boot Partition should be automatically mounted in /media/boot.  The Root Filesystem partition should be automatically mounted in /media/rootfs.
+
+## Write Boot Partition: SPL, U-Boot and Linux Kernel
+**NOTE: MLO must be the very first thing copied to the boot partition.**
+
+    cp ./tmp/deploy/images/MLO-op-datalogger /media/boot/MLO
+    cp ./tmp/deploy/images/u-boot-op-datalogger.img /media/boot/u-boot.img
+    cp ./tmp/deploy/images/uImage-op-datalogger.bin /media/boot/uImage
+
+Unmount the boot partition
+
+    umount /media/boot
+
+## Write Root Filesystem contents
+**NOTE: This will entirely overwrite the contents of the Root Filesystem on your SD card.  Any files you have created or modified will be deleted and will not be recoverable.**
+
+    sudo rm -rf /media/rootfs/*
+    sudo tar xaf ./tmp/deploy/images/core-image-minimal-op-datalogger.tar.bz2 -C /media/rootfs/ 
+    sudo tar xaf ./tmp/deploy/images/modules-3.4.0-rc5-yocto-preempt_rt-r1.1-op-datalogger.tgz -C /media/rootfs/
+
+Unmount the rootfs partition
+
+    umount /media/rootfs
+
+**NOTE: You must wait until the umount has completed before removing your SD card or the filesystem may be corrupted.**
+
+## Running your image on the Overo board
+
+Power OFF your Overo board.
+
+Remove the SD card from your PC and insert it into the SD slot of your Overo board.
+
+Power ON your Overo board.
+
+You should see serial output on the console port at 115200 N81.
+
+## Some useful customizations to the overo image
+### Enabling WiFi
+To get wifi to work, you need to run these commands manually after booting up (haven't automated this yet):
+
+    # Insert wifi modules
+    insmod /lib/modules/$(uname -r)/kernel/drivers/net/wireless/libertas/libertas.ko
+    insmod /lib/modules/$(uname -r)/kernel/drivers/net/wireless/libertas/libertas_sdio.ko
+
+Customize the /etc/wpa_supplicant.conf file to contain exactly one network so that it associates with that one immediately.  Here are a couple complete examples of working /etc/wpa_supplicant.conf files:
+
+    # Access point using WPA2-PSK authentication
+    ctrl_interface=/var/run/wpa_supplicant
+    eapol_version=1
+    ap_scan=1
+    fast_reauth=1
+    network={
+        ssid="sgb-private-ap"
+        psk="somesecretpassword"
+        priority=6
+    }
+
+
+    # A completely open access point (no security)
+    ctrl_interface=/var/run/wpa_supplicant
+    eapol_version=1
+    ap_scan=1
+    fast_reauth=1
+    network={
+        ssid="MONTE DA POUPA"
+        priority=5
+        key_mgmt=NONE
+    }
+
+Bring up the wifi interface
+
+    ifup wlan0
+
+### Allowing ssh logins for the default root user
+The root user has no password.  By default, the SSH daemon won't allow logins with an empty password.  Edit /etc/ssh/sshd_config and set:
+
+    PermitEmptyPasswords yes
+
+## Using the CaspaVL camera
+Note the direction the cable should be connected (image from here).
+
+
+Manually insert the required modules (not automated yet):
+
+    insmod /lib/modules/$(uname -r)/kernel/drivers/media/video/mt9v032.ko
+    insmod /lib/modules/$(uname -r)/kernel/drivers/media/video/omap3isp/omap3-isp.ko
+
+Testing:
+
+    media-ctl -v -l '"mt9v032 3-005c":0->"OMAP3 ISP CCDC":0[1]'
+    media-ctl -v -l '"OMAP3 ISP CCDC":1->"OMAP3 ISP CCDC output":0[1]'
+    media-ctl -v -f '"mt9v032 3-005c":0 [SGRBG10 752x480]'
+    media-ctl -v -f '"OMAP3 ISP CCDC":1 [SGRBG10 752x480]'
+ 
+
+Recording:
+
+    yavta -p -f SGRBG10 -s 752x480 -n 4 --capture=20 --skip 10 $(media-ctl -e "OMAP3 ISP CCDC output") --file=img-#.bin
+    
+## Using the SPI server
+Generate a log
+
+    spi_server -l 300000 /dev/spidev1.1
+
+Copy the log.dat output to log.opl on your host computer and process it with OPLogConvert.m
