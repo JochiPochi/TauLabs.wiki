@@ -11,7 +11,7 @@ Get the metadata for yocto and the op-datalogger build
     cd ~/yocto
     git clone git://git.yoctoproject.org/poky.git
     cd poky   # make sure the clone is done inside the "poky" directory
-    git clone gitolite@git.openpilot.org:meta-op-datalogger
+    git clone git@github.com:TauLabs/meta-taulabs-datalogger.git
     source ./oe-init-build-env
 
 You should end up in ~/yocto/poky/build at this point.
@@ -20,11 +20,11 @@ Set up to build for the op-datalogger platform:
 
     vi conf/bblayers.conf
     # Add the full path of the meta-op-datalogger layer into the BBLAYERS list
-    # e.g     /home/ssheldon/yocto/poky/meta-op-datalogger \
+    # e.g     /home/ssheldon/yocto/poky/meta-taulabs-datalogger \
     # Note the "\" at the end of the line for continuation
      
     vi conf/local.conf
-    # Set MACHINE = "op-datalogger" at the end of the MACHINE =? list
+    # Set MACHINE = "taulabs-datalogger" at the end of the MACHINE =? list
     # Change to EXTRA_IMAGE_FEATURES = "debug-tweaks tools-debug"
 
 OPTIONAL setup to speed up builds and have a shared cache for your downloads and your package build output:
