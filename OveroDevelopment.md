@@ -154,6 +154,7 @@ The root user has no password.  By default, the SSH daemon won't allow logins wi
 ## Using the CaspaVL camera
 Note the direction the cable should be connected (image from here).
 
+![Direction of Overo to Caspa cable](images/800px-CaspaHardware.jpg)
 
 Manually insert the required modules (not automated yet):
 
