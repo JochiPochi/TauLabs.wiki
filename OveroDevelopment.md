@@ -66,7 +66,9 @@ Start the build:
 
     time bitbake core-image-minimal
 
-This will take a long time the first time but will be quicker on subsequent rebuilds.
+This will take a long time the first time but will be quicker on subsequent rebuilds.  If you have errors (sometimes upstream yocto has issues) you can build through them with
+
+    time bitbake -k core-image-minimal
 
 ## Write the images to the SD card
 Output images are in:
