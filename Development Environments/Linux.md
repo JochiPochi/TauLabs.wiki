@@ -118,6 +118,10 @@ The GCS software depends on libudev so you'll need to install the development ve
 you can do `make gcs` or run `make` to get a list of possible targets to build.
 also `make all` will produce almost everything you ever need (or may not need)
 
+before running, you would need to configure udev so you don't need to run as root.
+
+sudo cp TauLabs/package/linux/deb_common/taulabs.udev /etc/udev/rules.d/99-taulabs.rules
+
 running: `build/ground/gcs/bin/taulabsgcs`
 
 
