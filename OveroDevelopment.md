@@ -111,6 +111,26 @@ Power ON your Overo board.
 
 You should see serial output on the console port at 115200 N81.
 
+# Updating the Tau Labs spi_server
+
+To just upgrade taulabs-server you do not need to reflash the whole sd card with a full image.  This can be done by sending the updated code to the device.  To rebuild taulabs-server you have to add a step to make sure it catches changes from git.
+
+    bitbake -c cleansstate taulabs-servver
+    bitbake taulabs-server
+   
+## Installing it
+This assumes you have wifi connected and the IP address is 192.168.1.68.  Once VCP pass through is working you will be able to install it via kermit probably.
+
+If you just want to test the new version you can copy it to your root user directory (replace 192.168.1.68 with your ip address).
+
+    scp ./tmp/work/armv7a-vfp-neon-poky-linux-gnueabi/taulabs-server/0.1-r1/packages
+-split/taulabs-server/usr/bin/spi_server root@192.168.1.68:~
+
+To install it as the new server to run on start up (replace 192.168.1.68 with your ip address)
+
+    ./tmp/work/armv7a-vfp-neon-poky-linux-gnueabi/taulabs-server/0.1-r1/deploy-rpms/armv7a_vfp_neon/taulabs-server-0.1-r1.armv7a_vfp_neon.rpm
+    command_to_install? (do we install a package manager with yocto?)
+
 ## Some useful customizations to the overo image
 ### Enabling WiFi
 To get wifi to work, you need to run these commands manually after booting up (haven't automated this yet):
