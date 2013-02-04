@@ -2,6 +2,18 @@
 
 This page contains notes on getting an overo system up and running and using the spi_server to communicate with revo.
 
+## Do not try and use dash
+
+Some ubuntu installations now use dash instead of bash by default.  To see which you are using type
+
+    ls -l /bin/sh
+
+If you are using dash some Makefiles will give cryptic errors.  Update by running
+
+    sudo dpkg-reconfigure dash
+
+and select no.
+
 ## Build Environment Setup
 The build environment for the OpenPilot DataLogger is based on the Yocto embedded Linux build system.
 
