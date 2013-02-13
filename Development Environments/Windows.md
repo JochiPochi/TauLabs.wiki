@@ -20,6 +20,12 @@ SDL - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 
 Install all the downloaded programs.
 
+Unpack SDL into the appropriate directories, the following is from OpenPilot:
+
+	xcopy /s /e <SDL>\bin\SDL.dll   C:\Qt\2010.05\mingw\bin\SDL.dll
+	xcopy /s /e <SDL>\include\SDL\* C:\Qt\2010.05\mingw\include\SDL
+	xcopy /s /e <SDL>\lib\*         C:\Qt\2010.05\mingw\lib
+
 ## Setup to build
 
 Clone the repository to your computer.
