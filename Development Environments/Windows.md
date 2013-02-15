@@ -14,6 +14,8 @@ Qt Creator - http://qt-project.org/downloads
 
 Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
 
+MinGW - http://sourceforge.net/projects/mingw/files/
+
 SDL - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 
 ## Install Required Programs ##
