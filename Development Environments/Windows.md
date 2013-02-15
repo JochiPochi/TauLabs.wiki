@@ -20,9 +20,16 @@ SDL - http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 
 ## Install Required Programs ##
 
-Install all the downloaded programs.
+The following has been validated as providing a working build environment on Windows Server 2008 R2 when using the default paths that the installers provide.
 
-Unpack SDL into the appropriate directories, the following is from OpenPilot:
+1. Install msysgit. You will use this to clone the TauLabs repository to your machine. It also provides a bash shell.
+2. Install Python 2.7.3. Python is used when building firmware.
+3. Install the ARM Toolchain. The ARM cross compiler used to build firmware.
+4. Install Qt 4.8.4 or a Qt SDK. Qt provides much of the GUI framework behind GCS. If you install the SDK then some MinGW tools are provided.
+5. Install MinGW base, start a cmd.exe window and use ``mingw-get mingw32-make`` to fetch the MinGW make package. MinGW provides the make utility and interprets the Makefile and build system.
+5. Unpack SDL into either the MinGW directories or the <QT SDK>\mingw directories (see note below)
+
+The OpenPilot Wiki states: Unpack SDL to a temporary folder <SDL> and copy the following libraries into the appropriate directories:
 
 	xcopy /s /e <SDL>\bin\SDL.dll   C:\Qt\2010.05\mingw\bin\SDL.dll
 	xcopy /s /e <SDL>\include\SDL\* C:\Qt\2010.05\mingw\include\SDL
