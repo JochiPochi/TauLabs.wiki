@@ -18,8 +18,12 @@ This policy is intended to make collaborative development for Tau Labs as effici
 * Changes without proper logical reason
 
 # Review
-Some core developer will go through your code and write comments. The quicker you answer those comments and change mistakes or clarify things, the sooner your code will be merged. You can always add commits to a running pull request. Just push them to the branch which is going to be merged.
+After submitting a pull-request, one or more core developers will go through your code and write comments. The quicker you answer those comments and change mistakes or clarify things, the sooner your code will be merged. You can always add commits to a running pull request. Just push them to the branch which is going to be merged.
 
 # Merge or Close
-When review is done, the reviewer will write a summary of his findings and vote for merge or close, eventually adding some conditions to that e.g. something has to be fixed, before merge.
-When there is consensus between author and reviewer that code will not be merged and has to be redone, the request will be closed. When there is a simple majority of core developer votes for merge or close, the request will be merged or closed accordingly. If a pull request has been reviewed and is stuck because of the author not resolving issues the request will be closed. It can be reopened again later. Generally it it sensible to not merge your own pull request.
+When the review is done, the reviewer will write a summary of his findings and vote for merge or close, sometimes adding conditions to that (e.g. something has to be fixed, before merge).
+When there is consensus between author and reviewer that code will not be merged in the current state and has to be redone, the request will be closed. When there is a simple majority of core developer vote to merge or close, the request will be merged or closed accordingly. 
+
+If a pull request has been reviewed and is stuck because issues need to be addressed or the author not resolving issues, the request will be closed. It can be reopened again later. This keeps the list of pending requests open to actionable items.
+
+Generally it it sensible to not merge your own pull request.
