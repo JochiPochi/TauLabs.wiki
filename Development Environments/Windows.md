@@ -27,7 +27,7 @@ The following has been validated as providing a working build environment on Win
 3. Install the ARM Toolchain. The ARM cross compiler used to build firmware.
 4. Install Qt 4.8.4 or a Qt SDK. Qt provides much of the GUI framework behind GCS. If you install the SDK then some MinGW tools are provided.
 5. Install MinGW base, start a cmd.exe window and use ``mingw-get mingw32-make`` to fetch the MinGW make package. MinGW provides the make utility and interprets the Makefile and build system.
-5. Unpack SDL into either the MinGW directories or the <QT SDK>\mingw directories (see note below)
+5. Unpack SDL into either the MinGW directories or the [QT SDK]\mingw directories (see note below)
 
 The OpenPilot Wiki states: Unpack SDL to a temporary folder <SDL> and copy the following libraries into the appropriate directories:
 
