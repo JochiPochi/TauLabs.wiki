@@ -120,7 +120,7 @@ also `make all` will produce almost everything you ever need (or may not need)
 
 before running, you would need to configure udev so you don't need to run as root.
 
-sudo cp TauLabs/package/linux/deb_common/taulabs.udev /etc/udev/rules.d/99-taulabs.rules
+sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/99-taulabs.rules
 
 running: `build/ground/gcs/bin/taulabsgcs`
 
