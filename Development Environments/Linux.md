@@ -147,3 +147,7 @@ Then, install the Android Development Kit (ADK) into the "tools" directory withi
 
 	make android_sdk_install
 	make android_sdk_update
+
+If you run the following command you should see the target "Google Inc.:Google APIs:14" listed.
+
+	./tools/android-sdk-linux/tools/android list targets
