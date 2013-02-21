@@ -22,7 +22,7 @@ This assumes you have already installed the ARM-none-eabi tool chain
 * Clone [texane/stlink](https://github.com/texane/stlink) `git clone https://github.com/texane/stlink.git`
 * As of 2013-01-22, stlink is compiled with
 * `cd stlink`
-* `./autogen.sh`
+* `./autogen.sh` You need to have autoconf installed (sudo apt-get install autoconf)
 * `./configure`
 * `./make`
 * `./st-util`
