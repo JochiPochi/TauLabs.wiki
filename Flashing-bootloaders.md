@@ -24,7 +24,7 @@ This assumes you have already installed the ARM-none-eabi tool chain
 * `cd stlink`
 * `./autogen.sh` You need to have autoconf installed (sudo apt-get install autoconf)
 * `./configure`
-* `./make`
+* `make`
 * `./st-util`
 * In another terminal window, go to the Tau Labs software directory and run `arm-none-eabi-gdb build/bl_XXX/bl_YYY.elf`, where XXX and YYY are the name of the target. For instance, for the FlyingF3, you would type `arm-none-eabi-gdb build/bl_flyingf3/bl_flyingf3.elf`
 * At the (gdb) prompt, type `tar extended-remote :4242`
