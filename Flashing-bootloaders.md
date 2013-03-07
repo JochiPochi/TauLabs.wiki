@@ -47,11 +47,12 @@ This assumes you have already installed the ARM-none-eabi tool chain
 ### OpenOCD
 
 There's an easier method using the Makefile and openocd:
-cd into <TauLabs> directory and run
+
+cd into \<TauLabs\> directory and run
  
 > make openocd_git_install
 
-That will create a local copy of openocd in your <TauLabs>/tools/ directory.
+That will create a local copy of openocd in your \<TauLabs\>/tools/ directory.
 You can then flash the bootloader using following command:
 
 > make bl_flyingf3_program
