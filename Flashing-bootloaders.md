@@ -15,6 +15,8 @@ These steps assume you have already gotten a compiled firmware and GCS for your 
 * Close the software
 
 # Linux and Mac OS X
+### stlink/GDB 
+
 (There is an interesting project [QStlink2](http://code.google.com/p/qstlink2/) that will eventually allow this to be done with point and click, but until then the approach is a little less user-friendly.)
 
 This assumes you have already installed the ARM-none-eabi tool chain
@@ -41,5 +43,21 @@ This assumes you have already installed the ARM-none-eabi tool chain
 > Transfer rate: 9 KB/sec, 4695 bytes/write.
 
 * You can now leave gdb with `quit`
+
+### OpenOCD
+
+There's an easier method using the Makefile and openocd:
+cd into <TauLabs> directory and run
+ 
+> make openocd_git_install
+
+That will create a local copy of openocd in your <TauLabs>/tools/ directory.
+You can then flash the bootloader using following command:
+
+> make bl_flyingf3_program
+
+and you're done :)
+
+
 
 You can check that the bootloader was successfully written by unplugging and replugging the USB cable. The blue LED should begin [slowly pulsing](https://vimeo.com/57937558). This means that the bootloader is running, but that there is no valid autopilot firmware. Advance to the next step to [rescue the firmware](Flashing-firmware).
