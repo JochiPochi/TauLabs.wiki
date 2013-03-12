@@ -12,7 +12,7 @@ Qt 4.8.1 or higher but not 5.0 - http://qt-project.org/downloads
 
 Qt Creator - http://qt-project.org/downloads
 
-Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
+GNU Tools for ARM Embedded Processors 4.7+ - https://launchpad.net/gcc-arm-embedded/+download
 
 MinGW - http://sourceforge.net/projects/mingw/files/
 
