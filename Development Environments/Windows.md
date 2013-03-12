@@ -47,3 +47,7 @@ After downloading the code from the repo you need to copy a few files from the c
 Edit the copied file **C:\Program Files\Git\cmd\sh.cmd** to ensure the paths to the installed tools are correct.
 
 To enter the build environment, you should be able to type "sh" (without quotes) into command prompt.
+
+## Misc Notes ##
+
+* make sure the TauLabs repo doesn't reside in a deep path, the ARM tool chain appears to have a problem with long path names... C:\TauLabs works
