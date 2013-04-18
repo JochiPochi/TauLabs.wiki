@@ -1,5 +1,7 @@
 # TauLabs Wiki
 
+[Android Users Guide](wiki/Android-Users-Guide/)
+
 ## Developer Documentation ##
 
 [Contributing](wiki/Contributing)
