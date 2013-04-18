@@ -1,18 +1,18 @@
 # TauLabs Wiki
 
-[Android Users Guide](wiki/Android-Users-Guide/)
+[[Android Users Guide]]
 
 ## Developer Documentation ##
 
-[Contributing](wiki/Contributing)
+[[Contributing]]
 
-[Setting up a Development Environment](wiki/Development Environments/)
+[[Setting up a Development Environment|Development-Environments]]
 
-[Compiling OSG](wiki/osg/)
+[[Compiling OSG|osg]]
 
-[Creating a FlyingF3](wiki/Creating-a-FlyingF3-from-scratch/)
+[[Creating a FlyingF3|Creating-a-FlyingF3-from-scratch]]
 
-[Modules](wiki/Modules/)
+[[Modules]]
 
 [Next builds](http://jenkins.taulabs.org/artifacts/)
 
