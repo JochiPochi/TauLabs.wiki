@@ -18,6 +18,6 @@ Users owning a jenkins account can login to the jenkins UI and trigger a manual 
 
 To do this, the following steps have to be performed:
 * Login using your jenkins username and password at [Jenkins](http://jenkins.taulabs.org:8080/)
-* Go to the respective job you want to manually trigger
+* Go to the respective job you want to manually trigger e.g. [taulabs-pr-linux-amd64](http://jenkins.taulabs.org:8080/job/taulabs-pr-linux-amd64/)
 * Hit the "Build now" or "Build with Parameters" button (text may be localized according to your browser language settings)
 * If the build is a parametrized build, enter the git ref you want to build into the text box
