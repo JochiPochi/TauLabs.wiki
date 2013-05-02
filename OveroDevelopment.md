@@ -17,7 +17,7 @@ and select no.
 ## Build Environment Setup
 The build environment for the OpenPilot DataLogger is based on the Yocto embedded Linux build system.
 
-Get the metadata for yocto and the op-datalogger build
+Get the metadata for yocto and the taulabs-datalogger build
 
     mkdir ~/yocto
     cd ~/yocto
@@ -28,10 +28,10 @@ Get the metadata for yocto and the op-datalogger build
 
 You should end up in ~/yocto/poky/build at this point.
 
-Set up to build for the op-datalogger platform:
+Set up to build for the taulabs-datalogger platform:
 
     vi conf/bblayers.conf
-    # Add the full path of the meta-op-datalogger layer into the BBLAYERS list
+    # Add the full path of the meta-taulabs-datalogger layer into the BBLAYERS list
     # e.g     /home/ssheldon/yocto/poky/meta-taulabs-datalogger \
     # Note the "\" at the end of the line for continuation
      
@@ -92,9 +92,9 @@ Insert your SD card.  The Boot Partition should be automatically mounted in /med
 ## Write Boot Partition: SPL, U-Boot and Linux Kernel
 **NOTE: MLO must be the very first thing copied to the boot partition.**
 
-    cp ./tmp/deploy/images/MLO-op-datalogger /media/boot/MLO
-    cp ./tmp/deploy/images/u-boot-op-datalogger.img /media/boot/u-boot.img
-    cp ./tmp/deploy/images/uImage-op-datalogger.bin /media/boot/uImage
+    cp ./tmp/deploy/images/MLO-taulabs-datalogger /media/boot/MLO
+    cp ./tmp/deploy/images/u-boot-taulabs-datalogger.img /media/boot/u-boot.img
+    cp ./tmp/deploy/images/uImage-taulabs-datalogger.bin /media/boot/uImage
 
 Unmount the boot partition
 
