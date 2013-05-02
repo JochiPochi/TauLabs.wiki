@@ -202,12 +202,7 @@ Note the direction the cable should be connected (image from here).
 
 ![Direction of Overo to Caspa cable](images/800px-CaspaHardware.jpg)
 
-Manually insert the required modules (not automated yet):
-
-    insmod /lib/modules/$(uname -r)/kernel/drivers/media/video/mt9v032.ko
-    insmod /lib/modules/$(uname -r)/kernel/drivers/media/video/omap3isp/omap3-isp.ko
-
-Testing:
+Testing connectivity to your camera:
 
     media-ctl -v -l '"mt9v032 3-005c":0->"OMAP3 ISP CCDC":0[1]'
     media-ctl -v -l '"OMAP3 ISP CCDC":1->"OMAP3 ISP CCDC output":0[1]'
