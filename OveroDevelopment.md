@@ -211,8 +211,8 @@ Testing:
 
     media-ctl -v -l '"mt9v032 3-005c":0->"OMAP3 ISP CCDC":0[1]'
     media-ctl -v -l '"OMAP3 ISP CCDC":1->"OMAP3 ISP CCDC output":0[1]'
-    media-ctl -v -f '"mt9v032 3-005c":0 [SGRBG10 752x480]'
-    media-ctl -v -f '"OMAP3 ISP CCDC":1 [SGRBG10 752x480]'
+    media-ctl -v -V '"mt9v032 3-005c":0 [SGRBG10 752x480]'
+    media-ctl -v -V '"OMAP3 ISP CCDC":1 [SGRBG10 752x480]'
 
 Recording:
 
