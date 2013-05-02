@@ -15,7 +15,7 @@ If you are using dash some Makefiles will give cryptic errors.  Update by runnin
 and select no.
 
 ## Build Environment Setup
-The build environment for the OpenPilot DataLogger is based on the Yocto embedded Linux build system.
+The build environment for the TauLabs DataLogger is based on the Yocto embedded Linux build system.
 
 Get the metadata for yocto and the taulabs-datalogger build
 
