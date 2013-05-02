@@ -34,10 +34,11 @@ Set up to build for the taulabs-datalogger platform:
     # Add the full path of the meta-taulabs-datalogger layer into the BBLAYERS list
     # e.g     /home/ssheldon/yocto/poky/meta-taulabs-datalogger \
     # Note the "\" at the end of the line for continuation
-     
-    vi conf/local.conf
+    
+	vi conf/local.conf
     # Set MACHINE = "taulabs-datalogger" at the end of the MACHINE =? list
-    # Change to EXTRA_IMAGE_FEATURES = "debug-tweaks tools-debug"
+	# Set PACKAGE_CLASSES = "package_deb"
+    # Change to EXTRA_IMAGE_FEATURES = "debug-tweaks tools-debug package-management"
 
 OPTIONAL setup to speed up builds and have a shared cache for your downloads and your package build output:
 
