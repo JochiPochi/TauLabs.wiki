@@ -19,5 +19,5 @@ DiscoveryF4 | [0x85](https://github.com/TauLabs/TauLabs/blob/next/make/boards/di
 Quanton | [0x86](https://github.com/TauLabs/TauLabs/blob/next/make/boards/quanton/board-info.mk) | [0x01](https://github.com/TauLabs/TauLabs/blob/next/make/boards/quanton/board-info.mk) | [0x0fda](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/Quanton/System/inc/pios_usb_board_data.h) | [0x0100](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/Quanton/System/inc/pios_usb_board_data.h) | 
 
 notes:
-* BOARD_TYPE 0x00 to 0x7f is reserved for OpenPilot
-* Hardware manufacturers are politely asked to contact Tau Labs for assigning a BOARD_TYPE to prevent conflicts
+* BOARD_TYPE 0x00 to 0x7f is informally reserved for OpenPilot.  Tau Labs will not assign any new BOARD_TYPE values in that range.
+* Hardware manufacturers using Tau Labs firmware are politely asked to contact Tau Labs for assigning a BOARD_TYPE in the 0x80-0xFF range to prevent conflicts
