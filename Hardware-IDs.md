@@ -1,4 +1,4 @@
-* BOARD_TYPE and BOARD_REVISION are being stored permanently in the [pios_board_info](https://github.com/TauLabs/TauLabs/blob/next/flight/PiOS/inc/pios_board_info.h) blob on the device flash at the end of the bootloader section. They are being exposed to ground control station via the [FirmwareIAPObj](https://github.com/TauLabs/TauLabs/blob/next/shared/uavobjectdefinition/firmwareiapobj.xml) UAVO.<br>
+* BOARD_TYPE and BOARD_REVISION are being stored permanently in the [pios_board_info](https://github.com/TauLabs/TauLabs/blob/next/flight/PiOS/Common/pios_board_info.c) blob on the device flash at the end of the bootloader section. They are being exposed to ground control station via the [FirmwareIAPObj](https://github.com/TauLabs/TauLabs/blob/next/shared/uavobjectdefinition/firmwareiapobj.xml) UAVO.<br>
 * UDB_VID and USB_PID are being used by the [board_manager](https://github.com/TauLabs/TauLabs/blob/next/ground/gcs/src/plugins/coreplugin/boardmanager.cpp) within ground control station.
 
 **Name** | **BOARD_TYPE** | **BOARD_REVISION** | **USB_VID** | **USB_PID** | **Remarks**
