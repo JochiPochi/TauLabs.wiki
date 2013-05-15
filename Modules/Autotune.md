@@ -1,6 +1,6 @@
 # Using Autotuning
 
-Autotune is an exciting new feature being developed for OpenPilot, the idea is the craft will perform a calibration routine and try to come up with sane stability values without any user configuration.
+Autotune is an exciting new feature being developed for TauLabs, the idea is the craft will perform a calibration routine and try to come up with sane stability values without any user configuration.
 
 When this module is complete you will be able to drastically reconfigure your airframe in the field and perform an autotune on the spot to give you a solid flying platform without manually trying to retune values for optimal performance.
 
