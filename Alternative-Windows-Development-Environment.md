@@ -12,4 +12,5 @@ The supported environment requires specific versions of tools installed to speci
 * MinGW toolchain (Qt compatible)
 * Python 2.7
 
-
+### Other Useful Tools
+* [[Console2|http://sourceforge.net/projects/console/]] - a GUI console wrapper
