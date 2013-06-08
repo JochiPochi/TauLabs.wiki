@@ -15,13 +15,14 @@ Under Windows MinGW is one of the few gcc/g++ toolkist that are available. A ver
 To build all of the Taulabs components under Windows you need to provide a Bash like shell and a C/C++ compiler toolkit that is binary compatible with the Qt 4.8 Library you are trying to use.
 
 ### Requirements
-* MinGW C/C++ compileer toolchain that is binary compatible with GCC 4.4
+* [[MinGW C/C++ compileer toolchain that is binary compatible with the Qt Library|http://builds.qt-project.org/job/mingw32-windows/]]
 * Qt Library 4.8.x
 * Bash shell
 * Git
 * Python 2.7
 
 ### Other Useful Tools
+* [[Qt Creator 2.7|http://download.qt-project.org/official_releases/qtcreator/2.7/2.7.1/qt-creator-windows-opensource-2.7.1.exe]]
 * [[Console2|http://sourceforge.net/projects/console/]] - a GUI console wrapper
 
 ### MinGW
@@ -35,7 +36,9 @@ To build Taulabs against Qt 4.8 you have essentially two options:
 
 There is a Qt 4.8 compatible [[MinGW binary package provided by Qt|http://builds.qt-project.org/job/mingw32-windows/]] however at the time of writing it appears the latest successful build is several months old. Regardless, this is the recommended C/C++ compiler as part of this guide.
 
-
 There is a page at the Qt Project that describes how [[MinGW is supported|http://qt-project.org/wiki/MinGW]].
 
+### Qt Library
+The Qt 4.8.4 Library is the most recent release in the 4.8 series. The default installation location for Qt 4.8.4 Library is %SYSTEMDRIVEE%\Qt\4.8.4, which is more often than not C:\Qt\4.8.4.
 
+The default installation of the Qt Library
