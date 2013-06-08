@@ -5,11 +5,20 @@ This page is a collection of notes on the development environment for Windows th
 
 The supported environment requires specific versions of tools installed to specific locations. Some attempt has been made to allow tools to be accessible via the system path, however the system is quite sensitive and it is very easy to cause problems resulting in a broken development environment. 
 
+### Background
+The Taulabs source code uses a Makefile to build firmware, GCS, Android GCS, and various other tools. The Makefile is written in such a way that it expects to be run from a Bash style shell. 
+
+Under Linux gcc, g++ and make are usually provided as part of a compiler toolkit that is part whichever distribution that is being used. Under Mac OSX gcc, g++ and make are provided as part of Xcode.
+
+Under Windows MinGW is one of the few gcc/g++ toolkist that are available. A version of MinGW's compiler toolkit is shipped with the Qt SDK. The supported method of building Taulabs uses this MinGW provided by an old and unavailable Qt SDK and piggy backs off the Msys Bash shell that ships as a part of msysGit, the binary release of Git for Windows.
+
+To build all of the Taulabs components under Windows you need to provide a Bash like shell and a C/C++ compiler toolkit that is binary compatible with the Qt 4.8 Library you are trying to use.
+
 ### Requirements
-* a Bash shell
-* Git
+* MinGW C/C++ compileer toolchain that is binary compatible with GCC 4.4
 * Qt Library 4.8.x
-* MinGW toolchain (Qt compatible)
+* Bash shell
+* Git
 * Python 2.7
 
 ### Other Useful Tools
@@ -24,7 +33,9 @@ To build Taulabs against Qt 4.8 you have essentially two options:
 1. Install a binary distribution of Qt 4.8 and use a MinGW compiler toolchain that is binary compatible with GCC 4.4
 2. Compile Qt 4.8 from source with your preferred version of the MinGW compiler toolchain
 
-There is a Qt 4.8 compatible [[MinGW binary package provided by Qt|http://builds.qt-project.org/job/mingw32-windows/]] however at the time of writing it appears the latest successful build is several months old.
+There is a Qt 4.8 compatible [[MinGW binary package provided by Qt|http://builds.qt-project.org/job/mingw32-windows/]] however at the time of writing it appears the latest successful build is several months old. Regardless, this is the recommended C/C++ compiler as part of this guide.
+
 
 There is a page at the Qt Project that describes how [[MinGW is supported|http://qt-project.org/wiki/MinGW]].
+
 
