@@ -14,3 +14,13 @@ The supported environment requires specific versions of tools installed to speci
 
 ### Other Useful Tools
 * [[Console2|http://sourceforge.net/projects/console/]] - a GUI console wrapper
+
+### MinGW
+MinGW is the C and C++ compiler used to build the GCS and the UAV Object Generator. MinGW's make (mingw32-make.exe) is used on Windows to process the main Makefile which includes building firmware for the various flight controller boards.
+
+The current Taulabs is written against the Qt 4.8 SDK. Note that the Qt 4.8 Library packages distributed by Qt are built against GCC 4.4 and require a MinGW compiler toolchain that is binary compatible with GCC 4.4. It is not possible to use the MinGW compilers that are packaged as part of the Qt 5.0 SDK as they are built with newer GCC (4.6+) compilers.
+
+There is a page at the Qt Project that describes how [[MinGW is supported|http://qt-project.org/wiki/MinGW]]
+
+There is a Qt 4.8 compatible [[MinGW package provided by Qt|http://builds.qt-project.org/job/mingw32-windows/]] however at the time of writing it appears the latest successful build is several months old.
+
