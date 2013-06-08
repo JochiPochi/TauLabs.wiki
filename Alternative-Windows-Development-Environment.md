@@ -41,4 +41,13 @@ There is a page at the Qt Project that describes how [[MinGW is supported|http:/
 ### Qt Library
 The Qt 4.8.4 Library is the most recent release in the 4.8 series. The default installation location for Qt 4.8.4 Library is %SYSTEMDRIVEE%\Qt\4.8.4, which is more often than not C:\Qt\4.8.4.
 
-The default installation of the Qt Library
+The default installation of the Qt Library does not add the %SYSTEMDRIVE%\Qt\4.8.4\bin directory to the system path.
+
+### Bash shell
+The Makefile currently includes several commands that are specific to a bash-like shell. The majority of these include testing for the existence of a directory and then taking action upon the result.
+
+The supported Windows build environment uses the bash shell that is packaged as part of msysGit. As git is a required tool to generate commit hashes to "sign" UAV objects and as msysGit is a common way of getting git onto a Windows system, presumably this shell was seen as a convient and "easy" way to get a Windows bash environment available to Taulabs.
+
+The result is that Taulabs effectively has a dependence on a Msys environment (which provides a Bash shell). Msys has now been included as part of the larger MinGW installer and is now installed by mingw-get, a command line installer utility. It is recommended to install MinGW including Msys to get a standalone bash shell that is separate to the shell that is a part of msysGit. 
+
+The default installation for MinGW is to %SYSTEMDRIVE%\MinGW, which is more often than not C:\MinGW. A .bat file that will start a bash shell is then available at %SYSTEMDRIVE%:\MinGW\msys\1.0\msys.bat, which is also added to the Windows Programs menu during the MinGW install process.
