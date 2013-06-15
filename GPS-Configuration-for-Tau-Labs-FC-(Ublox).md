@@ -19,11 +19,17 @@ This one from HobbyKing should work just fine
 (the advantage the HK one is it has both 3.3v and 5v. you will be able to use it on any device)
 
 3. Connect GPS to Converster
+
 CP2102   ----   GPS
+
 TX       ----   RX
+
 RX       ----   TX
+
 GND      ----   GND
+
 5v/3.3v  ----   5v/3.3v
+
 (Be cautious about the voltage. Using 5v to power 3.3v GPS could cause damage)
 
 
