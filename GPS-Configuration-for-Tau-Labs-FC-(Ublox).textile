@@ -7,6 +7,13 @@ The configuration file can be uploaded to GPS using U-Center and USB-RS232 conve
 According to PUG398
 "you are welcome to try this ubx 115k file to see if it works. Just remember after writing it change baud to 115k in ucenter and write it **again**."
 
+Configuration procedure,
+1. download and install
+http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html
+
+
+
+
 2. Manually enable in U-Center
 First, disable all messages
 
@@ -15,5 +22,4 @@ POSLLH, NAVSOL, NAVDOP, VELNED, TIMEUTC, SVINFO
 
 And also 
 Update rate at 100 ms.  Mode to airborne <1g 
-
 
