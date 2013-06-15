@@ -9,16 +9,16 @@ According to PUG398
 
 ### Configuration procedure:
 
-1. Download and install [U-Center](http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html)
+1  Download and install [U-Center](http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html)
 
 
-2. Obtain a USB-Serial Converter
+2  Obtain a USB-Serial Converter
 FTDI, CP2102 will both work. (cp2102 is suggested since the recent FTDI driver change has casued a lot of trouble)
 This one from HobbyKing should work just fine
 [Micro SATA Cable - USB 2.0 to TTL UART 6PIN Module Serial Converter CP2102](http://www.hobbyking.com/hobbyking/store/__26926__Micro_SATA_Cable_USB_2_0_to_TTL_UART_6PIN_Module_Serial_Converter_CP2102.html)
 (the advantage the HK one is it has both 3.3v and 5v. you will be able to use it on any device)
 
-3. Connect GPS to Converter
+3  Connect GPS to Converter
 
 CP2102   ----   GPS
 
@@ -32,7 +32,8 @@ GND      ----   GND
 
 (Be cautious about the voltage. Using 5v to power 3.3v GPS could cause damage)
 
-4. Connect U-center to USB
+
+4  Connect U-center to USB
 
 In U-center
 
@@ -44,7 +45,8 @@ Choose your CP2102 ComPort in Receiver>Port
 Open a Packet Console in View>Packet Console (or F6) 
 (this help you to quick check if there is message coming from GPS)
 
-5. Upload Downloaded Configuration File
+
+5  Upload Downloaded Configuration File
 
 Open Tools>GPS Configuration..
 
