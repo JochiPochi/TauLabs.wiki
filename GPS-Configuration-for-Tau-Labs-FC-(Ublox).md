@@ -7,7 +7,8 @@ The configuration file can be found.
 According to PUG398
 "you are welcome to try this ubx 115k file to see if it works. Just remember after writing it change baud to 115k in ucenter and write it **again**."
 
-Configuration procedure,
+Configuration procedure:
+
 1. Download and install [U-Center](http://www.u-blox.com/en/evaluation-tools-a-software/u-center/u-center.html)
 
 
