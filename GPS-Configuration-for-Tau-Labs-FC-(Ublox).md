@@ -33,7 +33,9 @@ GND      ----   GND
 (Be cautious about the voltage. Using 5v to power 3.3v GPS could cause damage)
 
 4. Connect U-center to USB
+
 In U-center
+
 Enable Receiver>Autobaudrate 
 (this option will help you auto detecting GPS baud rate if you do not know. Usually GPS is default at 9600/38400)
 
@@ -43,10 +45,14 @@ Open a Packet Console in View>Packet Console (or F6)
 (this help you to quick check if there is message coming from GPS)
 
 5. Upload Downloaded Configuration File
+
 Open Tools>GPS Configuration..
+
 Open the downloaded configuration file 
+
 Check "Store Configuration intoBBR/Flash(non-volatile memory)
 (might not work for some older Ublox those do not have non-volatile memory)
+
 Click "File >> GPS"
 
 Unplug and re-plug in USB, Repeat 4 and 5 one more time to make sure everything is right.
