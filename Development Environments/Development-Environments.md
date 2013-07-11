@@ -52,6 +52,9 @@ Here are the git commands to add remotes for the recently active forks (alphabet
 	git remote add gh-peabody124 git://github.com/peabody124/TauLabs.git
 	git remote add gh-ptdreamer git://github.com/PTDreamer/PhoenixPilot.git
 	git remote add gh-stac git://github.com/solidgoldbomb/TauLabs.git
+	git remote add gh-elafargue git://github.com/elafargue/TauLabs.git
+	git remote add gh-guilhermito git://github.com/guilhermito/TauLabs.git
+	git remote add gh-kenz git://github.com/kubark42/TauLabs.git
 
 You can update all of your remotes like this:
 
