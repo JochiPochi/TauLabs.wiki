@@ -15,39 +15,6 @@ These steps assume you have already gotten a compiled firmware and GCS for your 
 * Close the software
 
 # Linux and Mac OS X
-### stlink/GDB 
-
-(There is an interesting project [QStlink2](http://code.google.com/p/qstlink2/) that will eventually allow this to be done with point and click, but until then the approach is a little less user-friendly.)
-
-This assumes you have already installed the ARM-none-eabi tool chain
-
-* Clone [texane/stlink](https://github.com/texane/stlink) `git clone https://github.com/texane/stlink.git`
-* As of 2013-01-22, stlink is compiled with
-* `cd stlink`
-* `./autogen.sh` You need to have autoconf installed (sudo apt-get install autoconf)
-* `./configure`
-* `make`
-* `./st-util`
-* In another terminal window, go to the Tau Labs software directory and run `arm-none-eabi-gdb build/bl_XXX/bl_YYY.elf`, where XXX and YYY are the name of the target. For instance, for the FlyingF3, you would type `arm-none-eabi-gdb build/bl_flyingf3/bl_flyingf3.elf`
-* At the (gdb) prompt, type `tar extended-remote :4242`
-* After it finishes, type `load`. You should see something like:
-
-> Loading section .text, size 0x356b lma 0x8000000
-
-> Loading section .data, size 0x11c lma 0x8003574
-
-> Loading section .boardinfo, size 0x80 lma 0x8003f80
-
-> Start address 0x8000000, load size 14087
-
-> Transfer rate: 9 KB/sec, 4695 bytes/write.
-
-* You can now leave gdb with `quit`
-
-### OpenOCD
-
-There's an easier method using the Makefile and openocd:
-
 cd into \<TauLabs\> directory and run
  
 > make openocd_git_install
