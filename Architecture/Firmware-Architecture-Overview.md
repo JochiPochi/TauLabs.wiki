@@ -1,5 +1,3 @@
-# Architecture Notes
-
 There are a few core concepts required to understand Tau Labs software, and especially the firmware side.
 
 ## Modules
