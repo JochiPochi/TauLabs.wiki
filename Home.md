@@ -17,19 +17,15 @@ This is a partial list of targets that run the Tau Labs software stack.
 
 The best place to start is to ask either on irc (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).  Stable software (called master) can be found here: http://jenkins.taulabs.org/artifacts/master/ and is the best version to start with.
  
+To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.
+* [Next builds](http://jenkins.taulabs.org/artifacts/)
+
 ## Developer Documentation ##
 
-[[Contributing]]
-
-[[Setting up a Development Environment|Development-Environments]]
-
-[[Firmware Architecture|Firmware-Architecture-Overview]]
-
-[[Compiling OSG|osg]]
-
-[[Modules]]
-
-[Next builds](http://jenkins.taulabs.org/artifacts/)
+* [[Firmware Architecture|Firmware-Architecture-Overview]]
+* [[Contributing]]
+* [[Setting up a Development Environment|Development-Environments]]
+* [[Compiling OSG|osg]]
 
 ####Note: 
 This wiki uses Markdown. Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format: http://daringfireball.net/projects/markdown/syntax 
