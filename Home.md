@@ -8,6 +8,8 @@
 
 [[Setting up a Development Environment|Development-Environments]]
 
+[[Firmware Architecture|architecture]]
+
 [[Compiling OSG|osg]]
 
 [[Creating a FlyingF3|Creating-a-FlyingF3-from-scratch]]
