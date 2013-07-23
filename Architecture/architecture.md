@@ -12,7 +12,7 @@ There are a few core concepts required to understand Tau Labs software, and espe
 
 **flight/PiOS**
 
-PiOS (Pilot Operating System) is the hardware abstraction layer. It is divided into two main sections. The PiOS/STM32Fxx sections which are hardware specific (currently only supporting STM32 F1, F3, and F4 series processors) 
+PiOS (Pilot Operating System) is the hardware abstraction layer. It is divided into two main sections. The **flight/PiOS/STM32Fxx** sections which are hardware specific (currently only supporting STM32 F1, F3, and F4 series processors).  The **flight/PiOS/Common** directory contains drivers that run on all platforms via the hardware specific platforms.  PiOS contains all the drivers for external sensor chips, PWM generation and input, PPM, serial communications, etc.
 
 ## UAVObjects
 
