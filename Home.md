@@ -23,7 +23,7 @@ The best place to start is to ask either on irc (freenode.net #taulabs) or on th
 
 [[Setting up a Development Environment|Development-Environments]]
 
-[[Firmware Architecture|architecture]]
+[[Firmware Architecture|Firmware-Architecture-Overview]]
 
 [[Compiling OSG|osg]]
 
