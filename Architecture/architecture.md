@@ -22,9 +22,10 @@ UAVObjects are the data (and setting) representation used on both the firmware s
 
 On the firmware side these interface via FreeRTOS primitives such as queues. Modules can block on updates from an object, so that when another module performs an update the first module resumes. Based on the meta data for that object, updates may be transferred to the ground control system with different frequencies.
 
-The eventdispatcher (**flight/UAVObjects/eventdispatcher**) is responsible for performing these updates and handling the FreeRTOS interface as well as storage in the UAVObjectManager (**flight/UAVObjects/uavobjectmanager**).  The telemetry module performs the updates to the ground control system (**flight/Modules/Telemetry/telemetry**).
+The eventdispatcher ( **flight/UAVObjects/eventdispatcher** ) is responsible for performing these updates and handling the FreeRTOS interface as well as storage in the UAVObjectManager ( **flight/UAVObjects/uavobjectmanager** ).  The telemetry module performs the updates to the ground control system ( **flight/Modules/Telemetry/telemetry** ).
 
 ## UAVTalk
 
 **flight/UAVTalk**
+
 [UAVTalk](uavtalk) is the protocol used to serialize UAVObjects, as well as send updates or request updates.
