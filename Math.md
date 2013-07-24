@@ -4,7 +4,7 @@
 
 Most of the low-level math functions are provided by the [CMSIS DSP library](https://github.com/TauLabs/TauLabs/tree/next/flight/Libraries/CMSIS3/DSP_Lib).
 
-*Note*: In order to speed up our builds, not all of the DSP library is included in every build.  You can force a full-featured build of the DSP library by building your firmware like this:
+**Note**: In order to speed up our builds, not all of the DSP library is included in every build.  You can force a full-featured build of the DSP library by building your firmware like this:
 
 	make fw_freedom INCLUDE_ALL_DSP=YES
 
@@ -33,5 +33,6 @@ And then you can run these unit tests like this:
 	make ut_misc_math
 	make ut_sin_lookup
 
-*Note*: All unit tests must pass before any code submissions will be allowed.
-*Note*: New math functions will require unit tests before being accepted for merge.
+**Note**: All unit tests must pass before any code submissions will be allowed.
+
+**Note**: New math functions will require unit tests before being accepted for merge.
