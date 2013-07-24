@@ -14,6 +14,8 @@ If your new code requires a new part of the DSP Library, you'll need to add the 
 
 There are also a number of commonly used flight-related math functions provided in the [math library](https://github.com/TauLabs/TauLabs/tree/next/flight/Libraries/math).
 
+These math functions are [documented](http://taulabs.org/TauLabs/doxygen/flight/html/group___tau_labs_math.html).
+
 ## Unit Tests
 
 Many of the Tau Labs math libraries are now covered by dedicated unit tests.  Tests should be written for any new math library functions that you add and can be re-run to verify that any changes you've made still pass all existing tests.
