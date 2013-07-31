@@ -36,7 +36,8 @@ To build Taulabs against Qt 4.8 you have essentially two options:
 
 There is a Qt 4.8 compatible [[MinGW binary package provided by Qt|http://builds.qt-project.org/job/mingw32-windows/]] however at the time of writing it appears the latest successful build is several months old. Regardless, this is the recommended C/C++ compiler as part of this guide.
 
-There is a page at the Qt Project that describes how [[MinGW is supported|http://qt-project.org/wiki/MinGW]].
+There is a page at the Qt Project that describes how [[MinGW is supported|http://qt-project.org/wiki/MinGW]]. There is a [[forum post explaining how to get|http://qt-project.org/forums/viewthread/21079]] a binary distribution of the MinGW compiler toolchain with GCC 4.4.
+
 
 ### Qt Library
 The Qt 4.8.4 Library is the most recent release in the 4.8 series. The default installation location for Qt 4.8.4 Library is %SYSTEMDRIVEE%\Qt\4.8.4, which is more often than not C:\Qt\4.8.4.
