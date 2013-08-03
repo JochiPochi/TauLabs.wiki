@@ -16,6 +16,8 @@ GNU Tools for ARM Embedded Processors 4.7+ - https://launchpad.net/gcc-arm-embed
 
 MinGW - (packaged with QtSDK)
 
+DD - http://www.chrysocome.net/downloads/dd-0.6beta3.zip
+
 ## Install Required Programs ##
 
 The following has been validated as providing a working build environment on Windows Server 2008 R2 when using the default paths that the installers provide.
@@ -24,6 +26,7 @@ The following has been validated as providing a working build environment on Win
 2. Install Python 2.7.3. Python is used when building firmware.
 3. Install the ARM Toolchain. The ARM cross compiler used to build firmware.
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS. If you install the SDK then some MinGW tools are provided.
+5. Copy DD.EXE from your DD-xxx.ZIP to your git bin folder ("c:\Program Files (x86)\Git\bin\dd.exe")
 
 ## Setup to build
 
