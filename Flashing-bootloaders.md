@@ -4,7 +4,7 @@ These steps assume you have already gotten a compiled firmware and GCS for your 
 
 # Windows
 
-* Install the ST-Link Utility from here [stm32_st-link_utility.zip](http://www.st.com/internet/com/SOFTWARE_RESOURCES/TOOL/DEVICE_PROGRAMMER/stm32_st-link_utility.zip)
+* Install the ST-Link Utility from here [STM32 ST-LINK utility](http://www.st.com/web/en/catalog/tools/PF258168)
 * Connect the STM32F3Discovery board using the mini-usb connector marked `USB ST-LINK`
 * Start STM32 ST-LINK Utility
 * Select Target->Connect from the menu
