@@ -6,7 +6,6 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
 2. Setup you MinimOSD-Extra
    Have a look to the wiki: https://code.google.com/p/minimosd-extra/wiki/Configure 
 
-
 The mavlink channel numbers are linked to:
 1. Throttle
 2. Roll
