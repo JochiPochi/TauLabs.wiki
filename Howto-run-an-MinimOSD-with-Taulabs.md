@@ -1,5 +1,3 @@
-### Howto run an MinimOSD with Taulabs
-
 Project Homepage: https://code.google.com/p/minimosd-extra/
 
 1. Choose an SerialPort and select MavLinkTX
