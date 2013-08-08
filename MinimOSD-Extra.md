@@ -7,7 +7,8 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
    Have a look to the wiki: https://code.google.com/p/minimosd-extra/wiki/Configure 
 
 The mavlink channel numbers are linked to:
-`1. Throttle
+
+1. Throttle
 2. Roll
 3. Pitch
 4. Yaw
@@ -15,4 +16,4 @@ The mavlink channel numbers are linked to:
 6. Collective
 7. Accessory0
 8. Accessory1
-9. Accessory2(not avail on mavlink)`
+9. Accessory2(not avail on mavlink)
