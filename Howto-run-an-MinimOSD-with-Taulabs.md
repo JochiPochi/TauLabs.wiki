@@ -4,7 +4,7 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
 2. Setup you MinimOSD-Extra
    Have a look to the wiki: https://code.google.com/p/minimosd-extra/wiki/Configure 
 3. To switch the screens with Accessory1 select channel 8
- 
+![Settings](https://f.cloud.github.com/assets/2094549/927104/b58354b8-ff99-11e2-87a9-8ef3e32326f9.jpg) 
 
 The mavlink channel numbers are linked to:
 
