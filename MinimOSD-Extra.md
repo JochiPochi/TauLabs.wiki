@@ -7,7 +7,7 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
    Have a look to the wiki: https://code.google.com/p/minimosd-extra/wiki/Configure 
 
 
-The mavlink channel numbers are linked to 
+The mavlink channel numbers are linked to:
 1-Throttle
 2-Roll
 3-Pitch
