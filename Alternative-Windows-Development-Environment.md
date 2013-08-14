@@ -8,11 +8,11 @@ The supported environment requires specific versions of tools installed to speci
 ### Background
 The Taulabs source code uses a Makefile to build firmware, GCS, Android GCS, and various other tools. The Makefile is written in such a way that it expects to be run from a Bash style shell. 
 
-Under Linux gcc, g++ and make are usually provided as part of a compiler toolkit available to whichever distribution is in use. Under Mac OSX gcc, g++ and make are provided as part of Xcode.
+Under Linux, gcc, g++ and make are usually provided as part of a compiler toolkit available to whichever distribution is in use. Under Mac OSX, gcc, g++ and make are provided as part of Xcode.
 
-Under Windows MinGW is one of the few gcc/g++ toolkist that are available. A version of MinGW's compiler toolkit is shipped with the Qt SDK. The supported method of building Taulabs uses a MinGW compiler toolkit provided by an old and unavailable Qt SDK, and piggy backs off the Msys Bash shell that ships as a part of msysGit, the binary release of Git for Windows.
+Under Windows, MinGW is one of the few gcc/g++ toolkist that are available. A version of MinGW's compiler toolkit is shipped with the "MinGW" Qt SDK. The supported method of building Taulabs uses a MinGW compiler toolkit provided by an old and unavailable Qt SDK, and piggy backs off the Msys Bash shell that ships as a part of msysGit, the binary release of Git for Windows.
 
-To build all of the Taulabs components under Windows you need to provide a Bash like shell and a C/C++ compiler toolkit that is binary compatible with the Qt 4.8 Library you are trying to use.
+To build all of the Taulabs components under Windows you need to provide a Bash like shell and a C/C++ compiler toolkit that is binary compatible with the Qt 4.8 Library you are trying to use. Note, the C/C++ compiler toolkit that currently ships with MinGW's "current" version is not compatible with the binary distributions of the Qt 4.8 Library.
 
 ### Requirements
 * [[MinGW C/C++ compileer toolchain that is binary compatible with the Qt Library|http://builds.qt-project.org/job/mingw32-windows/]]
