@@ -28,7 +28,7 @@ To build all of the Taulabs components under Windows you need to provide a Bash 
 ### MinGW
 MinGW is the C and C++ compiler used to build the GCS and the UAV Object Generator. MinGW's port of GNU make (mingw32-make.exe) is used on Windows to process the main Makefile which includes building firmware for the various flight controller boards.
 
-The current Taulabs is written using the Qt 4.8 SDK. Note that the Qt 4.8 Library packages distributed by Qt are built against GCC 4.4 and require a MinGW compiler toolchain that is binary compatible with GCC 4.4. It is not possible to use the MinGW compilers that are packaged as part of the Qt 5.0 SDK distribution as they are built with newer GCC (4.6+) compilers.
+The current Taulabs is written using the Qt 4.8 SDK. Note that the Qt 4.8 Library packages distributed by Qt are built against GCC 4.4 and require a MinGW compiler toolchain that is binary compatible with GCC 4.4. It is not possible to use the MinGW compilers that are packaged as part of the Qt 5 SDK distribution as they are built with newer GCC (4.7+) compilers.
 
 To build Taulabs against Qt 4.8 you have essentially two options:
 1. Install a binary distribution of Qt 4.8 and use a MinGW compiler toolchain that is binary compatible with GCC 4.4
@@ -40,9 +40,9 @@ There is a page at the Qt Project that describes how [[MinGW is supported|http:/
 
 
 ### Qt Library
-The Qt 4.8.4 Library is the most recent release in the 4.8 series. The default installation location for Qt 4.8.4 Library is %SYSTEMDRIVEE%\Qt\4.8.4, which is more often than not C:\Qt\4.8.4.
+The Qt 4.8.5 Library is the most recent release in the 4.8 series. The default installation location for Qt 4.8.5 Library is %SYSTEMDRIVEE%\Qt\4.8.5, which is more often than not C:\Qt\4.8.5.
 
-The default installation of the Qt Library does not add the %SYSTEMDRIVE%\Qt\4.8.4\bin directory to the system path.
+The default installation of the Qt Library does not add the %SYSTEMDRIVE%\Qt\4.8.5\bin directory to the system path. You must add this directory to your system path. There is some work being undertaken to remove this requirement but we aren't quite there yet.
 
 ### Bash shell
 The Makefile currently includes several commands that are specific to a bash-like shell. The majority of these include testing for the existence of a directory and then taking action upon the result.
@@ -52,6 +52,8 @@ The supported Windows build environment uses the bash shell that is packaged as 
 The result is that Taulabs effectively has a dependence on a Msys environment (which provides a Bash shell). Msys has now been included as part of the larger MinGW installer and is now installed by mingw-get, a command line installer utility. It is recommended to install MinGW including Msys to get a standalone bash shell that is separate to the shell that is a part of msysGit. 
 
 The default installation for MinGW is to %SYSTEMDRIVE%\MinGW, which is more often than not C:\MinGW. A .bat file that will start a bash shell is then available at %SYSTEMDRIVE%:\MinGW\msys\1.0\msys.bat, which is also added to the Windows Programs menu during the MinGW install process.
+
+Need to review previous two paragraphs. There is a Msys environment provided by the Qt MinGW distribution that may be more suitable. Using MinGW "natively" may cause some DLL hell :(
 
 ### Other Notes not yet sorted
 QTMINGW environment variable is set in sh.cmd, and is used in the copydata .pro file to copy MinGW dlls into a release distribution
