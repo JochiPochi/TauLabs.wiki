@@ -1,8 +1,8 @@
-# Only for testers
+## Only for testers
 
 Ok guys, so you have all volunteered to be guinea pigs.  First thing, disclaimers.  Obviously this is testing autonomous code so it might take a mind of it's own and fly to China.  I've taken as many precautions as I can to verify in any case you turn off the transmitter, it will fall from the sky.  I recommend when testing any new configuration you all verify the same thing before a real flight test.  Never fly this near any living organisms.
 
-# Step 1
+### Step 1
 
 We should probably start by trying to get everyone having a reasonable behavior when using position hold.  Here are my notes for this:
 
