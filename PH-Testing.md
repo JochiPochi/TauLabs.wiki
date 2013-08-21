@@ -6,7 +6,6 @@ Ok guys, so you have all volunteered to be guinea pigs.  First thing, disclaimer
 
 We should probably start by trying to get everyone having a reasonable behavior when using position hold.  Here are my notes for this:
 
-## Tweaking configuration:
 For INS mode we need to tune the variances.  Here is my configuration file from a few days ago which was performing well https://dl.dropboxusercontent.com/u/6645063/htfpv-sparky-nav_20130527.uav
 Specifically you want to get the values for INSSettings.  The gyro z-value and mag x,y values will be the two most important for that.
 Enabling position hold:
