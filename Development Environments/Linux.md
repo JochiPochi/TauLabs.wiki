@@ -113,17 +113,26 @@ The GCS software depends on libudev so you'll need to install the development ve
 
 	sudo apt-get install libudev-dev
 
-## builing GCS ##
+## Installing udev rules ##
 
-you can do `make gcs` or run `make` to get a list of possible targets to build.
-also `make all` will produce almost everything you ever need (or may not need)
+You need to grant permission for normal users (ie. not root) to access your flight-controller boards from the GCS.  This is accomplished by installing specific udev rules for the various OpenPilot and Tau Labs boards.
 
-before running, you would need to configure udev so you don't need to run as root.
+Disconnect all flight controller boards from your PC and run these commands:
 
-sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/99-taulabs.rules
+	sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/45-taulabs-permissions.rules
+	sudo udevadm control --reload-rules
 
-running: `build/ground/gcs/bin/taulabsgcs`
+## Building GCS ##
 
+Build the GCS by invoking the top level makefile like this:
+
+	make gcs
+
+To run the GCS after building it:
+
+	./build/ground/gcs/bin/taulabsgcs
+
+**Note:** You should never need to run the GCS as root.
 
 ## ARM Cross-Compiler Toolchain ##
 
@@ -151,3 +160,4 @@ Then, install the Android Development Kit (ADK) into the "tools" directory withi
 If you run the following command you should see the target "Google Inc.:Google APIs:14" listed.
 
 	./tools/android-sdk-linux/tools/android list targets
+
