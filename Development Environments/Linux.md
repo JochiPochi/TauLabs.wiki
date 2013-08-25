@@ -107,7 +107,7 @@ The GCS software also depends on the Simple DirectMedia Layer (SDL) so you'll ne
 	
 The GCS also depends on JPEG libraries to render the tiles in the map widget.
 
-	sudo apt-get install libjpeg8
+	sudo apt-get install libjpeg8 libjpeg62
 
 The GCS software depends on libudev so you'll need to install the development version of this library to pick up the header files.
 
