@@ -21,3 +21,13 @@ To do this, the following steps have to be performed:
 * Go to the respective job you want to manually trigger e.g. [taulabs-pr-linux-amd64](http://jenkins.taulabs.org:8080/job/taulabs-pr-linux-amd64/)
 * Hit the "Build now" or "Build with Parameters" button (text may be localized according to your browser language settings)
 * If the build is a parametrized build, enter the git ref you want to build into the text box
+
+# How to set up jenkins and github to work together #
+
+## On github side
+* Create a dedicated user account for jenkins to access github
+* Provide "Push & Pull" access to this user for all relevant repositories
+
+## On jenkins side
+* Install "GitHub pull request builder plugin" using the jenkins plugin manager
+* Follow this setup guide: [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)
