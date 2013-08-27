@@ -3,5 +3,8 @@ You should open the /ground/ground.pro project file with Qt Creator. The next st
 
 ![Qt Creator](http://s21.postimg.org/vot5kpad3/taulabsqtcreator.png)
 
+NOTE
+If you get an error related to "backendcapabilities.h: No such file or directory" change line #include "backendcapabilities.h" to #include "phonon/backendcapabilities.h"
+
 
  
