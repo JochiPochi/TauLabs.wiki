@@ -27,6 +27,7 @@ To follow the cutting edge development here are the builds from next.  Do not us
 * [[Firmware Architecture|Firmware-Architecture-Overview]]
 * [[Contributing]]
 * [[Setting up a Development Environment|Development-Environments]]
+* [[Build and Debug GCS using Qt Creator|Build-Debug-QtCreator]]
 * [[Creating a bug report]]
 * [Doxygen Documentation for Flight Code](http://taulabs.org/TauLabs/doxygen/flight/html/index.html)
 * [[Compiling OSG|osg]]
