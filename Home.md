@@ -6,7 +6,7 @@ This is a partial list of targets that run the Tau Labs software stack.
 
 * [[Flying F3|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
 * [Quanton](http://www.quantec-networks.de/quanton/) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
-* [Sparky](https://groups.google.com/forum/#!searchin/phoenixpilot/Sparky/phoenixpilot/Yw-1yUFcoiE/O80P1omQKNMJ) - small single sided STM32F3 DIY platform. Capable or RTH and PH.
+* [[Sparky]] - small single sided STM32F3 DIY platform. Capable or RTH and PH.
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 * FlyingF4 - STM32F4 based discovery board but needs a shield to provide sensors.
 * RevoMini - OpenPilot STM32F4 based board.  Not available.
