@@ -1,10 +1,10 @@
 ## English:
 I'm working on the translation
-Go to the GEBERMENUE
+Go to the Control adjus
 Link a 3 Step Switch to an Channel. I our case Channel 5 is a good choice
 Set Offset to -60%
 ![Image 1](http://www.klick-punkte.info/download/TauLabs/6StepSwitch_1.jpg)
-Put the switch to the middle and set the GEBERWEG to symmetric 40%
+Put the switch to the middle and set the travel to symmetric 40%
 ![Image 2](http://www.klick-punkte.info/download/TauLabs/6StepSwitch_2.jpg)
 
 Have a look to the servo menu. You can see the channel showing -100, -60. -20
