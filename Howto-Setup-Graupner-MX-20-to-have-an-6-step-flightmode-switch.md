@@ -22,4 +22,4 @@ Jetzt einen freien Mischer definieren als "S"-> Kanal.
 Den Mischer auf asymmetrisch stellen und das rechte Ende auf 120 stellen. Das linke Ende bleibt auf 0.
 
 Downlaod MDL-File:
-http://www.klick-punkte.info/download/a-FPV-.mdl 
+http://www.klick-punkte.info/download/6StepSwitch.zip
