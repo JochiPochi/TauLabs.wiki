@@ -20,3 +20,6 @@ Wenn man jetzt im Servomenue schaut, sollte der Kanal -100 , -60 , -20 ergeben, 
 
 Jetzt einen freien Mischer definieren als "S"-> Kanal.
 Den Mischer auf asymmetrisch stellen und das rechte Ende auf 120 stellen. Das linke Ende bleibt auf 0.
+
+Downlaod MDL-File:
+http://www.klick-punkte.info/download/a-FPV-.mdl 
