@@ -31,3 +31,4 @@ Den Mischer auf asymmetrisch stellen und das rechte Ende auf 120 stellen. Das li
 
 Downlaod MDL-File:
 http://www.klick-punkte.info/download/TauLabs/6StepSwitch.zip
+![MX-20](http://www.klick-punkte.info/download/TauLabs/MX-20.jpg)
