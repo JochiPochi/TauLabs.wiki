@@ -1,0 +1,33 @@
+* Create your key
+`keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000`
+* List your keys
+`keytool -list -v -keystore my-release-key.keystore`
+it will output something like:
+<pre><code>Alias name: mykey
+Creation date: Sep 8, 2013
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: CN=XXX, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown
+Issuer: CN=XXX, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown
+Serial number: XXX
+Valid from: Sun Sep 08 20:55:45 WEST 2013 until: Sat Dec 07 19:55:45 WET 2013
+Certificate fingerprints:
+         MD5:  XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
+         SHA1: XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX
+         Signature algorithm name: SHA1withDSA
+         Version: 3</code></pre>
+* On your browser navigate to [Google API console](https://code.google.com/apis/console) and click "Create Project"
+![API console](http://imgur.com/FocWPV7)
+* Under "Services" enable Google Maps Android API v2 and accept terms
+![enable service](http://imgur.com/xhHty0d)
+* Under "API Access" click "Generate new Android key..."
+Fill the form with the content of the form with your SHA1 and the name of the package
+![Key input](http://imgur.com/fBqnKSe)
+* Build the android gcs in release mode
+`make androidgcs ANDROIDGCS_BUILD_CONF=release`
+* Sign the package
+`jarsigner -verbose -keystore my-release-key.keystore PATH_TO_APK/androidgcs-release-unsigned.apk mykey`
+replacing the PATH_TO_APK to where your new apk is located
+* Rename the androidgcs-release-unsigned.apk to androidgcs-release.apk and run
+` make androidgcs_install ANDROIDGCS_BUILD_CONF=release`
