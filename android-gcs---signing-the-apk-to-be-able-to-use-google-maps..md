@@ -18,12 +18,14 @@ Certificate fingerprints:
          Signature algorithm name: SHA1withDSA
          Version: 3</code></pre>
 * On your browser navigate to [Google API console](https://code.google.com/apis/console) and click "Create Project"
-![API console](http://imgur.com/FocWPV7)
+<a href="http://imgur.com/FocWPV7"><img src="http://i.imgur.com/FocWPV7.png" title="Hosted by imgur.com"/></a>
 * Under "Services" enable Google Maps Android API v2 and accept terms
-![enable service](http://imgur.com/xhHty0d)
+
+<a href="http://imgur.com/xhHty0d"><img src="http://i.imgur.com/xhHty0d.png" title="Hosted by imgur.com"/></a>
 * Under "API Access" click "Generate new Android key..."
-Fill the form with the content of the form with your SHA1 and the name of the package
-![Key input](http://imgur.com/fBqnKSe)
+* Fill the form with the content of your SHA1 and the name of the package
+<a href="http://imgur.com/fBqnKSe"><img src="http://i.imgur.com/fBqnKSe.png" title="Hosted by imgur.com"/></a>
+
 * Build the android gcs in release mode
 `make androidgcs ANDROIDGCS_BUILD_CONF=release`
 * Sign the package
