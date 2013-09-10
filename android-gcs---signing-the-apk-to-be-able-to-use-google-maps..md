@@ -25,7 +25,8 @@ Certificate fingerprints:
 * Under "API Access" click "Generate new Android key..."
 * Fill the form with the content of your SHA1 and the name of the package
 <a href="http://imgur.com/fBqnKSe"><img src="http://i.imgur.com/fBqnKSe.png" title="Hosted by imgur.com"/></a>
-* Change the NEW_VALUE on AndroidManifest.xml line `<meta-data android:name="com.google.android.maps.v2.API_KEY" android:value="NEW_VALUE"/>` with the value of your newly created API key.
+* Change the NEW_VALUE on AndroidManifest.xml line `<meta-data android:name="com.google.android.maps.v2.API_KEY" android:value="NEW_VALUE"/>` with the value of your newly created API key (red rectangle below).
+<a href="http://imgur.com/aYQcs9z"><img src="http://i.imgur.com/aYQcs9z.png" title="Hosted by imgur.com" /></a>
 * Build the android gcs in release mode
 `make androidgcs ANDROIDGCS_BUILD_CONF=release`
 * Sign the package
