@@ -6,3 +6,5 @@
 4. Add newly created directory android-sdk-macosx\platform-tools to PATH
 5. Download eclipse (On Mac OSX 10.6.8, Indigo did not work for ADT plugin)
 6. Install the ADT plug in to Eclipse following these instructions: http://developer.android.com/sdk/installing/installing-adt.html .  Select both the Developer Tools and the NDK Plugins for OSG support later (which uses the NDK)
+7. Configure your system to sign the packages and generate a valid map key:
+ [[signing your apps|android-gcs---signing-the-apk-to-be-able-to-use-google-maps.]]
