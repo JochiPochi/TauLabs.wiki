@@ -2,6 +2,12 @@
 
 Once your have a Tau Labs compatible board, it is time to get it configured and ready for flight. Please follow the steps in this section carefully and with attention to detail.  The information in this wiki is merely a guideline and may be out of date.
 
+## Planes
+
+**TODO**
+
+[[Plane-Tips-and-Tricks]]
+
 ## Multirotor
 
 **Please remove all propellers from the airframe before beginning this portion.**
