@@ -34,3 +34,11 @@ Certificate fingerprints:
 replacing the PATH_TO_APK to where your new apk is located
 * Rename the androidgcs-release-unsigned.apk to androidgcs-release.apk and run
 ` make androidgcs_install ANDROIDGCS_BUILD_CONF=release`
+
+To automatically type the password for your key create a file "ant.properties" in androidgcs
+```
+key.alias=taulabs.org
+key.store.password=your_password
+key.store=/path/to/your/key
+key.lias.password=your_password
+```
