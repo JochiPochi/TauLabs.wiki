@@ -18,7 +18,7 @@ Certificate fingerprints:
          Signature algorithm name: SHA1withDSA
          Version: 3</code></pre>
 * On your browser navigate to [Google API console](https://code.google.com/apis/console) and click "Create Project"
-<a href="http://imgur.com/FocWPV7"><img src="http://i.imgur.com/FocWPV7.png" title="Hosted by imgur.com"/></a>
+<a href="http://imgur.com/lXlvzvO"><img src="http://i.imgur.com/lXlvzvO.png" title="Hosted by imgur.com" /></a>
 * Under "Services" enable Google Maps Android API v2 and accept terms
 
 <a href="http://imgur.com/xhHty0d"><img src="http://i.imgur.com/xhHty0d.png" title="Hosted by imgur.com"/></a>
