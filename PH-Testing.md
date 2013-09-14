@@ -2,11 +2,10 @@
 
 Ok guys, so you have all volunteered to be guinea pigs.  First thing, disclaimers.  Obviously this is testing autonomous code so it might take a mind of it's own and fly to China.  I've taken as many precautions as I can to verify in any case you turn off the transmitter, it will fall from the sky.  I recommend when testing any new configuration you all verify the same thing before a real flight test.  Never fly this near any living organisms.
 
-### Step 1
+#### Initial configuration
 
-We should probably start by trying to get everyone having a reasonable behavior when using position hold.  Here are my notes for this:
-
-For INS mode we need to tune the variances.  Here is [[my configuration file|files/htfpv-sparky-nav_20130527.uav]], which was performing well. Specifically you want to get the values for INSSettings.  The gyro z-value and mag x,y values will be the two most important for that. 
+* For INS mode we need to tune the variances.  Here is [[my configuration file|files/htfpv-sparky-nav_20130527.uav]], which was performing well. Specifically you want to get the values for INSSettings.  The gyro z-value and mag x,y values will be the two most important for that. 
+* You must verify that your failsafe is working.  To do this, watch the FlightStatus.ControlSource field as you turn your transmitter on and off.  If that is not going between Transmitter and Failsafe reliably then you should not continue, because if your transmitter turns off you might have a flyaway.
 
 #### Enabling position hold:
 
