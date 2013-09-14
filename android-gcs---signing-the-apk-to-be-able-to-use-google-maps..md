@@ -30,7 +30,7 @@ Certificate fingerprints:
 * Build the android gcs in release mode
 `make androidgcs ANDROIDGCS_BUILD_CONF=release`
 * Sign the package
-`jarsigner -verbose -keystore my-release-key.keystore PATH_TO_APK/androidgcs-release-unsigned.apk mykey
+`jarsigner -verbose -keystore -sigalg SHA1withDSA -digestalg SHA1 my-release-key.keystore PATH_TO_APK/androidgcs-release-unsigned.apk mykey
 `
 replacing the PATH_TO_APK to where your new apk is located
 * Rename the androidgcs-release-unsigned.apk to androidgcs-release.apk and run
