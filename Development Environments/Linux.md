@@ -161,3 +161,17 @@ If you run the following command you should see the target "Google Inc.:Google A
 
 	./tools/android-sdk-linux/tools/android list targets
 
+## OpenOCD Debugger for STLink v2 ##
+
+**This step is only required if you are a developer and you plan to develop (and debug) code for the flight controllers or modems**.  This is a tool that will allow you to attach gdb (or eclipse) to the board so that you can halt and single step the firmware running on the board.
+
+Install the system packages required to build a new version of openocd:
+
+	sudo apt-get build-dep openocd
+
+Download, build and install the openocd tools:
+
+	make openocd_install
+
+The openocd tools will be installed into ./tools/openocd within your Tau Labs work space.
+
