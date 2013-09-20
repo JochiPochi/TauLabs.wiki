@@ -2,6 +2,13 @@ So you'd like to contribute? Wonderful! Opensource projects like these are drive
 
 If you haven't done so already, head over to the [Development Environments](development-environments) wiki page.  That page will walk you through the steps to get the code and set up a development environment.
 
+## Not a coder? ##
+
+That's not a problem.  There are several ways you can help still
+* Get an account on the forums and in IRC and help out other users
+* Contribute to the documentation on the wiki
+* [[Help test new code|Reviews-needing-flight-testing]]
+
 ## Contacting the developers? ##
 
 The developers can be found in two main places:
