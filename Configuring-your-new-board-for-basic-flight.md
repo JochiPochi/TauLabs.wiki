@@ -6,7 +6,8 @@ Once your have a Tau Labs compatible board, it is time to get it configured and 
 
 **TODO**
 
-[[Plane-Tips-and-Tricks]]
+* [[Plane-Tips-and-Tricks]]
+* [[Level Triming|Level-Triming]]
 
 ## Multirotor
 
