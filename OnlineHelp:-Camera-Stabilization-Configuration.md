@@ -30,11 +30,13 @@ Once you have rebooted your board, navigate to the configuration page to configu
 ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalChannels.jpg)
 
 **Output channel**: Specify the output channel where your servo is connected to for the Roll, Pitch or Yaw axis (or Servo1 and Servo2 for the Roll-Pitch-Mixed gimbal type).
+
 **Output Range**: Specifies how many degrees the board should rotate for the servo to move between it's neutral and maximum position. E.g. an output range of 45° will move the servo from it's neutral position to the maximum/minimum on a board rotation of 45°. This value should be tuned for your particular gimbal and servo. You also have to define the channel output range and neutral position using the **_Output Configuration_** tab.
-One of the channels is already assigned
-Icon
-If you click Save and the channel reverts back to none, this means that the output channel is already configured for something else.
-A warning indicates that a channel is already assigned.
+
+> One of the channels is already assigned
+> Icon
+> If you click Save and the channel reverts back to none, this means that the output channel is already configured for something else.
+> A warning indicates that a channel is already assigned.
 
 **Advanced Settings (Control)**
 ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalAdvancedSettings.jpg)
