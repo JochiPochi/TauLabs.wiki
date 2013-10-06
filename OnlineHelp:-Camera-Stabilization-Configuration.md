@@ -45,9 +45,12 @@ Once you have rebooted your board, navigate to the configuration page to configu
 **Stabilization Mode**:
 Attitude: The camera tracks the level for the axis while the Input Channel controls the deflection.
 AxisLock: The camera remembers the actual angle, the input controls the rate of deflection.
+
 **Input Range**: Maximum camera deflection for 100% input in Attitude mode.
+
 **Input Rate**: Maximum camera roll rate in deg/s on 100% input request.
 Response Time: Input low pass filter, this value smooths the camera movement on a stick input. The higher the value the smoother the camera will move.
+
 **MaxAxisLockRate**: Control input dead band, the camera will track the attitude as long as the control input is within this limit. If the control moves more then the specified value, then the camera will move accordingly with respect to the Input Rate.
  
 #####SSG / Super Simple Gimbal / Mixed-Roll-Pitch Gimbal
