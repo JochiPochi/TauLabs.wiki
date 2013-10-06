@@ -37,6 +37,7 @@ Once you have rebooted your board, navigate to the configuration page to configu
 > Icon
 > If you click Save and the channel reverts back to none, this means that the output channel is already configured for something else.
 > A warning indicates that a channel is already assigned.
+> ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalRevertChannel.jpg)
 
 **Advanced Settings (Control)**
 ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalAdvancedSettings.jpg)
