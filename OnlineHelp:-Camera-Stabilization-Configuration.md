@@ -3,7 +3,7 @@
 ####Introduction
 ![Camera Stabilization](www.klick-punkte.info/download/TauLabs/CameraStabLogo.png)
 The camera stabilization feature enables you to control and stabilize a camera mount or gimbal along 3 axis. Each stabilized axis can be independently controlled and tuned to your liking. The used servos can either be analog or digital and the update rate for is 100% configurable like any other output on the board.
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/CameraStab.png)
+![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/CameraStab.png)
 
 ####Configuration
 #####Inputs
