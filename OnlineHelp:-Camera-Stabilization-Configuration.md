@@ -1,7 +1,8 @@
 ###Camera Stabilization Configuration
 
 ####Introduction
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/CameraStabLogo.png)
+![Camera Stabilization]
+(http://www.klick-punkte.info/download/TauLabs/CameraStabLogo.png)
 The camera stabilization feature enables you to control and stabilize a camera mount or gimbal along 3 axis. Each stabilized axis can be independently controlled and tuned to your liking. The used servos can either be analog or digital and the update rate for is 100% configurable like any other output on the board.
 ![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/CameraStab.png)
 
@@ -14,19 +15,19 @@ Once the input channels are configured correctly, configure your output channels
 Use the _**Output Configuration**_ gadget to configure your outputs.
 
 In below example, a tricopter is configured with 2 analog servos for a stabilized gimbal. The servos will be connected to channel 5 and 6. The update rate is set at 50hz, the min. and max. on 1000µs to 2000µs respectively and the center of the servos is set on 1500µs.
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/GimbalOutput.jpg)
+![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalOutput.jpg)
 
 (warning) Please verify the channel update rate prior enabling the Camera Stabilization Module, if the module is enabled and the output rate is wrongly chosen for your servos you may damage them.
 Once you have set your outputs, click Save.
 
 #####Enable Camera Stabilization
 The configuration of the Camera Stabilization is done in the Camera Stab on the Configuration Gadget. By default, the module is not enabled so check the option, click Save and reboot your board to enable the stabilization.
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/CameraStabilizationEnable.jpg)
+![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/CameraStabilizationEnable.jpg)
 
 #####Configure Camera Stabilization
 Once you have rebooted your board, navigate to the configuration page to configure the basic and advanced settings.
 **Basic settings**
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/GimbalChannels.jpg)
+![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalChannels.jpg)
 
 **Output channel**: Specify the output channel where your servo is connected to for the Roll, Pitch or Yaw axis (or Servo1 and Servo2 for the Roll-Pitch-Mixed gimbal type).
 **Output Range**: Specifies how many degrees the board should rotate for the servo to move between it's neutral and maximum position. E.g. an output range of 45° will move the servo from it's neutral position to the maximum/minimum on a board rotation of 45°. This value should be tuned for your particular gimbal and servo. You also have to define the channel output range and neutral position using the **_Output Configuration_** tab.
