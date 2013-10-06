@@ -37,7 +37,7 @@ If you click Save and the channel reverts back to none, this means that the outp
 A warning indicates that a channel is already assigned.
 
 **Advanced Settings (Control)**
-![Camera Stabilization](www.klick-punkte.info/download/TauLabs/GimbalAdvancedSettings.jpg)
+![Camera Stabilization](http://www.klick-punkte.info/download/TauLabs/GimbalAdvancedSettings.jpg)
 
 **Input Channel**: Specify the input channel used to control the particular axis. The input channel is normally an accessory channel on your transmitter such as a pot-meter.
 **Stabilization Mode**:
