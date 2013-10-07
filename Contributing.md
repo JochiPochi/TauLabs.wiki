@@ -51,7 +51,7 @@ Once you're done with your bug-fix or feature, the last step is submitting a pul
 
 After submitting your pull request, TauLabs developers will be informed that a pull has been requested and they will review your code.  Please be patient during this stage since proper code reviews take time.  You should also be prepared to address any feedback that you get during the code review.  Once you've fixed any issues identified during review, your code will be merged into the upstream `next` branch which is where the active development lands.
 
-Please see these notes for [[coding standards]].
+Please see these notes for [[coding standards]] to make sure your new features are incorporated as quickly as possible.
 
 # Notes for various parts of the code
 
