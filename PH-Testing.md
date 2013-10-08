@@ -9,7 +9,7 @@ Ok guys, so you have all volunteered to be guinea pigs.  First thing, disclaimer
 
 #### Enabling position hold:
 
-* Make sure these modules are running: PathPlanner, VtolPathFollower, GPS (ModuleSettings->AdminState)
+* Make sure these modules are running: VtolPathFollower, GPS (ModuleSettings->AdminState)
 * Make sure you are in outdoor mode.  In StateEstimation set AttitudeFilter to INSOutdoor and NavigatationFilter to INS
 * Reboot board.  You should see attitude in the error condition if you don't have any GPS lock (defined as >= 7 satellites, PDOP <= 3.5)
 * In the attitude page, perform a 6 point calibration and save the results.  Then level your quad.
