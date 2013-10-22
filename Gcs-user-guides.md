@@ -1,0 +1,11 @@
+## Here are some guides for various tasks within GCS
+
+* [Using autotune](https://github.com/TauLabs/TauLabs/wiki/Autotune)
+* [Enabling battery monitoring](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-Battery-Configuration)
+* [Using GCS Receiver to control UAV](https://github.com/TauLabs/TauLabs/wiki/GCS-Receiver-Control)
+* [Trimming level using attitude plus](https://github.com/TauLabs/TauLabs/wiki/Level-triming)
+
+## And a few other helpful guides
+* [UBlox configuration](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
+* [Configuring MinimOSD](https://github.com/TauLabs/TauLabs/wiki/Howto-run-an-MinimOSD-with-Taulabs)
+* [Configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
