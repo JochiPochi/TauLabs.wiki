@@ -97,7 +97,7 @@ Install development libraries and tools:
 
 This may give a warning that there is no phonon backend, which can be ignored.
 
-Mind needs libusb 1.0.0 instead of libusb 0.1
+Mint needs libusb 1.0.0 instead of libusb 0.1
 
 	sudo apt-get install libusb-1.0-0-dev
 
