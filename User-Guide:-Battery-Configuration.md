@@ -14,5 +14,7 @@ Note these instructions are current for [20130811](https://github.com/TauLabs/Ta
 Sensor          |VoltageFactor|CurrentFactor
 ----------------|-------------|-------------
 AttoPilot 90A   |?            | ?
+AttoPilot 180A  |0.01290      | ?
+
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
