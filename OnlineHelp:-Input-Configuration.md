@@ -2,5 +2,6 @@
 
 ![Input Configuration](http://www.klick-punkte.info/download/TauLabs/InputSettingsLogo.png)
 
-http://wiki.openpilot.org/display/Doc/Input+Configuration
+[[Description of the different flight modes|Flightmode-Settings]]
 
+http://wiki.openpilot.org/display/Doc/Input+Configuration
