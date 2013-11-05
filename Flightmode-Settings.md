@@ -1,8 +1,7 @@
 
-## Overview of Flight Modes
 Some of these flight modes are used automatically by the FC. For example, path following will use attitude and rate modes. Relay tuning will use RelayAttitude mode.  However, most frequently these will be configured to the stabilization banks so Stabilization{1,2,3} will map to a combination of modes for each axis.
 
-## Individual modes
+## Individual axis modes
 
 ### None: 
 No stabilization on this axis. Inputs are directly passed to outputs.
@@ -33,8 +32,7 @@ This new mode is based on MultiiWii Horizon mode. It smoothly transitions from a
 ### VirtualBar: 
 This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate can be achieved. More information can be found here.
 
-### RelayRate:
-### RelayAttitude:
+### RelayRate / RelayAttitude:
 
 These modes are used by relay tuning for automatically tuning your airframe. Not recommended for normal use.
 
