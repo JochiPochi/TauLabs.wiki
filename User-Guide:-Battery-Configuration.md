@@ -15,6 +15,7 @@ Sensor          |VoltageFactor|CurrentFactor
 ----------------|-------------|-------------
 AttoPilot 90A   |?            | ?
 AttoPilot 180A  |0.012862      | ~0.11
+RCTimer 90 A |0.012540| 0.01
 
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
