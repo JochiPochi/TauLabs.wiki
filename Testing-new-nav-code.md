@@ -3,7 +3,7 @@ The new navigation code involves a lot of changes:
 * New state estimation algorithm to determine position and velocity based on some of the inertial navigation code from Ardupilot
 * New VTOL follower architecture that allows more complicated behaviors, such as a multiple stage RTH with a PH at the beginning and end and then landing at home
 
-## Selecting and tuning state estimation
+#### Selecting and tuning state estimation
 1. Set StateFilter.Filter to CompNav
 1. Enable the GPS module and make sure the GPS settings (baud rate and NMEA/UBX) match your GPS
 1. In the attitude page, perform a 6 point calibration and save the results.  Then level your quad.
