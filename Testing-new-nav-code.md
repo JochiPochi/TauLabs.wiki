@@ -27,7 +27,8 @@ There are a few settings to be familiar with in order to be adjust the path foll
 
 #### Enabling RTH
 * Set one of your flight mode positions to "ReturnToHome"
-* Make sure these modules are running: VtolPathFollower, GPS
+* Make sure these modules are running: VtolPathFollower, Geofence, GPS
+* It is **STRONGLY** recommended to enable the GeoFence module before testing this to avoid any potential for flyaway. This will cut motors at 250 m from home in the current defaults.
 * Fly, get the system hovering nicely, and enable RTH mode. Expect it to hover in place for 10 seconds, climb to 15 m (if below that), and then proceed to fly home. Once over home it will hover for 10 seconds, and then descend at 0.5 m/s.
 
 #### Important checks, preflights, gotchas:
