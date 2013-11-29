@@ -9,6 +9,8 @@ All of these platforms are fully supported and are expected to be viable environ
 
 If you have any issues setting up a development environment, **please** let us know so that we can correct any mistakes and get you up and running.
 
+If you want a quick and dirty way of starting to experiment with TauLabs code base you can try the development [virtual machine](https://github.com/TauLabs/TauLabs/wiki/Development-virtual-machine).
+
 # Getting the code #
 
 The code for this project is stored in github.  There are various ways to get the code depending on what your level of involvement is.
