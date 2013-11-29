@@ -1,5 +1,6 @@
 ### TauLabs has created a virtual machine with everything required to start developing the TauLabs code base.
 [Virtual Machine link](https://drive.google.com/file/d/0B4sbZeZwiA3DN3daUEx2WlltNHc/edit?usp=sharing)
+
 [HowTo Video](http://vimeo.com/80576390)
 
 **Presentation**:
