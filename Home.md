@@ -23,7 +23,7 @@ To follow the cutting edge development here are the builds from next.  Do not us
 * [Next builds](http://jenkins.taulabs.org/artifacts/)
 
 ## Developer Documentation ##
-
+* [[Development-virtual-machine]]
 * [[Firmware Architecture|Firmware-Architecture-Overview]]
 * [[Contributing]]
 * [[Setting up a Development Environment|Development-Environments]]
