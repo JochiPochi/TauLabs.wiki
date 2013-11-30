@@ -14,6 +14,11 @@ The new navigation code involves a lot of changes:
 #### Vtol Path Follower settings
 There are a few settings to be familiar with in order to be adjust the path follower.
 * VtolPathFollowerSettings.ThrottleControl - this is the most important setting. Start with this at false which means when you use navigation modes you still have control of throttle. This makes it easy to dump out if something is not going well.
+* Some recommend settings:
+ * VtolPathFollowerSettings.HorizontalPosPI - Kp 0.3, Ki 0, ILimit 0
+ * VtolPathFollowerSettings.HorizontalVelPI - Kp 3, Ki 0, Kd 0, ILimit 0
+ * VtolPathFollowerSettings.VelocityPosPI - Kp 0.9, Ki 0.05, ILimit 2
+ * VtolPathFollowerSettings.VerticalVelPID - Kp 0.2, Ki 0.05, Kd 0, ILimit 0.5
 
 #### Initial sanity checks:
 * Fly around medium aggressively in attitude mode and make sure your attitude behaves reasonably.  If you are having issues in regular flight then the next step will not go well.
@@ -35,7 +40,7 @@ There are a few settings to be familiar with in order to be adjust the path foll
 * Always keep throttle above minimum level while autonomous or it will automatically disarm
 * Must have solid satellite lock.  Dropping below 6 satellites or PDOP 3.5 will make it go to random places (android will announce a GPS warning and attitude error when this occurs).
 * Absolutely must be in INSOutdoor mode.  You can easily have fly away or really bad flight otherwise and currently no alarms block this.  #453
-* To get a good altitude hold, make sure your accelerometers are well calibrated.  It should be quite close to 9.81 when sitting flat.
+* To get a good altitude hold, make sure your accelerometers are well calibrated.  It should be quite close to 9.81 when sitting flat. Using the level and zero button will help with this.
 * It is RTH not RTL so always remember to set HomeLocation where you want to return to.  I recommend not saving the HomeLocation for autonomous testing.  Then it will grab the value when it gets the first good lock.
 Depending on balance of baro and GPS altitude home may not be at altitude zero so when it flies home it might hit the ground!  This needs work.  Use android to see what your home altitude is before taking off - it should be close to 0.  Android will also allow resetting just the altitude if desired.
 * Check your velocity actual down before flying.  The z-accel bias seems to cause errors in this which means you won't get a good enough vertical velocity estimate.
