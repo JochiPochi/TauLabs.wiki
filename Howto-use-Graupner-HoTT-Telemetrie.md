@@ -7,11 +7,11 @@ For using HoTT Telemetrie you have to enable one or more so called sensors:
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Sensor.png)
 
 How the sensors work, you can read in the Graupner Manual:
-* [Vario Modul](http://www.klick-punkte.info/download/TauLabs/33601_VarioModul_WEB_V1.6_EN.pdf)
-* [GPS Modul](http://www.klick-punkte.info/download/TauLabs/33600_GPS_Module_WEB_V1.6_EN.pdf)
-* [General Engine Module](http://www.klick-punkte.info/download/TauLabs/33610_General_Engine_Module_WEB_V1.5_EN.pdf)
-* [General Air Modul](http://www.klick-punkte.info/download/TauLabs/33611_General_Air_Modul_WEB_V1.6_EN.pdf)
-* [ESC Controler](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
+* [Vario](http://www.klick-punkte.info/download/TauLabs/33601_VarioModul_WEB_V1.6_EN.pdf)
+* [GPS](http://www.klick-punkte.info/download/TauLabs/33600_GPS_Module_WEB_V1.6_EN.pdf)
+* [EAM](http://www.klick-punkte.info/download/TauLabs/33610_General_Engine_Module_WEB_V1.5_EN.pdf)
+* [GAM](http://www.klick-punkte.info/download/TauLabs/33611_General_Air_Modul_WEB_V1.6_EN.pdf)
+* [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Limit.png)
 
