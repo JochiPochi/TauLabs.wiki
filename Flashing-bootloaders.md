@@ -17,7 +17,7 @@ These steps assume you have already gotten a compiled firmware and GCS for your 
 # Linux and Mac OS X
 cd into \<TauLabs\> directory and run
  
-> make openocd_git_install
+> make openocd_install
 
 That will create a local copy of openocd in your \<TauLabs\>/tools/ directory.
 You can then flash the bootloader using following command:
