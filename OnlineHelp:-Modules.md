@@ -6,7 +6,7 @@ Actual we know 5 tabs:
 - Enable
 - Misc [https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Misc](Misc)
 - [Battery] 
-(https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules---Battery)
+(https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Battery)
 - Aisspeed
 - Vibration
 
