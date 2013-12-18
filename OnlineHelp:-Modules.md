@@ -9,7 +9,7 @@ Actual we know 5 tabs:
 - Aisspeed
 - Vibration
 
-![Modules - Enable](www.klick-punkte.info\download\TauLabs\Modules_Enable.png)
+![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Enable.png)
 
 **Attation**
 When you change some of this features, you have to reboot your board!
