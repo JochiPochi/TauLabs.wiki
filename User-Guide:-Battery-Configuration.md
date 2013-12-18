@@ -9,7 +9,7 @@ Otherwise the flowing page is not enabled!
 
 ![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Battery.png)
 
-3. If you are using the battery module, then make sure the values in FlightBatterySettings are appropriate for your battery type and sensor. The gains you should use in the SensorCalibration should match your sensor (see table below).
+3. If you are using the battery module, then make sure the values in FlightBatterySettings are appropriate for your battery type and sensor. 
 4. Reboot the board.
 
 *TODO: fill this out more*
@@ -18,7 +18,6 @@ Sensor          |VoltageFactor|CurrentFactor
 ----------------|-------------|-------------
 AttoPilot 90A   |?            | ?
 AttoPilot 180A  |0.012862      | ~0.11
-RCTimer 90 A |0.012540| 0.01
-
+[http://www.rctimer.com/product_861.html](RCTimer 90 A)  |0.012540| 0.01
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
