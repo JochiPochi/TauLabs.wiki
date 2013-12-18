@@ -14,7 +14,7 @@ Otherwise the flowing page is not enabled!
 
 *TODO: fill this out more*
 
-Sensor          |VoltageFactor|VoltageOffset|CurrentFactor|CurrentOffset|URL
+Sensor          |Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset|URL
 ----------------|-------------|-------------|-------------|-------------|-----------
 AttoPilot 90A   |?            | ?           |             |             |
 AttoPilot 180A  |0.012862     |             | ~0.11       |             |
