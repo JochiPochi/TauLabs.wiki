@@ -5,7 +5,7 @@ The Modules view helps you to enable and configure special features in TauLabs.
 Actual we know 5 tabs:
 - Enable
 - Misc
-- Batterie
+- Battery
 - Aisspeed
 - Vibration
 
