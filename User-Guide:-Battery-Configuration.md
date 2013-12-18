@@ -5,7 +5,7 @@
 1. Enable the Battery module using the Modules - Enable page.
 2. Configure the ADCRouting to indicate what the channels are. This is done by setting ADCRouting->ChannelMap[ADC#] to either Disabled, BatteryVoltage, BatteryCurrent, AnalogAirspeed or Generic. Make sure that you only try and use ADC# that are valid for the board you are using.
  **REBOOT**
-Otherwise the flowing page is not enabled!
+Otherwise the following page is not enabled!
 
 ![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Battery.png)
 
@@ -16,8 +16,8 @@ Otherwise the flowing page is not enabled!
 
 Sensor          |Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset|URL
 ----------------|-------------|-------------|-------------|-------------|-----------
-AttoPilot 90A   |?            | ?           |             |             |
-AttoPilot 180A  |0.012862     |             | ~0.11       |             |
-RCTimer 90 A    |63.69 mV/Volt| -0,15 V     |0.01         | -0,6 A      |[http://www.rctimer.com/product_861.html](RCTimer 90 A)
+AttoPilot 180A  | ?           |             | ?           |             |
+AttoPilot 90A   |63.69        | -0,15       |36.60        | -0,6 A      |
+RCTimer 90 A    |63.69        | -0,15       |36.60        | -0,6 A      |[http://www.rctimer.com/product_861.html](RCTimer 90 A)
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
