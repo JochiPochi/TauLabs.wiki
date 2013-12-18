@@ -29,6 +29,7 @@ The following has been validated as providing a working build environment on Win
 3. Install the ARM Toolchain. The ARM cross compiler used to build firmware.
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS. If you install the SDK then some MinGW tools are provided.
 5. Copy DD.EXE from your DD-xxx.ZIP to your git bin folder ("c:\Program Files (x86)\Git\bin\dd.exe")
+6. Install JDK if you want to compile AndroidGCS
 
 ## Setup to build
 
