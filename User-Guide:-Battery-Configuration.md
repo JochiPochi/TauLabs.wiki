@@ -14,10 +14,10 @@ Otherwise the flowing page is not enabled!
 
 *TODO: fill this out more*
 
-Sensor          |VoltageFactor|CurrentFactor
-----------------|-------------|-------------
-AttoPilot 90A   |?            | ?
-AttoPilot 180A  |0.012862      | ~0.11
-[http://www.rctimer.com/product_861.html](RCTimer 90 A)  |0.012540| 0.01
+Sensor          |VoltageFactor|VoltageOffset|CurrentFactor|CurrentOffset|URL
+----------------|-------------|-------------|-------------|-------------|-----------
+AttoPilot 90A   |?            | ?           |             |             |
+AttoPilot 180A  |0.012862     |             | ~0.11       |             |
+RCTimer 90 A    |63.69 mV/Volt| -0,15 V     |0.01         | -0,6 A      |[http://www.rctimer.com/product_861.html](RCTimer 90 A)
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
