@@ -2,7 +2,9 @@ VCP passthrough enables your board to act like a serial port, or talk to devices
 
 There are a few steps to enable a VCP pass through:
 
-1. Map one of your board ports to ComBridge on the Board page. The ports that can be used will be specific to your board. Save the settings.
+1. Map one of your board ports to ComBridge on the Board page. The ports that can be used will be specific to your board.
+1. Set the USB_VCPPort to ComBridge
+1. Save the settings.
 1. In the modules tab enable the Com Bridge module
 1. Go to the Misc sub-tab of the Module config page and set the ComBridge baudrate to whatever baudrate your connect device is running at.
 1. Save the settings.
