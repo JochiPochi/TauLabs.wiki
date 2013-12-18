@@ -1,5 +1,15 @@
-This page should be the held site for modules.
+**Attation**
+When you click Apply or Save, the button show a red cross. This is an bug in the GCS the values are applied and saved!
 
-But until now, the ? didn't work.
+The Modules view helps you to enable and configure special features in TauLabs.
+Actual we know 5 tabs:
+- Enable
+- Misc
+- Batterie
+- Aisspeed
+- Vibration
 
-I will ask for help to get a function behind the button
+![Modules - Enable](www.klick-punkte.info\download\TauLabs\Modules_Enable.png)
+
+**Attation**
+When you change some of this features, you have to reboot your board!
