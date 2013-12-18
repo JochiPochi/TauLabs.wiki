@@ -7,7 +7,7 @@
  **REBOOT**
 Otherwise the following page is not enabled!
 
-![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Battery.png)
+![Modules - Battery](http://www.klick-punkte.info/download/TauLabs/Modules_Battery.png)
 
 3. If you are using the battery module, then make sure the values in FlightBatterySettings are appropriate for your battery type and sensor. 
 4. Reboot the board.
