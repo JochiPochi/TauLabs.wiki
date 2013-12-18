@@ -14,10 +14,10 @@ Otherwise the following page is not enabled!
 
 *TODO: fill this out more*
 
-Sensor          |Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset|URL
-----------------|-------------|-------------|-------------|-------------|-----------
-AttoPilot 180A  | ?           |             | ?           |             |
-AttoPilot 90A   |63.69        | -0,15       |36.60        | -0,6 A      |
-[RCTimer 90 A](http://www.rctimer.com/product_861.html)    |63.69        | -0,15       |36.60        | -0,6 A      |[http://www.rctimer.com/product_861.html](RCTimer 90 A)
+Sensor          |Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset
+----------------|-------------|-------------|-------------|-------------
+[AttoPilot 180A](https://www.sparkfun.com/products/10644)  | ?           |             | ?           |             
+[AttoPilot 90A](https://www.sparkfun.com/products/9028)   |63.69        | -0,15       |36.60        | -0,6 A      
+[RCTimer 90 A](http://www.rctimer.com/product_861.html)    |63.69        | -0,15       |36.60        | -0,6 A      
 
 Optionally you can enable the MAVLinkRelay module to send this information to your OSD.
