@@ -1,5 +1,6 @@
 #### Here are some guides for various tasks within GCS
 
+* [[Enable the GPS|User-Guide:-Enable-GPS]]
 * [Using autotune](https://github.com/TauLabs/TauLabs/wiki/Autotune)
 * [Enabling battery monitoring](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-Battery-Configuration)
 * [Using GCS Receiver to control UAV](https://github.com/TauLabs/TauLabs/wiki/GCS-Receiver-Control)
