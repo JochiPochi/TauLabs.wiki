@@ -67,7 +67,9 @@ DONE
 First, disable all messages
 
 Then, enable the following settings under Ublox 
-POSLLH, NAVSOL, NAVDOP, VELNED, TIMEUTC, SVINFO
+NAV-POSLLH, NAV-DOP, NAV-SOL, NAV-VELNED, NAV-TIMEUTC, NAV-SVINFO
 
 And also 
 Update rate at 100 ms.  Mode to airborne <1g 
+
+Set GPS baudrate to 115200, then change the baudarate you communicate to the GPS and then save the change to the non-volatile memory.
