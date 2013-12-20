@@ -72,4 +72,4 @@ NAV-POSLLH, NAV-DOP, NAV-SOL, NAV-VELNED, NAV-TIMEUTC, NAV-SVINFO
 And also 
 Update rate at 100 ms.  Mode to airborne <1g 
 
-Set GPS baudrate to 115200, then change the baudarate you communicate to the GPS and then save the change to the non-volatile memory.
+Set GPS baudrate to 115200, this will immediatly "break" communication to the GPS. Since you haven't saved the new baudrate setting to the non-volatile memory you need to change the baudarate you communicate to the GPS without resetting the GPS, and then save the new baudrate to the non-volatile memory.
