@@ -3,6 +3,7 @@ in process
 I start to collect information about the board: http://store.openpilot.org/home/19-openpilot-revolution-kickstarter.html
 
 **Flexi-IO**
+
 1. GND
 1. VCC_UNREG
 1. PB12 = SPI2 NSS, CAN2 RX
@@ -15,6 +16,7 @@ I start to collect information about the board: http://store.openpilot.org/home/
 1. PC9 = TIM8 CH4, PWM6
 
 **Sensor-Port**
+
 1. Gnd
 1. Vcc not connected
 1. PC1 (current), ADC0
