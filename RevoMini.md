@@ -2,6 +2,20 @@ in process
 
 I start to collect information about the board: http://store.openpilot.org/home/19-openpilot-revolution-kickstarter.html
 
+**FlexiPort**
+
+1. GND
+1. VCC
+1. TX, SCL
+1. RX, SDA
+
+**MainPort**
+
+1. GND
+1. VCC
+1. TX, SCL
+1. RX, SDA
+
 **Flexi-IO**
 
 1. GND
