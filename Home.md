@@ -9,7 +9,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [[Sparky]] - small single sided STM32F3 DIY platform. Capable or RTH and PH.
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 * [[FlyingF4|Creating a FlyingF4 from scratch]] - STM32F4 based discovery board but needs a shield to provide sensors.
-* RevoMini - OpenPilot STM32F4 based board.  Not available.
+* [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
 
 ## Getting started
 
