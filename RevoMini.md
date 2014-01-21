@@ -4,7 +4,9 @@ I start to collect information about the board: http://store.openpilot.org/home/
 
 **Flexi-IO**
 1. GND
+
 1. VCC_UNREG
+
 1. PB12 = SPI2 NSS, CAN2 RX
 1. PB13 = SPI2 SCK, CAN2 TX, USART3 CTS
 1. PB14 = SPI2 MISO, TIM12 CH1, USART3 RTS, PWM1
