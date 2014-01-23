@@ -1,4 +1,4 @@
-FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. You have to connect the receiver sensor hub port using a TTL<=>RS232 converter to the flight control.
+FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. This a replacement of real FrSKY Sensor Hub hardware.
 
 To get the module working follow these steps:
 
