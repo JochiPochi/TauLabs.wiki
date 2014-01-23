@@ -2,11 +2,11 @@ FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. You h
 
 The following has to be done to enable the module:
 1. Create a suitable connection cable with TTL<=>RS232 converter
-2. Connect RS232 side to the FrSKY receiver.
-3. Connect TTL side to a free uart
-4. Map this uart to the FrSKY sensor hub module in hardware settings
-5. Enable module in module settings
-6. Restart your flight control
+1. Connect RS232 side to the FrSKY receiver.
+1. Connect TTL side to a free uart
+1. Map this uart to the FrSKY sensor hub module in hardware settings
+1. Enable module in module settings
+1. Restart your flight control
 
 The module will send this data to the receiver:
 * altitude
