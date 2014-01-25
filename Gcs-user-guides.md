@@ -1,5 +1,7 @@
 #### Here are some guides for various tasks within GCS
 
+
+* [[Connect Reciver|User-Guide:-Connect-Receiver]]
 * [[Enable the GPS|User-Guide:-Enable-GPS]]
 * [Using autotune](https://github.com/TauLabs/TauLabs/wiki/Autotune)
 * [Enabling battery monitoring](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-Battery-Configuration)
