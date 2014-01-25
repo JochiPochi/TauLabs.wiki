@@ -1,4 +1,4 @@
-##Development Adding a new board type, flight firmware side##
+# Adding a new board type, flight firmware side
 
 (Wip) Here are the steps to add a new hardware target. This assumes that the CPU architecture is supported already.
 
