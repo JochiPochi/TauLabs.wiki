@@ -5,7 +5,7 @@ If you haven't done so already, head over to the [Development Environments](deve
 ## Not a coder? ##
 
 That's not a problem.  There are several ways you can help still
-* Get an account on the forums and in IRC and help out other users
+* Get an account on the forums and in [[IRC|irc]] and help out other users
 * Contribute to the documentation on the wiki
 * [[Help test new code|Reviews-needing-flight-testing]]
 
