@@ -1,4 +1,3 @@
-
 * The flight side code tries to stick as much as possible with the [linux kernel style](https://www.kernel.org/doc/Documentation/CodingStyle).
 * For the GCS Code we use [Qt style](http://wiki.qt-project.org/Coding_Style) and [Qt coding conventions](http://wiki.qt-project.org/Coding_Conventions)
 * Line endings with just LF
