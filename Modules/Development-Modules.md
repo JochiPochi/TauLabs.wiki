@@ -1,8 +1,8 @@
 # Overview of Available Modules #
 
 The current list of modules (with documentation) is:
-* [Autotune](Autotune)
-* [GenericI2CSensor](GenericI2CSensor)
+* [[Autotune|Development Autotune]]
+* [[GenericI2CSensor|Development GenericI2CSensor]]
 
 **Note**: Not all modules are present in all firmware images.
 
