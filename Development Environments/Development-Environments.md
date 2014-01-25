@@ -4,6 +4,7 @@ The following pages provide OS-specific instructions for setting up a developmen
 * [[Linux|Development Linux setup]]
 * [[Mac OSX|Development OSX setup]]
 * [[Windows|Development Windows setup]]
+* [[Virtual machine|Development virtual machine]]
 
 All of these platforms are fully supported and are expected to be viable environments in which to develop and test software for this project.
 
