@@ -23,7 +23,7 @@ To follow the cutting edge development here are the builds from next.  Do not us
 * [Next builds](http://jenkins.taulabs.org/artifacts/)
 
 ## Developer Documentation ##
-* [[Developer Documentation|Development:-Developer-Documentation]]
+* [[Developer Documentation|Development-Developer-Documentation]]
 * [[Creating a bug report]]
 
 ####Note: 
