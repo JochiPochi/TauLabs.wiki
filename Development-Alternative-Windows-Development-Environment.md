@@ -1,4 +1,4 @@
-The current and supported TauLabs development environment for Windows is found on the [[Windows]] page. If you deviate from those instructions the development environment probably won't work and you are on your own.
+The current and supported TauLabs development environment for Windows is found on the [[Windows|Development Windows setup]] page. If you deviate from those instructions the development environment probably won't work and you are on your own.
 
 ### Motivation
 This page is a collection of notes on the development environment for Windows that tries to explain how the components interact so that "unsupported" development environments can be built. It is intended to help people that are trying to configure their system to build Taulabs when they have conflicts with how the supported environment works.
