@@ -15,4 +15,8 @@ How the sensors work, you can read in the Graupner Manual:
 
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Limit.png)
 
+Item | Unit | EAM | GAM | ESC | GPS | Vario
+:--  | :--  |:--: |:--: |:--: |:--: |:--:
+MinSpeed| km/h |    |  | | X |   
+
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Warning.png)
