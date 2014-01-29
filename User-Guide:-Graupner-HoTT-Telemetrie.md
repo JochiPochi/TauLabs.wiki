@@ -17,29 +17,30 @@ Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
 MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km per hour
 MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km per hour
-NegDifference1    | m    |     |     |     | X   | X     | Sink rate / Sec.
-PosDifference1    | m    |     |     |     | X   | X     | Climb rate / Sec.
-NegDifference2    | m    |     |     |     | X   | X     | Sink rate / 3 Sec.
-PosDifference2    | m    |     |     |     | X   | X     | Climb rate / 3 Sec.
-MinHeight         | m    |     |     |     | X   | X     | Minimum Altitude 
-MaxHeight         | m    |     |     |     | X   | X     | Maximum Altitude
+NegDifference1    | m    |     | X   |     | X   | X     | Sink rate / Sec.
+PosDifference1    | m    |     | X   |     | X   | X     | Climb rate / Sec.
+NegDifference2    | m    |     | X   |     | X   | X     | Sink rate / 3 Sec.
+PosDifference2    | m    |     | X   |     | X   | X     | Climb rate / 3 Sec.
+MinHeight         | m    |     | X   |     | X   | X     | Minimum Altitude 
+MaxHeight         | m    |     | X   |     | X   | X     | Maximum Altitude
 MaxDistance       | m    |     |     |     | X   |       | Maximum distance in meter  
-MinPowerVoltage   | V    |    |  | |  |   
-MaxPowerVoltage   | V    |    |  | |  |   
-MinSensor1Voltage | V    |    |  | |  |   
-MaxSensor1Voltage | V    |    |  | |  |   
-MinSensor2Voltage | V    |    |  | |  |   
-MaxSensor2Voltage | V    |    |  | |  |   
-MinCellVoltage    | V    |    |  | |  |   
-MaxCurrent        | A    |    |  | |  |   
-MaxUsedCapacity   | mAh  |    |  | |  |   
-MinSensor1Temp    | C    |    |  | |  |   
-MaxSensor1Temp    | C    |    |  | |  |   
-MinSensor2Temp    | C    |    |  | |  |   
-MaxSensor2Temp    | C    |    |  | |  |   
+MinPowerVoltage   | V    | X   | X | |  |   
+MaxPowerVoltage   | V    | X   | X | |  |   
+MinSensor1Voltage | V    | X   | X | |  |   
+MaxSensor1Voltage | V    | X   | X | |  |   
+MinSensor2Voltage | V    | X   | X | |  |   
+MaxSensor2Voltage | V    | X   | X | |  |   
+MinCellVoltage    | V    | X   | X | |  |   
+MaxCellVoltage    | V    | X   | X | |  |   
+MaxCurrent        | A    | X   | X | |  |   
+MaxUsedCapacity   | mAh  | X   | X | |  |   
+MinSensor1Temp    | C    |    | X | |  |   
+MaxSensor1Temp    | C    |    | X | |  |   
+MinSensor2Temp    | C    |    | X | |  |   
+MaxSensor2Temp    | C    |    | X  | |  |   
 MaxServoTemp      | C    |    |  | |  |   
-MinRPM            | ???  |    |  | X |  |   
-MaxRPM            | ???  |    |  | X | |   
+MinRPM            | ???  | X   | X | X |  |   
+MaxRPM            | ???  | X   | X | X | |   
 MinFuel           | ml   |    |  |  |  |   
 MaxServoDifference| ???  |    |  | | X |   
 
