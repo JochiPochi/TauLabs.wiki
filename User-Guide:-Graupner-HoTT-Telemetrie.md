@@ -14,16 +14,16 @@ How the sensors work, you can read in the Graupner Manual:
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
-:--               | :--  |:--: |:--: |:--: |:--: |:--: | :--
-MinSpeed          | km/h |  |  |  | X |  |
-MaxSpeed          | km/h |  |  |  | X |  |
-NegDifference1    | m    |  |  | |  | X |Sink rate / Sec.
-PosDifference1    | m    |  |  | |  | X | Climb rate / Sec.
-NegDifference2    | m    |  |  | |  | X | Sink rate / 3 Sec.
-PosDifference2    | m    |  |  | |  | X | Climb rate / 3 Sec.
-MinHeight         | m    |  |  | | X | X | Minimum Altitude 
-MaxHeight         | m    |  |  | | X | X | Maximum Altitude
-MaxDistance       | m    |  |  | | X | | Maximum distance in meter  
+:--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
+MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km per hour
+MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km per hour
+NegDifference1    | m    |     |     |     | X   | X     | Sink rate / Sec.
+PosDifference1    | m    |     |     |     | X   | X     | Climb rate / Sec.
+NegDifference2    | m    |     |     |     | X   | X     | Sink rate / 3 Sec.
+PosDifference2    | m    |     |     |     | X   | X     | Climb rate / 3 Sec.
+MinHeight         | m    |     |     |     | X   | X     | Minimum Altitude 
+MaxHeight         | m    |     |     |     | X   | X     | Maximum Altitude
+MaxDistance       | m    |     |     |     | X   |       | Maximum distance in meter  
 MinPowerVoltage   | V    |    |  | |  |   
 MaxPowerVoltage   | V    |    |  | |  |   
 MinSensor1Voltage | V    |    |  | |  |   
