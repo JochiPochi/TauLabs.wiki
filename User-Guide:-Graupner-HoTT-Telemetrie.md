@@ -13,34 +13,34 @@ How the sensors work, you can read in the Graupner Manual:
 * [GAM](http://www.klick-punkte.info/download/TauLabs/33611_General_Air_Modul_WEB_V1.6_EN.pdf)
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
-Item | Unit | EAM | GAM | ESC | GPS | Vario
-:--  | :--  |:--: |:--: |:--: |:--: |:--:
-MinSpeed| km/h |    |  | | X |   
-MaxSpeed| km/h |    |  | | X |   
-NegDifference1| ??? |    |  | |  |   
-PosDifference1| ??? |    |  | |  |   
-NegDifference2| ??? |    |  | |  |   
-PosDifference2| ??? |    |  | |  |   
-MinHeight| m |    |  | | X | X  
-MaxHeight| m |    |  | | X | X  
-MaxDistance| km/h |    |  | | X |   
-MinPowerVoltage| V |    |  | |  |   
-MaxPowerVoltage| V |    |  | |  |   
-MinSensor1Voltage| V |    |  | |  |   
-MaxSensor1Voltage| V |    |  | |  |   
-MinSensor2Voltage| V |    |  | |  |   
-MaxSensor2Voltage| V |    |  | |  |   
-MinCellVoltage| V |    |  | |  |   
-MaxCurrent| A |    |  | |  |   
-MaxUsedCapacity| mAh |    |  | |  |   
-MinSensor1Temp| C |    |  | |  |   
-MaxSensor1Temp| C |    |  | |  |   
-MinSensor2Temp| C |    |  | |  |   
-MaxSensor2Temp| C |    |  | |  |   
-MaxServoTemp| C |    |  | |  |   
-MinRPM| ??? |    |  | X |  |   
-MaxRPM| ??? |    |  | X | |   
-MinFuel| ml |    |  |  |  |   
-MaxServoDifference| ??? |    |  | | X |   
+Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
+:--               | :--  |:--: |:--: |:--: |:--: |:--: | :--
+MinSpeed          | km/h |  |  |  | X |  |
+MaxSpeed          | km/h |  |  |  | X |  |
+NegDifference1    | m    |  |  | |  | X |Sink rate / Sec.
+PosDifference1    | m    |  |  | |  | X | Climb rate / Sec.
+NegDifference2    | m    |  |  | |  | X | Sink rate / 3 Sec.
+PosDifference2    | m    |  |  | |  | X | Climb rate / 3 Sec.
+MinHeight         | m    |  |  | | X | X | Minimum Altitude 
+MaxHeight         | m    |  |  | | X | X | Maximum Altitude
+MaxDistance       | m    |  |  | | X | | Maximum distance in meter  
+MinPowerVoltage   | V    |    |  | |  |   
+MaxPowerVoltage   | V    |    |  | |  |   
+MinSensor1Voltage | V    |    |  | |  |   
+MaxSensor1Voltage | V    |    |  | |  |   
+MinSensor2Voltage | V    |    |  | |  |   
+MaxSensor2Voltage | V    |    |  | |  |   
+MinCellVoltage    | V    |    |  | |  |   
+MaxCurrent        | A    |    |  | |  |   
+MaxUsedCapacity   | mAh  |    |  | |  |   
+MinSensor1Temp    | C    |    |  | |  |   
+MaxSensor1Temp    | C    |    |  | |  |   
+MinSensor2Temp    | C    |    |  | |  |   
+MaxSensor2Temp    | C    |    |  | |  |   
+MaxServoTemp      | C    |    |  | |  |   
+MinRPM            | ???  |    |  | X |  |   
+MaxRPM            | ???  |    |  | X | |   
+MinFuel           | ml   |    |  |  |  |   
+MaxServoDifference| ???  |    |  | | X |   
 
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Warning.png)
