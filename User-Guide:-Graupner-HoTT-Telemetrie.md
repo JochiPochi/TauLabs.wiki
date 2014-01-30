@@ -26,18 +26,18 @@ PosDifference2    | m    |     | X   |     | X   | X     | Climb rate / 3 Sec.
 MinHeight         | m    |     | X   |     | X   | X     | Minimum Altitude 
 MaxHeight         | m    |     | X   |     | X   | X     | Maximum Altitude
 MaxDistance       | m    |     |     |     | X   |       | Maximum distance in meter  
-MinPowerVoltage   | V    | X   | X   |     |     |   
-MaxPowerVoltage   | V    | X   | X   |     |     |   
+MinPowerVoltage   | V    | X   | X   |  X  |     |   
+MaxPowerVoltage   | V    | X   | X   |  X  |     |   
 MinSensor1Voltage | V    | X   | X   |     |     |   
 MaxSensor1Voltage | V    | X   | X   |     |     |   
 MinSensor2Voltage | V    | X   | X   |     |     |   
 MaxSensor2Voltage | V    | X   | X   |     |     |   
 MinCellVoltage    | V    | X   | X   |     |     |   
 MaxCellVoltage    | V    | X   | X   |     |     |   
-MaxCurrent        | A    | X   | X   |     |     |   
-MaxUsedCapacity   | mAh  | X   | X   |     |     |   
-MinSensor1Temp    | °C   |     | X   |     |     |   
-MaxSensor1Temp    | °C   |     | X   |     |     |   
+MaxCurrent        | A    | X   | X   |  X  |     |   
+MaxUsedCapacity   | mAh  | X   | X   |  X  |     |   
+MinSensor1Temp    | °C   |     | X   |  X  |     |   
+MaxSensor1Temp    | °C   |     | X   |  X  |     |   
 MinSensor2Temp    | °C   |     | X   |     |     |   
 MaxSensor2Temp    | °C   |     | X   |     |     |   
 MaxServoTemp      | °C   |     |     |     |     |   
@@ -60,22 +60,22 @@ PosDifference2    |      |  X  |     | X   | X     |
 MinHeight         |      |  X  |     | X   | X     | 
 MaxHeight         |      |  X  |     | X   | X     | 
 MaxDistance       |      |     |     | X   |       | 
-MinPowerVoltage   |  X   |  X  |     |     |       | 
-MaxPowerVoltage   |  X   |  X  |     |     |       | 
+MinPowerVoltage   |  X   |  X  |  X  |     |       | 
+MaxPowerVoltage   |  X   |  X  |  X  |     |       | 
 MinSensor1Voltage |  X   |  X  |     |     |       | 
 MaxSensor1Voltage |  X   |  X  |     |     |       | 
 MinSensor2Voltage |  X   |  X  |     |     |       | 
 MaxSensor2Voltage |  X   |  X  |     |     |       | 
 MinCellVoltage    |  X   |  X  |     |     |       | 
-MaxCurrent        |  X   |  X  |     |     |       | 
-MaxUsedCapacity   |  X   |  X  |     |     |       | 
-MinSensor1Temp    |      |  X  |     |     |       | 
-MaxSensor1Temp    |      |  X  |     |     |       | 
+MaxCurrent        |  X   |  X  |  X  |     |       | 
+MaxUsedCapacity   |  X   |  X  |  X  |     |       | 
+MinSensor1Temp    |      |  X  |  X  |     |       | 
+MaxSensor1Temp    |      |  X  |  X  |     |       | 
 MinSensor2Temp    |      |  X  |     |     |       | 
 MaxSensor2Temp    |      |  X  |     |     |       | 
 MaxServoTemp      |      |     |     |     |       | 
-MinRPM            |  X   |  X  |     |     |       | 
-MaxRPM            |  X   |  X  |     |     |       | 
+MinRPM            |  X   |  X  |  X  |     |       | 
+MaxRPM            |  X   |  X  |  X  |     |       | 
 MinFuel           |      |  X  |     |     |       | 
 MaxServoDifference|      |     |     |     |       | 
 
