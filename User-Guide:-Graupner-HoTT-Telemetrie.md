@@ -24,24 +24,24 @@ PosDifference2    | m    |     | X   |     | X   | X     | Climb rate / 3 Sec.
 MinHeight         | m    |     | X   |     | X   | X     | Minimum Altitude 
 MaxHeight         | m    |     | X   |     | X   | X     | Maximum Altitude
 MaxDistance       | m    |     |     |     | X   |       | Maximum distance in meter  
-MinPowerVoltage   | V    | X   | X | |  |   
-MaxPowerVoltage   | V    | X   | X | |  |   
-MinSensor1Voltage | V    | X   | X | |  |   
-MaxSensor1Voltage | V    | X   | X | |  |   
-MinSensor2Voltage | V    | X   | X | |  |   
-MaxSensor2Voltage | V    | X   | X | |  |   
-MinCellVoltage    | V    | X   | X | |  |   
-MaxCellVoltage    | V    | X   | X | |  |   
-MaxCurrent        | A    | X   | X | |  |   
-MaxUsedCapacity   | mAh  | X   | X | |  |   
-MinSensor1Temp    | C    |    | X | |  |   
-MaxSensor1Temp    | C    |    | X | |  |   
-MinSensor2Temp    | C    |    | X | |  |   
-MaxSensor2Temp    | C    |    | X  | |  |   
-MaxServoTemp      | C    |    |  | |  |   
-MinRPM            | ???  | X   | X | X |  |   
-MaxRPM            | ???  | X   | X | X | |   
-MinFuel           | ml   |    |  |  |  |   
-MaxServoDifference| ???  |    |  | | X |   
+MinPowerVoltage   | V    | X   | X   |     |     |   
+MaxPowerVoltage   | V    | X   | X   |     |     |   
+MinSensor1Voltage | V    | X   | X   |     |     |   
+MaxSensor1Voltage | V    | X   | X   |     |     |   
+MinSensor2Voltage | V    | X   | X   |     |     |   
+MaxSensor2Voltage | V    | X   | X   |     |     |   
+MinCellVoltage    | V    | X   | X   |     |     |   
+MaxCellVoltage    | V    | X   | X   |     |     |   
+MaxCurrent        | A    | X   | X   |     |     |   
+MaxUsedCapacity   | mAh  | X   | X   |     |     |   
+MinSensor1Temp    | °C   |     | X   |     |     |   
+MaxSensor1Temp    | °C   |     | X   |     |     |   
+MinSensor2Temp    | °C   |     | X   |     |     |   
+MaxSensor2Temp    | °C   |     | X   |     |     |   
+MaxServoTemp      | °C   |     |     |     |     |   
+MinRPM            | rpm  | X   | X   | X   |     |   
+MaxRPM            | rpm  | X   | X   | X   |     |   
+MinFuel           | ml   |     | X   |     |     |   
+MaxServoDifference| ???  |     |     |     |     |   
 
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Warning.png)
