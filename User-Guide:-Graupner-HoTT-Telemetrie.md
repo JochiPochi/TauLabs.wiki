@@ -15,7 +15,7 @@ How the sensors work, you can read in the Graupner Manual:
 
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
-MinSpeed          | km/h |     |     |     | X   |       | `Minimum speed in km/h`
+MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km/h
 MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km/h
 NegDifference1    | m    |     | X   |     | X   | X     | Sink rate / Sec.
 PosDifference1    | m    |     | X   |     | X   | X     | Climb rate / Sec.
@@ -45,3 +45,34 @@ MinFuel           | ml   |     | X   |     |     |
 MaxServoDifference| ???  |     |     |     |     |   
 
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Warning.png)
+
+Item              |  EAM | GAM | ESC | GPS | Vario | Description
+:--               | :--: |:--: |:--: |:--: |:--:   | :--
+[AltitudeBeep]|      |     |     | X   |       | 
+[MinSpeed]
+[MaxSpeed]
+[NegDifference1]
+[PosDifference1]
+[NegDifference2]
+[PosDifference2]
+[MinHeight]
+[MaxHeight]
+[MaxDistance]
+[MinPowerVoltage]
+[MaxPowerVoltage]
+[MinSensor1Voltage]
+[MaxSensor1Voltage]
+[MinSensor2Voltage]
+[MaxSensor2Voltage]
+[MinCellVoltage]
+[MaxCurrent]
+[MaxUsedCapacity]
+[MinSensor1Temp]
+[MaxSensor1Temp]
+[MinSensor2Temp]
+[MaxSensor2Temp]
+[MaxServoTemp]
+[MinRPM]
+[MaxRPM]
+[MinFuel]
+[MaxServoDifference]
