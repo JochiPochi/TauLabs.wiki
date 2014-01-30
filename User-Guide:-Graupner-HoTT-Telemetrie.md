@@ -13,6 +13,7 @@ How the sensors work, you can read in the Graupner Manual:
 * [GAM](http://www.klick-punkte.info/download/TauLabs/33611_General_Air_Modul_WEB_V1.6_EN.pdf)
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
+**Limit**
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
 MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km/h
@@ -44,35 +45,34 @@ MaxRPM            | rpm  | X   | X   | X   |     |
 MinFuel           | ml   |     | X   |     |     |   
 MaxServoDifference| ???  |     |     |     |     |   
 
-![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Warning.png)
-
+**Warning**
 Item              |  EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--: |:--: |:--: |:--: |:--:   | :--
-[AltitudeBeep]|      |     |     | X   |       | 
-[MinSpeed]
-[MaxSpeed]
-[NegDifference1]
-[PosDifference1]
-[NegDifference2]
-[PosDifference2]
-[MinHeight]
-[MaxHeight]
-[MaxDistance]
-[MinPowerVoltage]
-[MaxPowerVoltage]
-[MinSensor1Voltage]
-[MaxSensor1Voltage]
-[MinSensor2Voltage]
-[MaxSensor2Voltage]
-[MinCellVoltage]
-[MaxCurrent]
-[MaxUsedCapacity]
-[MinSensor1Temp]
-[MaxSensor1Temp]
-[MinSensor2Temp]
-[MaxSensor2Temp]
-[MaxServoTemp]
-[MinRPM]
-[MaxRPM]
-[MinFuel]
-[MaxServoDifference]
+AltitudeBeep      |      |     |     | X   |       | 
+MinSpeed          |      |     |     | X   |       | 
+MaxSpeed          |      |     |     | X   |       | 
+NegDifference1    |      |     |     | X   |       | 
+PosDifference1    |      |     |     | X   |       | 
+NegDifference2    |      |     |     | X   |       | 
+PosDifference2    |      |     |     | X   |       | 
+MinHeight         |      |     |     | X   |       | 
+MaxHeight         |      |     |     | X   |       | 
+MaxDistance       |      |     |     | X   |       | 
+MinPowerVoltage   |      |     |     | X   |       | 
+MaxPowerVoltage   |      |     |     | X   |       | 
+MinSensor1Voltage |      |     |     | X   |       | 
+MaxSensor1Voltage |      |     |     | X   |       | 
+MinSensor2Voltage |      |     |     | X   |       | 
+MaxSensor2Voltage |      |     |     | X   |       | 
+MinCellVoltage    |      |     |     | X   |       | 
+MaxCurrent        |      |     |     | X   |       | 
+MaxUsedCapacity   |      |     |     | X   |       | 
+MinSensor1Temp    |      |     |     | X   |       | 
+MaxSensor1Temp    |      |     |     | X   |       | 
+MinSensor2Temp    |      |     |     | X   |       | 
+MaxSensor2Temp    |      |     |     | X   |       | 
+MaxServoTemp      |      |     |     | X   |       | 
+MinRPM            |      |     |     | X   |       | 
+MaxRPM            |      |     |     | X   |       | 
+MinFuel           |      |     |     | X   |       | 
+MaxServoDifference|      |     |     | X   |       | 
