@@ -14,6 +14,7 @@ How the sensors work, you can read in the Graupner Manual:
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
 **Limit**
+
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
 MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km/h
@@ -46,6 +47,7 @@ MinFuel           | ml   |     | X   |     |     |
 MaxServoDifference| ???  |     |     |     |     |   
 
 **Warning**
+
 Item              |  EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--: |:--: |:--: |:--: |:--:   | :--
 AltitudeBeep      |      |     |     | X   |       | 
