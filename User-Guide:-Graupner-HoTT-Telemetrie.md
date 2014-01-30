@@ -83,5 +83,6 @@ MaxServoDifference|      |     |     |     |       |
 
 Lets make an example:
 You like to have a warning when you LiPo is going empty.
+
 1. You have to set Limit / MinPowerVoltage
 2. You have to enable Warning / MinPowerVoltage
