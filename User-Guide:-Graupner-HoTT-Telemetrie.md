@@ -14,6 +14,8 @@ How the sensors work, you can read in the Graupner Manual:
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
+Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
+Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
 MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km per hour
 MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km per hour
