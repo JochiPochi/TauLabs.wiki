@@ -13,7 +13,7 @@ How the sensors work, you can read in the Graupner Manual:
 * [GAM](http://www.klick-punkte.info/download/TauLabs/33611_General_Air_Modul_WEB_V1.6_EN.pdf)
 * [ESC](http://www.klick-punkte.info/download/TauLabs/Brushless_Control+T_EN.pdf)
 
-**Limit**
+## Limit
 
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
@@ -46,7 +46,7 @@ MaxRPM            | rpm  | X   | X   | X   |     |
 MinFuel           | ml   |     | X   |     |     |   
 MaxServoDifference| ???  |     |     |     |     |   
 
-**Warning**
+## Warning
 
 Item              |  EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--: |:--: |:--: |:--: |:--:   | :--
@@ -78,3 +78,10 @@ MinRPM            |  X   |  X  |     |     |       |
 MaxRPM            |  X   |  X  |     |     |       | 
 MinFuel           |      |  X  |     |     |       | 
 MaxServoDifference|      |     |     |     |       | 
+
+## HowTo Use
+
+Lets make an example:
+You like to have a warning when you LiPo is going empty.
+1. You have to set Limit / MinPowerVoltage
+2. You have to enable Warning / MinPowerVoltage
