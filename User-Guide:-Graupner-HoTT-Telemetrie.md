@@ -50,31 +50,31 @@ MaxServoDifference| ???  |     |     |     |     |
 
 Item              |  EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--: |:--: |:--: |:--: |:--:   | :--
-AltitudeBeep      |      |     |     | X   |       | 
+AltitudeBeep      |      |  X  |     | X   | X     | 
 MinSpeed          |      |     |     | X   |       | 
 MaxSpeed          |      |     |     | X   |       | 
-NegDifference1    |      |     |     | X   |       | 
-PosDifference1    |      |     |     | X   |       | 
-NegDifference2    |      |     |     | X   |       | 
-PosDifference2    |      |     |     | X   |       | 
-MinHeight         |      |     |     | X   |       | 
-MaxHeight         |      |     |     | X   |       | 
+NegDifference1    |      |  X  |     | X   | X     | 
+PosDifference1    |      |  X  |     | X   | X     | 
+NegDifference2    |      |  X  |     | X   | X     | 
+PosDifference2    |      |  X  |     | X   | X     | 
+MinHeight         |      |  X  |     | X   | X     | 
+MaxHeight         |      |  X  |     | X   | X     | 
 MaxDistance       |      |     |     | X   |       | 
-MinPowerVoltage   |      |     |     | X   |       | 
-MaxPowerVoltage   |      |     |     | X   |       | 
-MinSensor1Voltage |      |     |     | X   |       | 
-MaxSensor1Voltage |      |     |     | X   |       | 
-MinSensor2Voltage |      |     |     | X   |       | 
-MaxSensor2Voltage |      |     |     | X   |       | 
-MinCellVoltage    |      |     |     | X   |       | 
-MaxCurrent        |      |     |     | X   |       | 
-MaxUsedCapacity   |      |     |     | X   |       | 
-MinSensor1Temp    |      |     |     | X   |       | 
-MaxSensor1Temp    |      |     |     | X   |       | 
-MinSensor2Temp    |      |     |     | X   |       | 
-MaxSensor2Temp    |      |     |     | X   |       | 
-MaxServoTemp      |      |     |     | X   |       | 
-MinRPM            |      |     |     | X   |       | 
-MaxRPM            |      |     |     | X   |       | 
-MinFuel           |      |     |     | X   |       | 
-MaxServoDifference|      |     |     | X   |       | 
+MinPowerVoltage   |  X   |  X  |     |     |       | 
+MaxPowerVoltage   |  X   |  X  |     |     |       | 
+MinSensor1Voltage |  X   |  X  |     |     |       | 
+MaxSensor1Voltage |  X   |  X  |     |     |       | 
+MinSensor2Voltage |  X   |  X  |     |     |       | 
+MaxSensor2Voltage |  X   |  X  |     |     |       | 
+MinCellVoltage    |  X   |  X  |     |     |       | 
+MaxCurrent        |  X   |  X  |     |     |       | 
+MaxUsedCapacity   |  X   |  X  |     |     |       | 
+MinSensor1Temp    |      |  X  |     |     |       | 
+MaxSensor1Temp    |      |  X  |     |     |       | 
+MinSensor2Temp    |      |  X  |     |     |       | 
+MaxSensor2Temp    |      |  X  |     |     |       | 
+MaxServoTemp      |      |     |     |     |       | 
+MinRPM            |  X   |  X  |     |     |       | 
+MaxRPM            |  X   |  X  |     |     |       | 
+MinFuel           |      |  X  |     |     |       | 
+MaxServoDifference|      |     |     |     |       | 
