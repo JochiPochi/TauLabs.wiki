@@ -15,8 +15,8 @@ How the sensors work, you can read in the Graupner Manual:
 
 Item              | Unit | EAM | GAM | ESC | GPS | Vario | Description
 :--               | :--  |:--: |:--: |:--: |:--: |:--:   | :--
-MinSpeed          | km/h |     |     |     | X   |       | Minimum speed in km per hour
-MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km per hour
+MinSpeed          | km/h |     |     |     | X   |       | `Minimum speed in km/h`
+MaxSpeed          | km/h |     |     |     | X   |       | Maximum speed in km/h
 NegDifference1    | m    |     | X   |     | X   | X     | Sink rate / Sec.
 PosDifference1    | m    |     | X   |     | X   | X     | Climb rate / Sec.
 NegDifference2    | m    |     | X   |     | X   | X     | Sink rate / 3 Sec.
