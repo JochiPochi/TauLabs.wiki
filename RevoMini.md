@@ -9,6 +9,13 @@ I start to collect information about the board: http://store.openpilot.org/home/
 1. TX, SCL
 1. RX, SDA
 
+Pin| USART    |SPI 
+--:| :--      |:--
+1  | GND      |GND 
+2  | VCC_UNREG|VCC 
+3  | TX       |SCL
+4  | RX       |SDA
+
 ## MainPort
 
 1. GND
