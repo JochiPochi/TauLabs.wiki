@@ -1,5 +1,3 @@
-This page documents the architecture once https://github.com/TauLabs/TauLabs/pull/1054 merges
-
 The VTOL navigation is factored into a few tiers spread across two modules, described in more detail below:
 - PathPlanner (common to planes): high level module that iterates between waypoints sequentially
 - VtolPathFollower: lower level module that supports following the path as well as RTH and PH
