@@ -1,8 +1,16 @@
-## PPM, sum signal receiver
+## PPM, sum signal receiver (one wire)
 
-To connect a sum signal receiver, you have to select PPM. Receiver have to be connected to first input.
-If you are using Jeti, switch to PPM9 please! PPM16 doesn't work!
+To connect a sum signal receiver, you have to select PPM. Receiver have to be connected to first input. Thart's the best way, its easy and you have more flexibility to connect additional Hardware (Flex-Port). 
 
-## PWM, standard receiver
+## PWM, standard receiver (channel to channel)
 
-To connect a standard receiver, you have to select PWM.  
+To connect a standard receiver, you have to select PWM. 
+
+## Receiver list
+- Jeti Rsat/Rsat2    PPM, first input, switch to PPM9 please, PPM16 doesn't work!
+- Jeti R4/5/6/7/8/9  PWM, inputs 1 to 8, be aware, some another functions are disabled!
+- Graupner HoTT      ?? TODO   
+- Spectrum Satelite  ?? TODO
+- FreSky             ?? TODO
+
+have to be continue
