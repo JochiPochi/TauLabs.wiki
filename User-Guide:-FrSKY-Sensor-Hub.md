@@ -10,9 +10,21 @@ To get the module working follow these steps:
 1. Restart your flight control
 
 The module will send this data:
-* altitude
-* temperatures (from baro and from accelerometer)
-* x,y and z acceleration 
-* current, voltage and cell voltages (if battery module is enabled)
-* gps data (if gps module has a fix)
+* altitude (variable 'Alt')
+* temperatures (from baro and from accelerometer, variables 'T1' and 'T2')
+* x, y and z acceleration (variables 'AccX', 'AccY' and 'AccZ')
+* current, voltage and cell voltages (if battery module is enabled, variables 'Curr' and 'Cels')
+* gps data (if gps module has a fix, variable 'GPS Alt' latitude, longitude)
 
+see http://code.google.com/p/opentx/wiki/OpenTx_FrSky_EN#Telemetry
+
+
+**Using GPS coordinates in Google Maps**
+
+1) in Taranis radio setup set 'GPS coordinate format' to NMEA
+
+2) Taranis will display coordinates like this
+54° 12.3456 N
+12° 12.3456 E
+
+3) Enter them in Google Maps or Earth as 54.123456, 12.123456 to find the location
