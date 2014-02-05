@@ -21,10 +21,13 @@ see http://code.google.com/p/opentx/wiki/OpenTx_FrSky_EN#Telemetry
 
 **Using GPS coordinates in Google Maps**
 
-1) in Taranis radio setup set 'GPS coordinate format' to NMEA
+1. in Taranis radio setup set 'GPS coordinate format' to NMEA
 
-2) Taranis will display coordinates like this
-54° 12.3456 N
+2. Taranis will display coordinates like this<br>
+54° 12.3456 N<br>
 12° 12.3456 E
 
-3) Enter them in Google Maps or Earth as 54.123456, 12.123456 to find the location
+3. Enter them in Google Maps or Earth as 54.123456, 12.123456 to find the location
+
+
+
