@@ -21,12 +21,12 @@ The mavlink channel numbers are linked to:
 
 Support Mavlink Messages:
 
-- [HEARTBEAT](https://pixhawk.ethz.ch/mavlink/#HEARTBEAT) #0
-- [SYS_STATUS](https://pixhawk.ethz.ch/mavlink/#SYS_STATUS) #1
-- [GPS_RAW_INT](https://pixhawk.ethz.ch/mavlink/#GPS_RAW_INT) #24
-- [ATTITUDE](https://pixhawk.ethz.ch/mavlink/#ATTITUDE) #30
-- [RC_CHANNELS_RAW](https://pixhawk.ethz.ch/mavlink/#RC_CHANNELS_RAW) #35
-- [GPS_GLOBAL_ORIGIN](https://pixhawk.ethz.ch/mavlink/#GPS_GLOBAL_ORIGIN) #49
-- [VFR_HUD](https://pixhawk.ethz.ch/mavlink/#VFR_HUD) #74
+- #00 [HEARTBEAT](https://pixhawk.ethz.ch/mavlink/#HEARTBEAT)
+- #01 [SYS_STATUS](https://pixhawk.ethz.ch/mavlink/#SYS_STATUS)
+- #24 [GPS_RAW_INT](https://pixhawk.ethz.ch/mavlink/#GPS_RAW_INT)
+- #30 [ATTITUDE](https://pixhawk.ethz.ch/mavlink/#ATTITUDE)
+- #35 [RC_CHANNELS_RAW](https://pixhawk.ethz.ch/mavlink/#RC_CHANNELS_RAW)
+- #49 [GPS_GLOBAL_ORIGIN](https://pixhawk.ethz.ch/mavlink/#GPS_GLOBAL_ORIGIN)
+- #74 [VFR_HUD](https://pixhawk.ethz.ch/mavlink/#VFR_HUD)
 
 
