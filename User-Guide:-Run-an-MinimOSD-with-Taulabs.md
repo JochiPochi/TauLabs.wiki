@@ -7,7 +7,7 @@ Project Homepage: https://code.google.com/p/minimosd-extra/
 4. To switch the screens with Accessory1 select channel 8
 ![Settings](https://f.cloud.github.com/assets/2094549/927104/b58354b8-ff99-11e2-87a9-8ef3e32326f9.jpg) 
 
-The mavlink channel numbers are linked to:
+### The mavlink channel numbers are linked to:
 
 1. Throttle
 2. Roll
@@ -19,7 +19,7 @@ The mavlink channel numbers are linked to:
 8. Accessory1
 9. Accessory2(not avail on mavlink)
 
-Support Mavlink Messages:
+### Support Mavlink Messages:
 
 - #00 [HEARTBEAT](https://pixhawk.ethz.ch/mavlink/#HEARTBEAT)
 - #01 [SYS_STATUS](https://pixhawk.ethz.ch/mavlink/#SYS_STATUS)
