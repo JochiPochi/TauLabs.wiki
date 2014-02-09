@@ -4,3 +4,11 @@
 4. [Flash the firmware](Flashing-firmware)
 
 You now have a fully functional FlyingF4. Enjoy!
+
+Blink codes for the red LED
+ * 1 pulse - flash chip
+ * 2 pulses - MPU6050
+ * 3 pulses - HMC5883
+ * 4 pulses - MS5611
+ * 5 pulses - gyro I2C bus locked
+ * 6 pulses - mag/baro I2C bus locked
