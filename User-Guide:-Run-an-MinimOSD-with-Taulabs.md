@@ -18,3 +18,15 @@ The mavlink channel numbers are linked to:
 7. Accessory0
 8. Accessory1
 9. Accessory2(not avail on mavlink)
+
+Support Mavlink Messages:
+
+- [HEARTBEAT](https://pixhawk.ethz.ch/mavlink/#HEARTBEAT) #0
+- [SYS_STATUS](https://pixhawk.ethz.ch/mavlink/#SYS_STATUS) #1
+- [GPS_RAW_INT](https://pixhawk.ethz.ch/mavlink/#GPS_RAW_INT) #24
+- [ATTITUDE](https://pixhawk.ethz.ch/mavlink/#ATTITUDE) #30
+- [RC_CHANNELS_RAW](https://pixhawk.ethz.ch/mavlink/#RC_CHANNELS_RAW) #35
+- [GPS_GLOBAL_ORIGIN](https://pixhawk.ethz.ch/mavlink/#GPS_GLOBAL_ORIGIN) #49
+- [VFR_HUD](https://pixhawk.ethz.ch/mavlink/#VFR_HUD) #74
+
+
