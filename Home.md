@@ -13,18 +13,12 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 
 ## Getting started
 
-A brief guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
-
-The best place to start is to ask either on [[irc|irc]] (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).  Stable software (called master) can be found here: http://jenkins.taulabs.org/artifacts/master/ and is the best version to start with.
-
-For instructions on using the Android GCS please see the [[Android Users Guide]].
-
-To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.
-* [Next builds](http://jenkins.taulabs.org/artifacts/)
+ * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
+ * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
+ * The best place to to ask questions is either on [irc](http://taulabs.org/webchat.html) (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).
+ * For instructions on using the [Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
+ * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](http://jenkins.taulabs.org/artifacts/)
 
 ## Developer Documentation ##
 * [[Developer Documentation|Development-Developer-Documentation]]
 * [[Creating a bug report]]
-
-####Note: 
-This wiki uses Markdown. Unfortunately Gollum (the front end) does not currently provide a WYSIWYG editor so one needs to read this format: http://daringfireball.net/projects/markdown/syntax 
