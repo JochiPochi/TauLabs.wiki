@@ -15,6 +15,9 @@ Once your have a Tau Labs compatible board, it is time to get it configured and 
 
 **Please remove all propellers from the airframe before beginning this portion.**
 
+Here is a video showing demonstrating how to get started:
+[![Setup wizard demonstration](http://b.vimeocdn.com/ts/463/902/463902305_640.jpg)](https://vimeo.com/86279413)
+
 Mount your board on the airframe, and verify on the primary flight display that the image moves correctly with the airframe as you tilt it. 
 
 ### Setup Wizard
