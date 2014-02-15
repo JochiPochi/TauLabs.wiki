@@ -32,8 +32,12 @@ PicoC in Interactive-Mode
 `PWMMinSet(5,0);   /* set channel 5 Min to 0 */`
 `PWMValSet(5,10);  /* set channel 5 to 10µs pulse */`
 `while (getchar() != 27) {`
+
  `float distance = PWMValGet(1)/58.0;`
+
  `printf("Distance = %f cm\n", distance);`
+
  `delay(500);`
+
 `}`
 
