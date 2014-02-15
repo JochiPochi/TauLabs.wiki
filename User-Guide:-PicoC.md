@@ -11,3 +11,10 @@ Sorry.
  - AdminState
    - PicoC = Enable
 
+### First Test
+PicoC in Interactive-Mode 
+
+- ModuleSettings
+ - PicoCSettings
+   - Startup = OnBoot
+   - Source  = Interactive
