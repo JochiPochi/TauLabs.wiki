@@ -20,13 +20,19 @@ PicoC in Interactive-Mode
     - Source  = Interactive
 
 ### Scripts
-> #include "system.h"
-#include "pwm.h"
-PWMFreqSet(2,10); /* set channel 5-6 to 10Hz */
-PWMMinSet(5,0);   /* set channel 5 Min to 0 */
-PWMValSet(5,10);  /* set channel 5 to 10µs pulse */
-while (getchar() != 27) {
- float distance = PWMValGet(1)/58.0;
- printf("Distance = %f cm\n", distance);
- delay(500);
-}
+
+**Sonar HC-SR04**
+- PPM+PWM+ADC
+- OUT5 = Trigger, 
+- IN2 = Echo
+
+`#include "system.h"`
+`#include "pwm.h"`
+`PWMFreqSet(2,10); /* set channel 5-6 to 10Hz */`
+`PWMMinSet(5,0);   /* set channel 5 Min to 0 */`
+`PWMValSet(5,10);  /* set channel 5 to 10µs pulse */`
+`while (getchar() != 27) {`
+ `float distance = PWMValGet(1)/58.0;`
+ `printf("Distance = %f cm\n", distance);`
+ `delay(500);`
+`}`
