@@ -9,7 +9,7 @@ Sorry.
 
 - ModuleSettings
 
--- AdminState
+ - AdminState
 
---- PicoC = Enable
+  - PicoC = Enable
 
