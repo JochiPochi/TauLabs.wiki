@@ -39,3 +39,20 @@ while (getchar() != 27) {
 }
 ```
 
+**Sinus-LED via Accessorychannel**
+```
+#include "system.h"
+#include "math.h"
+
+void main() {
+ sync(0);
+ float f = 0;
+ while (!armed()) {
+  AccessoryValSet(0,sin(f));
+  f=f+0.1;
+  printf("%f\n", sin(f));
+  sync(20);
+ }
+ AccessoryValSet(0,-1);
+}
+```
