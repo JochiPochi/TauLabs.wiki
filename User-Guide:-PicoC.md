@@ -105,12 +105,3 @@ int main() {
 exit(main());
 ```
 
-### Working with PicoC
-
-Source: **File**
-
-- CTRL-A: Clear buffer, pointer to zero
-- CTRL-B: Open buffer, all input goes to the buffer now
-- CTRL-C: Block buffer, save pointer. Ctrl-B enable writing again
-- CTRL-D: Block buffer, pointer to zero
-- CTRL-E: show the howl buffer
