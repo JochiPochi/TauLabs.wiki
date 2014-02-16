@@ -44,7 +44,7 @@ while (getchar() != 27) {
 #include "system.h"
 #include "math.h"
 
-void main() {
+int main() {
  sync(0);
  float f = 0;
  while (!armed()) {
@@ -54,7 +54,10 @@ void main() {
   sync(20);
  }
  AccessoryValSet(0,-1);
+ return 0;
 }
+
+exit(main());
 ```
 
 ### Working with PicoC
