@@ -41,7 +41,7 @@ You have the following commands in USARTmode:
 - CTRL-B: Open buffer, all input goes to the buffer now
 - CTRL-C: Block buffer, save pointer. Ctrl-B enable writing again
 - CTRL-D: Block buffer, pointer to zero
-- CTRL-E: show the howl buffer
+- CTRL-E: read out the whole buffer
 
 To write a file to the buffer, use this stepps:
 1. Ctrl-A
@@ -55,11 +55,11 @@ now you can check the buffer with Ctrl-E. You should now see your source!
 
 - Data Objects
  - PicoCStatus
-   - Command = Savefile
+   - Command = SaveFile or Idle
 
 ![PicoC Status](http://www.klick-punkte.info/download/TauLabs/PicoCStatus.png)
 
-Should save the file to the flash.
+Should save the file to the flash or simply end the USARTmode.
 
 Following some example scripts.
 
@@ -84,8 +84,8 @@ while (getchar() != 27) {
 **Sinus-LED via Accessorychannel**
 
 - Out5---470R---LED---GND
-- GCS Output: Channel 5 set 0 to 20.000
-- MixerSettings / Mixer5Type / Asseccory0
+- GCS Output: Channel 5 set 0 to 20.000 and neutral to 10.000 
+- MixerSettings / Mixer5Type / Accessory0
 
 ```
 #include "system.h"
@@ -106,4 +106,3 @@ int main() {
 
 exit(main());
 ```
-
