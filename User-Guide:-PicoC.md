@@ -57,6 +57,8 @@ now you can check the buffer with Ctrl-E. You should now see your source!
  - PicoCStatus
    - Command = Savefile
 
+![PicoC Status](http://www.klick-punkte.info/download/TauLabs/PicoCStatus.png)
+
 Should save the file to the flash.
 
 Following some example scripts.
