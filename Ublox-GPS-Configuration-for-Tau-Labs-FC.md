@@ -64,12 +64,13 @@ DONE
 
 
 ## 2. Manually enable in U-Center
-First, disable all messages
+First, disable all messages (View->Configuration View->MSG)
 
-Then, enable the following settings under Ublox 
+Then, enable the following messages under Ublox 
 NAV-POSLLH, NAV-DOP, NAV-SOL, NAV-VELNED, NAV-TIMEUTC, NAV-SVINFO
 
 And also 
-Update rate at 100 ms.  Mode to airborne <1g 
+Update rate at 100 ms. (View->Configuration View->RATE)  
+Mode to airborne <1g (View->Configuration View->NAV5->Dynamic Model)
 
-Set GPS baudrate to 115200, this will immediatly "break" communication to the GPS. Since you haven't saved the new baudrate setting to the non-volatile memory you need to change the baudarate you communicate to the GPS without resetting the GPS, and then save the new baudrate to the non-volatile memory.
+Set GPS baudrate to 115200 (View->Configuration View->PRT), this will immediatly "break" communication to the GPS. Since you haven't saved the new baudrate setting to the non-volatile memory you need to change the baudarate you communicate to the GPS without resetting the GPS, and then save the new baudrate to the non-volatile memory.
