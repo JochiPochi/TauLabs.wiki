@@ -39,7 +39,6 @@ First apply external power to the flight controller.  Then, select "Radio Setup 
 
 ### First flight
 
-
 Before installing propellers, please test that everything appears to be working correctly. At this point, when looking at the System Health Gadget on the main display, everything should be green.
 
 The default arming position from the setup wizard is roll left and low throttle for one second. This should cause the status LED on the flight controller to begin blinking twice per second. As you apply throttle, the motors should all come on and respond as you expect when tilting the frame or pushing on the sticks.
@@ -47,3 +46,10 @@ The default arming position from the setup wizard is roll left and low throttle 
 **TODO: Add notes on the default flight mode configuration and the flight position stick**
 
 Once you have verified everything seems sensible, you are ready to install propellers and have your first flight.  Good luck.
+
+### Calibration
+
+After your first flight, you can get serious about the calibration. This is more important if you intend to try navigation. For simpler applications, simply using the leveling procedure described in the video above is sufficient.
+
+Here is a video showing demonstrating how to get started:
+[![Calibration demonstration](http://b.vimeocdn.com/ts/465/487/465487122_640.jpg)](https://vimeo.com/87430180)
