@@ -13,4 +13,4 @@ This offset is used during Attitude (formerly AttitudePlus) and Horizon mode.  O
 
 This mode is typically used with planes where the zero of the pitch axis may not correspond to the pitch angle required in flight to achieve level horizontal flight. However, it can be used for other airframe types if desired.
 
-You can see a demonstration of using this in the video here https://vimeo.com/87430180
+You can see a demonstration of using this in the video here https://vimeo.com/87430180#t=4m20s
