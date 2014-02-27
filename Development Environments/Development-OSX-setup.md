@@ -6,7 +6,7 @@ This page describes the procedures for setting up a OSX machine to compile _TauL
 
 In a [terminal](http://www.google.com/search?q=osx+terminal+tutorial) window, type:
 
-`ruby <(curl -fsSkL raw.github.com/mxcl/homebrew/go)`
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
 `brew install git`
 
