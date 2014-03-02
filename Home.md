@@ -1,5 +1,8 @@
 # TauLabs Wiki
 
+## Forum
+[http://forum-test.taulabs.org/](http://forum-test.taulabs.org/)
+
 ## Targets that run Tau Labs
 
 This is a partial list of targets(flight controller) that run the Tau Labs software stack.
