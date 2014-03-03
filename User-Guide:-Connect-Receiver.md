@@ -22,5 +22,5 @@ FrSky    | D8R-XP     |    PWM, PPM (8 ch)
 FrSky    | X6R     |    PWM, S.Bus (16 ch)*
 FrSky    | X8R     |    PWM, S.Bus (16 ch)*
 
-*S.Bus does not work with Revo because of a software bug
+*currently, S.Bus does not work with Revo because of a software bug
 
