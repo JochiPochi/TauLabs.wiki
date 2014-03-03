@@ -11,10 +11,16 @@ To connect a standard receiver, you have to select PWM.
 Works with a UART.
 
 ## Receiver list
-- Jeti Rsat/Rsat2    PPM, first input, switch to PPM9 please, PPM16 doesn't work!
-- Jeti R4/5/6/7/8/9  PWM, inputs 1 to 8, be aware, some another functions are disabled!
-- Graupner HoTT      PWM, inputs 1 to x, PPM (SUMO) to the last channel ( GR12 - Ch6, GR16 - CH8, .. ), SUMD to the last channel like PPM.   
-- Spectrum Satelite  ?? TODO
-- FreSky             ?? TODO
+Make|Type|Mode
+--------------|-------------|-------------
+Jeti | Rsat/Rsat2  |  PPM, first input, switch to PPM9 please, PPM16 doesn't work!
+Jeti |R4/5/6/7/8/9 | PWM, inputs 1 to 8, be aware, some another functions are disabled!
+Graupner |HoTT    |  PWM, inputs 1 to x, PPM (SUMO) to the last channel ( GR12 - Ch6, GR16 - CH8, .. ), SUMD to the last channel like PPM.   
+Spectrum| Satelite  |?? TODO
+FrSky    | D4R-II     |    PWM, PPM (8 ch)
+FrSky    | D8R-XP     |    PWM, PPM (8 ch)
+FrSky    | X6R     |    PWM, S.Bus (16 ch)*
+FrSky    | X8R     |    PWM, S.Bus (16 ch)*
 
-have to be continue
+*S.Bus does not work with Revo because of a software bug
+
