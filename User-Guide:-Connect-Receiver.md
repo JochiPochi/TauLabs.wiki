@@ -18,6 +18,7 @@ Revo: Main Port*
 
 ## Receiver list
 the following list is not exclusive, it is very likely that any Rx will work at least in PWM mode
+
 Make|Type|Mode
 --------------|-------------|-------------
 Jeti | Rsat/Rsat2  |  PPM, first input, switch to PPM9 please, PPM16 doesn't work!
