@@ -1,24 +1,29 @@
-# Adding a new board type, flight firmware side
+Here are the steps to add a new hardware target. This assumes that the CPU architecture is supported already.
 
-(Wip) Here are the steps to add a new hardware target. This assumes that the CPU architecture is supported already.
+# Firmware code changes
 
-# Board-level definitions
+The changes you will need to make for your target should be largely confined to the `flight/target/<board name>` directory. It is probably easiest to start by copying a directory of a board most similar to yours.
+
+## Board-level definitions
 
  Before being able to compile a firmware for this board, you have to configure the build environment so that the PiOS HAL is mapped to the way the MCU peripherals are configured on your target, how memory is mapped, how the target is programmed, etc.
 
-# Main Makefile
+## Main Makefile
+
+`flight/targets/<board name>/fw/Makefile`
 
 Add your board name (lowercase) to the "ALL_BOARDS" variable
 Add your board name (capitalised) to the Friendly names variable
 If necessary, exclude your board from the boot loader updater targets.
 
-# "make" directory:
+## Update the `board-info.mk` file
 
-in the "make/boards" create a directory for your target, all in lowercase
-put board-info.mk there
+`./flight/targets/<board name>/board-info/board-info.m`
 
-## what does board-info.mk contains:
-  This file defines the actual hardware chip used by the board, memory mapping, CPU frequency and programming methods. It also contains PiOS-related: board model, revision, type.
+This file defines the actual hardware chip used by the board, memory mapping, CPU frequency and programming methods. It also contains PiOS-related: board model, revision, type.
+
+This contains a lot of the meta information for your target that is packaged into the boot loader and determines details about the memory layout, as well as the unique board ID. For the board id (BOARD_TYPE) make sure you are not conflicting with the [existing targets](https://github.com/TauLabs/TauLabs/wiki/Development-Hardware-IDs).
+
 
 # "flight" directory:
 
@@ -41,19 +46,15 @@ It also contains application settings such as:
 It defines low-level hardware configuration specific to the board:
    - Clocks, IRQ, DMA
 
-## target/board_hw_defs:
+## Board hardware description and power initialization code
 
+`flight/targets/<board name>/board-info/board_hw_defs.c`
 
-add a directory with board name in lowercase
-Create a board_hw_defs.c there
+This is one of the most important files for your target, and contains the majority of the hardware mappings. See other examples for the conventions.
 
-Usage of this one ?
+`flight/targets/<board name>/fw/pios_board.c` 
 
-flight/PiOS/STM32F4xx/Libraries/CMSIS2/Device/ST/STM32F4xx/Source
-( or the relevant device if not STM43F4xx)
-
-add a directory with board name in lowercase, to put the system clock init there.
-
+This file is the one that predominantly uses board_hw_defs.c to power up the board and contains most of the remainder of the board specific information.
 
 # Bootloader
 
