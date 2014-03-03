@@ -11,9 +11,9 @@ To connect a standard receiver, you have to select PWM.
 Works with a UART.
 
 ## S.Bus
-set the UART to S.Bus in the BOARD tab and input type to S.Bus in INPUT tab
+set the UART to S.Bus in the BOARD tab and input type to S.Bus in INPUT tab<br>
 Quanton: UART2<br>
-Revo: Main Port*<br>
+Revo: Main Port*
 
 
 ## Receiver list
