@@ -6,10 +6,12 @@ To connect a sum signal receiver, you have to select PPM. Receiver have to be co
 
 To connect a standard receiver, you have to select PWM. 
 
+## SUMD, proprietary Graupner protokoll. Works with a UART.
+
 ## Receiver list
 - Jeti Rsat/Rsat2    PPM, first input, switch to PPM9 please, PPM16 doesn't work!
 - Jeti R4/5/6/7/8/9  PWM, inputs 1 to 8, be aware, some another functions are disabled!
-- Graupner HoTT      ?? TODO   
+- Graupner HoTT      PWM, inputs 1 to x, PPM (SUMO) to the last channel ( GR12 - Ch6, GR16 - CH8, .. ), SUMD to the last channel like PPM.   
 - Spectrum Satelite  ?? TODO
 - FreSky             ?? TODO
 
