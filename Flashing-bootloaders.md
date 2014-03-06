@@ -20,7 +20,10 @@ cd into \<TauLabs\> directory and run
 > make openocd_install
 
 That will create a local copy of openocd in your \<TauLabs\>/tools/ directory.
-You can then flash the bootloader using following command:
+
+Make sure udev rules are correctly setup (see [Installing udev rules](https://github.com/TauLabs/TauLabs/wiki/Development-Linux-setup#wiki-installing-udev-rules))
+
+You can then flash the bootloader using the following command:
 
 > make bl_flyingf3_program
 
