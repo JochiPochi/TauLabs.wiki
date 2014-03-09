@@ -6,6 +6,7 @@
 
 * [[Setting up a Development Environment|Development-Environments]]
 * [[Firmware Architecture|Development-Firmware-Architecture-Overview]]
+* [[Firmware Debug]]
 * [[Coding standards|Development-Coding-standards]]
 * [[Pull Requests Policy|Development-Pull-Requests-Policy]]
 
