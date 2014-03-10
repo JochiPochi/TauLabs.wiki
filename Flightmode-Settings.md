@@ -17,6 +17,8 @@ In Altitude Hold mode there is compensation for the bank angle to allow the MR t
 
 To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. Set AltitudeHoldSettings.Expo to change the stick sensitivity in the middle.
 
+See examples of this mode https://vimeo.com/88439963 and https://vimeo.com/88549064
+
 ### ReturnToHome. PositionHold and PathPlanner
 
 Ask on the forums and make sure you fully understand how to attempt this before using these modes.
