@@ -1,4 +1,25 @@
-Some of these flight modes are used automatically by the FC. For example, path following will use attitude and rate modes. Relay tuning will use RelayAttitude mode.  However, most frequently these will be configured to the stabilization banks so Stabilization{1,2,3} will map to a combination of modes for each axis.
+On the input configuration page:
+
+![Input configuration](images/gcs-control-2.png)
+
+You can select which behavior the different flight mode switches trigger, and use this to change modes while flying.
+
+## Flight Modes
+
+### Stabilized{1,2,3}
+So, for example, Stabilized1 in the photo above will use Attitude for Roll and Pitch and AxisLock for Yaw. To understand what these individual axis selections do, please read below.
+
+### Altitude Hold
+
+In this mode, by default you will be flying in a vario mode. That means that if your throttle is high the aircraft will climb and if it is low it will descend. There is a deadband around mid throttle where it will hold the current altitude and an exponential component to the range to make it less sensitive in the middle.
+
+In Altitude Hold mode there is compensation for the bank angle to allow the MR to hold altitude as it flies forward. This can be disabled with AltitudeHoldSettings.TiltCompensation.
+
+To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. Set AltitudeHoldSettings.Expo to change the stick sensitivity in the middle.
+
+### ReturnToHome. PositionHold and PathPlanner
+
+Ask on the forums and make sure you fully understand how to attempt this before using these modes.
 
 ## Individual axis modes
 
