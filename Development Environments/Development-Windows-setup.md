@@ -48,3 +48,16 @@ To enter the build environment, launch cmd.exe and type"sh" (without quotes) int
 ## Misc Notes ##
 
 * make sure the TauLabs repo doesn't reside in a deep path, the ARM tool chain appears to have a problem with long path names... C:\TauLabs works
+
+
+
+-------------------------------
+
+# WIP notes from peabody124
+
+1. Download and install [[Git|http://git-scm.com/downloads]]. Once installed, you must add this to your environmental variables PATH. Add to the "Variable value:" field C:\Program Files (x86)\Git\cmd" if that matches where you installed it.
+1. Download [[this file|http://wiki.taulabs.org/files/windows-sh.cmd]] and save it as sh.cmd in C:\Program Files (x86)\Git\cmd
+1. Download and install [[Python 2.7.3| http://www.python.org/download/releases/2.7.3]] to c:\Python27
+1. Launch cmd.exe and type "sh"
+
+At this point you should have a command shell and go to c:\ and enter `git clone git@github.com:TauLabs/TauLabs.git` to get a copy of the repository. 
