@@ -1,7 +1,7 @@
 # TauLabs Wiki
 
 ## Forum
-[http://forum-test.taulabs.org/](http://forum-test.taulabs.org/)
+[http://forum.taulabs.org/](http://forum.taulabs.org/)
 
 ## Targets that run Tau Labs
 
