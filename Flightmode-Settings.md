@@ -19,6 +19,8 @@ To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this 
 
 See examples of this mode https://vimeo.com/88439963 and https://vimeo.com/88549064
 
+*To use this, make sure you enable the AltitudeHold module and reboot, or you will have a configuration error*
+
 ### ReturnToHome. PositionHold and PathPlanner
 
 Ask on the forums and make sure you fully understand how to attempt this before using these modes.
