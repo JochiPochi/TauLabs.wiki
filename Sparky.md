@@ -3,6 +3,9 @@ See [this blog post](http://buildandcrash.blogspot.com/2013/05/sparky-testing-an
 ### The pinout out of Sparky and names of ports
 ![Pinout for Sparky](images/sparky-labeled.jpg)
 
+Version 1.1 replaces the 4 pin rcvr header with a 3 pin header and a solder bridge to select the voltage. This allows using a standard 3 pin servo cable without modification.
+![Sparky 1.1](images/sparky-v1.1.jpg)
+
 ### The schematic
 ![Schematic for Sparky](images/sparky-schematic.jpg)
 
