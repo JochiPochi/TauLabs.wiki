@@ -100,3 +100,5 @@ Indicator 1:
 Indicator 2:
 * **'-'** no Home position (you should NEVER! set the home position in gcs)
 * **'H'** Home position triggered. Now 'RTH' is possible. It still recommends taking a look at the distance and the home course before you try this. 'PH' of course works better when the number of satellites is large or a '.' next to it.
+
+![HoTT Example: Multicopter Menue](http://www.klick-punkte.info/download/TauLabs/HoTT-MultiCopter-Menue.jpg)
