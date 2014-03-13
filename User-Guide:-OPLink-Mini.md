@@ -6,7 +6,8 @@ This is the procedure for using OpenPilot OPLink Mini modems (OPLM) and/or Revo'
 
 * Hit 'Open'<br>
 for OPLM: navigate to /flight/pipextreme, select fw_pipxtreme.tlfw<br>
-for Revo: navigate to /flight/revomini, select fw_revomini.tlfw
+for Revo: navigate to /flight/revomini, select fw_revomini.tlfw<br>
+(Pipextreme was an earlier board during modem development, hence the name)
 
 * Check that the 'Loaded' box lists the firmware you want, then hit 'Flash'
 
