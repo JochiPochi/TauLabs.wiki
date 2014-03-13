@@ -1,4 +1,4 @@
-This is the procedure for using OpenPilot OPLink Mini modems and/or Revo's internal modem with TauLabs.
+This is the procedure for using OpenPilot OPLink Mini modems (OPLM) and/or Revo's internal modem with TauLabs.
 
 * Connect an antenna. Do not operate an active modem without its antenna.
 
