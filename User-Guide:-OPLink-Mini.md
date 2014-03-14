@@ -19,6 +19,7 @@ for Revo: navigate to /flight/revomini, select fw_revomini.tlfw<br>
 ![](http://www.klick-punkte.info/download/taulabs/tl_oplm_config_03.png)<br>
 <br><br>
 
+
 * When uploading has finished, hit 'Boot'
 ![](http://www.klick-punkte.info/download/taulabs/tl_oplm_config_04.png)
 <br><br>
