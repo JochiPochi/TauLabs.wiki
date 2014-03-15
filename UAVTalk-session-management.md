@@ -72,7 +72,7 @@ _**uavobject.cpp**_ file:
 * _void UAVObject::emitInstanceRemoved(UAVObject * obj)_ - emits an UAVO instance removed signal, can happen on the GCS or on the HW (not yet implemented).
 
 _**uavobjectmanager.cpp**_ file:
-* _bool UAVObjectManager::unRegisterObject(UAVDataObject* obj)_ - unregisters from the manager all objects with IDs equal and bigger than the one passed as argument, emits instanceRemoved for every removed object. **Warning**-for code integrity reasons the instances are not deleted, gadgets using instances should monitor the instanceRemoved signal and take care of house cleaning.
+* _bool UAVObjectManager::unRegisterObject(UAVDataObject* obj)_ - unregisters from the manager all objects with instance IDs equal and bigger than the one passed as argument, emits instanceRemoved for every removed object. **Warning**-for code integrity reasons the instances are not deleted, gadgets using instances should monitor the instanceRemoved signal and take care of house cleaning.
 * _QVector< QVector<UAVObject*> > UAVObjectManager::getObjectsVector()_ - kept for legacy reasons, used to be called getObjects()
 * _QVector <QVector<UAVMetaObject*> > UAVObjectManager::getMetaObjectsVector()_ - kept for legacy reasons, used to be called getMetaObjects()
 * _QVector<UAVObject*> UAVObjectManager::getObjectInstancesVector(const QString& name)_ - kept for legacy reasons, used to be called getInstancesObjects()
