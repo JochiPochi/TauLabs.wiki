@@ -56,9 +56,11 @@ This file is largely historical and more information has been migrating to `boar
    - I2C
    - Serial ports
    - USB
+
 It also contains application settings such as:
    - Temetry stack
    - RC Receiver settings (channels, protocols)
+
 It defines low-level hardware configuration specific to the board:
    - Clocks, IRQ, DMA
 
