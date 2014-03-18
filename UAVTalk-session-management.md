@@ -28,6 +28,7 @@ and as such provides:
 * All UAVOS are flagged as nonexistent on the FC.
 * connectionStatus is set to CON_SESSION_INITIALIZING.
 * SessionManaging sessionID is set by the GCS to "0" and the object is sent to the FC.
+* The FC pauses all periodic updates to save bandwidth (the FC timesout this pause after 5secs)
 * The FC answers by populating the numberOfObjects field with the number of oUAVOs it has, 
 * The GCS populates the sessionID with an ID based on unix time and the objectOfInterest field with the value "0" and sends it to the FC.
 * The FC saves the sessionID and populates the objectID and instancesID with the value from the object with the index passed by objectOfInterest field and sends it back to the GCS.
@@ -39,6 +40,7 @@ and as such provides:
 
 ### Known session:<a name="known"></a>
 * The GCS flags as present only the objects from the session that was saved and also manipulates the object instances according to that information.
+* SessionManaging object is sent from the GCS with the ObjectOfInterestIndex value set to 0xFE to pause the FC from sending periodic object updates.
 * [object retrievel](#objret) is now initiated.
 
 ### Object Retrieval:<a name="objret"></a>
@@ -46,6 +48,7 @@ and as such provides:
 * The GCS queries all settings and metadata objects flagged as present on the FC.
 * If this takes more than 5 seconds the GCS stops object retrieval.
 * The connection is flagged as MANAGED only if all the known objects were retrieved.
+* The periodic updates from the FC are resumed by sending the SessionManaging with the ObjectOfInterestIndex value set to 0xFF.
 
 ### During Connection:
 * If the hw creates a new object instance (never happens until today), the hw flags that by incrementing sessionID by 1, populating the ObjectID and instancesID fields with the values from the changed object.
