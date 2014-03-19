@@ -67,7 +67,12 @@ DONE
 First, disable all messages (View->Configuration View->MSG)
 
 Then, enable the following messages under Ublox 
-NAV-POSLLH, NAV-DOP, NAV-SOL, NAV-VELNED, NAV-TIMEUTC, NAV-SVINFO
+NAV-POSLLH
+NAV-DOP
+NAV-SOL
+NAV-VELNED
+NAV-TIMEUTC
+NAV-SVINFO
 
 And also 
 Update rate at 100 ms. (View->Configuration View->RATE)  
