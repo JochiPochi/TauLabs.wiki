@@ -36,15 +36,18 @@ You can usually go for higher values for Yaw factors.
 + Integral
 
 #####Stick Range and Limits
-+ Roll: Full stick angle (deg)
-+ Roll: Full stick rate (deg/s)
-+ Roll: Max rate attitude (deg/s)
-+ Pitch: Full stick angle (deg)
-+ Pitch: Full stick rate (deg/s)
-+ Pitch: Max rate attitude (deg/s)
-+ Yaw: Full stick angle (deg)
-+ Yaw: Full stick rate (deg/s)
-+ RoYawll: Max rate attitude (deg/s)
+When you are tuning the stabilization coefficients in the previous section, you typically want to set them as high as possible without inducing oscillation. Then you control how aggressively your aircraft flies by setting Stick and Range Limits.
+
+**Full Stick Angle (deg)**: This setting controls how many degrees of movement a full-stick movement commands _in Attitude mode only_.<BR>
+The default value is 40 degrees on the latest firmware. You can increase this value for more aggressive flying.
+This setting has no effect in the other stabilization modes (Rate, Weak Leveling, and AxisLock–see the table above).
+
+**Full Stick Rate (deg/s)**: This setting controls how many degrees per second a full-stick movement commands _in all modes except Attitude_. <BR>
+The default value is 150 degrees per second, but a higher value may be required for flips.
+This setting has no effect in the Attitude mode.
+
+**Maximum rate in attitude mode (deg/s)**: This sets the maximum rotation rate on an axis. 
+For example, if you move the stick from one extreme to the other, this setting limits how fast the movement on that axis occurs. This term should not normally require changing, but may be useful for limiting rapid movement of aerial photography ships,or for increasing stick sensitivity in attitude mode on aircraft which utilize low PID values. Despite the name, this setting has an effect in all modes.
 
 ####Expert
 ![Stabilization Configuration Expert](http://www.klick-punkte.info/download/TauLabs/Stabilization-Expert.png)
