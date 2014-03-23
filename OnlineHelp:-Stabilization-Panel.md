@@ -31,6 +31,7 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch.png)
 + Pitch: Proportional
 + Pitch: Integral
+
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll.png)
 + Roll: Proportional
 + Roll: Integral
