@@ -28,11 +28,11 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 + Derivative
 
 #####Attitude Stabilization Coefficients (Outer Loop)
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch_.png)**Pitch**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch.png)**Pitch**
 + Proportional
 + Integral
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll_.png)**Roll**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll.png)**Roll**
 + Proportional
 + Integral
 
