@@ -1,17 +1,15 @@
-###Stabilization Panel
-
 ![Stabilization Configuration](http://www.klick-punkte.info/download/TauLabs/Stabilization-Settings-Logo.png)
 
 Perhaps you start with this video:
 https://vimeo.com/25742413
 
-####Basic
+###Basic
 ![Stabilization Configuration Basic](http://www.klick-punkte.info/download/TauLabs/Stabilization-Basic.png)
 See Advanced for explanations. But remember, the values are show factor 1000 of advanced settings
-####Advanced
+###Advanced
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Stabilization-Advanced.png)
 
-#####Rate Stabilization Coefficients (Inner Loop)
+####Rate Stabilization Coefficients (Inner Loop)
 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)**Pitch** ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)**Roll**
 + Proportional: <BR>
@@ -27,14 +25,10 @@ You can usually go for higher values for Yaw factors.
 + Integral
 + Derivative
 
-#####Attitude Stabilization Coefficients (Outer Loop)
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch** ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
-+ Proportional
-+ Integral
-
+####Attitude Stabilization Coefficients (Outer Loop)
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch** 
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeYaw.png)**Yaw**
-+ Proportional
-+ Integral
 
 + Kp: The moment-by-moment difference (called the "error") between the desired rotation rate or angle and the measured rotation rate or angle is multiplied by this value. (The "p" in Kp means "proportional," a concept from control theory.)
 + Ki: The difference between the desired rotation rate or angle and the measured rotation rate or angle is multiplied by this value, just like Kp, but the value multiplied by Ki also takes into account how long the error has been present. If the error has been present longer, the value that Ki multiplies is greater. Taking into account how long an error has been present enables some "self tuning" of the aircraft. (The "i" in Ki stands for "integral," because the error value that is multiplied by Ki has been "integrated" over time.)
@@ -50,7 +44,7 @@ Kd is used only in Rate mode, not Attitude mode.
 
 If you make these settings too high, your aircraft can get twitchy or even develop oscillations. If you make the settings too low, your aircraft will respond weakly to inputs and may be unstable. When you are setting the stabilization coefficients, a good approach is to start with conservative values (such as the default values) and then gradually increase them (being mindful that they can interact) to the highest levels that don't induce oscillations.
 
-#####Stick Range and Limits
+####Stick Range and Limits
 When you are tuning the stabilization coefficients in the previous section, you typically want to set them as high as possible without inducing oscillation. Then you control how aggressively your aircraft flies by setting Stick and Range Limits.
 
 **Full Stick Angle (deg)**: This setting controls how many degrees of movement a full-stick movement commands _in Attitude mode only_.<BR>
@@ -64,7 +58,7 @@ This setting has no effect in the Attitude mode.
 **Maximum rate in attitude mode (deg/s)**: This sets the maximum rotation rate on an axis. 
 For example, if you move the stick from one extreme to the other, this setting limits how fast the movement on that axis occurs. This term should not normally require changing, but may be useful for limiting rapid movement of aerial photography ships,or for increasing stick sensitivity in attitude mode on aircraft which utilize low PID values. Despite the name, this setting has an effect in all modes.
 
-####Expert
+###Expert
 ![Stabilization Configuration Expert](http://www.klick-punkte.info/download/TauLabs/Stabilization-Expert.png)
 
 
