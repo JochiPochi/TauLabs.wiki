@@ -11,14 +11,17 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Stabilization-Advanced.png)
 
 #####Rate Stabilization Coefficients (Inner Loop)
+
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)
 + Pitch: Proportional
 + Pitch: Integral
 + Pitch: Derivative
+
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)
 + Roll: Proportional
 + Roll: Integral
 + Roll: Derivative
+
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Yaw.png)
 + Yaw: Proportional
 + Yaw: Integral
