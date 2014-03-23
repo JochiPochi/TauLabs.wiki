@@ -12,29 +12,29 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 
 #####Rate Stabilization Coefficients (Inner Loop)
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)
-+ Pitch: Proportional
-+ Pitch: Integral
-+ Pitch: Derivative
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)**Pitch**
++ Proportional
++ Integral
++ Derivative
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)
-+ Roll: Proportional
-+ Roll: Integral
-+ Roll: Derivative
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)**Roll**
++ Proportional
++ Integral
++ Derivative
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Yaw.png)
-+ Yaw: Proportional
-+ Yaw: Integral
-+ Yaw: Derivative
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Yaw.png)**Yaw**
++ Proportional
++ Integral
++ Derivative
 
 #####Attitude Stabilization Coefficients (Outer Loop)
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch.png)
-+ Pitch: Proportional
-+ Pitch: Integral
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch_.png)**Pitch**
++ Proportional
++ Integral
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll.png)
-+ Roll: Proportional
-+ Roll: Integral
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll_.png)**Roll**
++ Proportional
++ Integral
 
 + Yaw: Proportional
 + Yaw: Integral
