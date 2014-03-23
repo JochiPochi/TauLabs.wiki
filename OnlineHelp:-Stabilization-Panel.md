@@ -12,27 +12,18 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 
 #####Rate Stabilization Coefficients (Inner Loop)
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)**Pitch**
-+ Proportional
-+ Integral
-+ Derivative
-
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)**Roll**
-+ Proportional
-+ Integral
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Pitch.png)**Pitch** ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Roll.png)**Roll**
++ Proportional: Slowly raise Kp until you start seeing clear oscillations when you fly. Then lower the value by 20% or so.
++ Integral: As a rule of thumb, you can set the Ki at roughly the same value as the Kp.
 + Derivative
 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Yaw.png)**Yaw**
-+ Proportional
++ Proportional: Slowly raise Kp until you start seeing clear oscillations when you fly. Then lower the value by 20% or so. You can usually go for higher values for Yaw factors.
 + Integral
 + Derivative
 
 #####Attitude Stabilization Coefficients (Outer Loop)
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch**
-+ Proportional
-+ Integral
-
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch** ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
 + Proportional
 + Integral
 
