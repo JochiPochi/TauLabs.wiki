@@ -18,7 +18,8 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 + Derivative
 
 ![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Rate_Yaw.png)**Yaw**
-+ Proportional: Slowly raise Kp until you start seeing clear oscillations when you fly. Then lower the value by 20% or so. You can usually go for higher values for Yaw factors.
++ Proportional: 
+Slowly raise Kp until you start seeing clear oscillations when you fly. Then lower the value by 20% or so. You can usually go for higher values for Yaw factors.
 + Integral
 + Derivative
 
