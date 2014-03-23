@@ -36,7 +36,7 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 + Proportional
 + Integral
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Yaw**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeYaw.png)**Yaw**
 + Proportional
 + Integral
 
