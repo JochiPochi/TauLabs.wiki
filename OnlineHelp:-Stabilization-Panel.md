@@ -28,16 +28,17 @@ See Advanced for explanations. But remember, the values are show factor 1000 of 
 + Derivative
 
 #####Attitude Stabilization Coefficients (Outer Loop)
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Pitch.png)**Pitch**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Pitch**
 + Proportional
 + Integral
 
-![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/Attitude_Roll.png)**Roll**
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudeRoll.png)**Roll**
 + Proportional
 + Integral
 
-+ Yaw: Proportional
-+ Yaw: Integral
+![Stabilization Configuration Advanced](http://www.klick-punkte.info/download/TauLabs/AttitudePitch.png)**Yaw**
++ Proportional
++ Integral
 
 #####Stick Range and Limits
 + Roll: Full stick angle (deg)
