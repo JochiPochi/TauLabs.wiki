@@ -9,4 +9,5 @@ Version 1.1 replaces the 4 pin rcvr header with a 3 pin header and a solder brid
 ### The schematic
 ![Schematic for Sparky](images/sparky-schematic.jpg)
 
-For original PDF go [here](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky.pdf)
+Here is the [version 1.0 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.0.pdf) and the [version 2.0 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.1.pdf) as pdfs.
+ 
