@@ -11,7 +11,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [[Sparky]] - small single sided STM32F3 DIY platform. Capable or RTH and PH.
 * [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
 * [[FlyingF4|Creating a FlyingF4 from scratch]] - STM32F4 based discovery board but needs a shield to provide sensors.
-* [Quanton](http://www.quantec-networks.de/quanton/) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
+* [Quanton](http://www.quantec-networks.de/quanton/index.html) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 
 ## Getting started
