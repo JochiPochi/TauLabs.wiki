@@ -17,7 +17,7 @@ For Command Line Tools Installation for Xcode >= 4.0:
 Start Xcode and go through the initial setup.
 Once Xcode is running, go to Xcode > Preferences > Downloads > Components and install "Command Line Tools".
 
-Qt libraries 4.8.2 or higher (but not 5.x) - http://qt-project.org/downloads
+Qt libraries 5.0 or higher - http://qt-project.org/downloads
 
 Qt Creator - http://qt-project.org/downloads
 
