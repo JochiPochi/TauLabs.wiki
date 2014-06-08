@@ -117,6 +117,18 @@ The GCS software depends on libudev so you'll need to install the development ve
 
 You need to grant permission for normal users (ie. not root) to access your flight-controller boards from the GCS.  This is accomplished by installing specific udev rules for the various OpenPilot and Tau Labs boards.
 
+Check if your user is in the group "plugdev"
+
+	groups
+
+If you don't see plugdev as root add the group to your user (chage user with your pc's username)
+
+	usermod -a -G plugdev user
+
+If groud does not exist create it and try again the above step
+
+	groupadd plugdev
+
 Disconnect all flight controller boards from your PC and run these commands:
 
 	sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/45-taulabs-permissions.rules
