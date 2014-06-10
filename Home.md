@@ -22,6 +22,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
  * The best place to to ask questions is either on [irc](http://taulabs.org/webchat.html) (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).
  * For instructions on using the [Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
  * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](http://jenkins.taulabs.org/artifacts/)
+ * [[FAQs]]
 
 ## Developer Documentation ##
 * [[Developer Documentation|Development-Developer-Documentation]]
