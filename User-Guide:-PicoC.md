@@ -186,14 +186,14 @@ There are virtual header files in PicoC. They create functions for calculation a
 |long GPSPositionLatitude()|GPSPositionLatitude in ° * 10^7
 |long GPSPositionLongitude()|GPSPositionLongitue in ° * 10^7
 
-|Function (manualcontrol.h)|Description|Access Level
+|Function (manualcontrol.h)|Description|Level
 |:--- |:---|:---
 |FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m|1
 |void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 
-|Function (pwm.h)|Description|Access Level
+|Function (pwm.h)|Description|Level
 |:---|:---|:---
 |void PWMFreqSet(int c,unsigned int i)|ActuatorSettingsChannelUpdateFreq[c]=i|1
 |void PWMMinSet(int c,int i)|ActuatorSettingsChannelMin[c]=i|1
