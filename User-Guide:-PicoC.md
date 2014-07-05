@@ -1,10 +1,3 @@
-This site is a really first beginning.
-
-During startup I will collect german information that I translate a little bit later.
-But for me it's easier to do it this way ;)
-
-Sorry.
-
 ### Enable PicoC
 
 - ModuleSettings
@@ -106,3 +99,75 @@ int main() {
 
 exit(main());
 ```
+
+### Headers and Functions
+There are virtual header files in PicoC. They create functions for calculation and communication between the UAVObjects and the user script.
+
+|Header|Function|Description
+|:---:|:--- |:---
+|built-in|void printf(char *, ...)
+||char *sprintf(char *, char *, ...)
+||char *gets(char *)
+||int getchar()
+||int putchar()
+||void exit(int)| abort the script and write the value to Exit Value
+|string.h|void strcpy(char *,char *)
+||void strncpy(char *,char *,int)
+||int strcmp(char *,char *)
+||int strncmp(char *,char *,int)
+||void strcat(char *,char *)
+||char *index(char *,int)
+||char *rindex(char *,int)
+||int strlen(char *)
+|math.h|float sin(float)
+||float cos(float)
+||float tan(float)
+||float asin(float)
+||float acos(float)
+||float atan(float)
+||float sinh(float)
+||float cosh(float)
+||float tanh(float)
+||float exp(float)
+||float fabs(float)
+||float log(float)
+||float log10(float)
+||float pow(float,float)
+||float sqrt(float)
+||float round(float)
+||float ceil(float)
+||float floor(float)
+|system.h|void delay(int)|delay for given ms-value
+||void sync(int)|like delay but time synchronized. 0 resets interval
+||int armed()|returns true when FlightStatus.Armed == Armed, otherwise false
+||void AccessLevelSet(int)|set the UAVO access level. Used for security
+||void ChangeBaud(long)|changes the rate of PicoC USART
+||int TestValGet()|returns PicoCStatus.TestValue 
+||void TestValSet(int i)|set PicoCStatus.TestValue to i
+||float AccessoryValGet(int i)|returns AccessoryDesired.Instance[i].AccessoryVal
+||void AccessoryValSet(int i,float f)|sets AccessoryDesired.Instance[i].AccessoryVal to f
+||int TxChannelValGet(int i)|returns µs value of channel i from actual transmitter
+|attitudeactual.h|float AttitudeActualRoll()
+||float AttitudeActualPitch()
+||float AttitudeActualYaw()
+|baroaltitude.h|float BaroAltitudeAltitude()
+||float BaroAltitudeTemperature()
+||float BaroAltitudePressure()
+|flightbatterystate.h|float FlightBatteryStateVoltage()
+||float FlightBatteryStateCurrent()
+||float FlightBatteryStateConsumedEnergy()
+||float FlightBatteryStateEstimatedFlightTime()
+|flightstatus.h|int FlightStatusArmed()
+||int FlightStatusFlightMode()
+||int FlightStatusControlSource()
+|gpsposition.h|long GPSPositionLatitude()
+||long GPSPositionLongitude()
+|manualcontrol.h|FlightModeSet(int,int)
+||void Stabilized1Set(int,int,int)
+||void Stabilized2Set(int,int,int)
+||void Stabilized3Set(int,int,int)
+|pwm.h|void PWMFreqSet(int,unsigned int)
+||void PWMMinSet(int,int)
+||void PWMMaxSet(int,int)
+||void PWMValSet(int,int)
+||int PWMValGet(int)
