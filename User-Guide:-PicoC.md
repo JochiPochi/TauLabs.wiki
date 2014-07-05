@@ -145,22 +145,22 @@ There are virtual header files in PicoC. They create functions for calculation a
 
 |Function (system.h)|Description|
 |:--- |:---
-|void delay(int)|delay for given milliseconds
+|void delay(int)|ms-delay for given value
 |void sync(int)|like delay, but synchronized with last call. 0 resets interval
 |int armed()|true when FlightStatusArmed=Armed, otherwise false
 |void AccessLevelSet(int)|set UAVO access level. Used to secure some functions
 |void ChangeBaud(long)|changes the PicoC USART rate
 |int TestValGet()|PicoCStatusTestValue
 |void TestValSet(int i)|PicoCStatusTestValue=i
-|float AccessoryValGet(int i)|returns AccessoryDesired.Instance[i].AccessoryVal
-|void AccessoryValSet(int i,float f)|sets AccessoryDesired.Instance[i].AccessoryVal to f
-|int TxChannelValGet(int i)|returns µs value of channel i from actual transmitter
+|float AccessoryValGet(int i)|AccessoryDesiredInstance[i]AccessoryVal
+|void AccessoryValSet(int i,float f)|AccessoryDesiredInstance[i]AccessoryVal=f
+|int TxChannelValGet(int c)|µs-value of channel c from actual transmitter
 
 |Function (attitudeactual.h)|Description|
 |:--- |:---
-|float AttitudeActualRoll()|AttitudeActualRoll in degress
-|float AttitudeActualPitch()|AttitudeActualPitch in degress
-|float AttitudeActualYaw()|AttitudeActualYaw in degrees
+|float AttitudeActualRoll()|AttitudeActualRoll in °
+|float AttitudeActualPitch()|AttitudeActualPitch in °
+|float AttitudeActualYaw()|AttitudeActualYaw in °
 
 |Function (baroaltitude.h)|Description|
 |:--- |:---
@@ -183,20 +183,20 @@ There are virtual header files in PicoC. They create functions for calculation a
 
 |Function (gpsposition.h)|Description|
 |:--- |:---
-|long GPSPositionLatitude()|GPSPositionLatitude * 10^7 in degrees
-|long GPSPositionLongitude()|GPSPositionLongitue * 10^7 in degrees
+|long GPSPositionLatitude()|GPSPositionLatitude in ° * 10^7
+|long GPSPositionLongitude()|GPSPositionLongitue in ° * 10^7
 
-|Function (manualcontrol.h)|Description|
-|:--- |:---
-|FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m
-|void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)
-|void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)
-|void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)
+|Function (manualcontrol.h)|Description|Access Level
+|:--- |:---|:---
+|FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m|1
+|void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)|1
+|void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)|1
+|void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 
-|Function (pwm.h)|Description|
-|:--- |:---
-|void PWMFreqSet(int c,unsigned int i)|ActuatorSettingsChannelUpdateFreq[c]=i
-|void PWMMinSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
-|void PWMMaxSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
-|void PWMValSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
+|Function (pwm.h)|Description|Access Level
+|:---|:---|:---
+|void PWMFreqSet(int c,unsigned int i)|ActuatorSettingsChannelUpdateFreq[c]=i|1
+|void PWMMinSet(int c,int i)|ActuatorSettingsChannelMin[c]=i|1
+|void PWMMaxSet(int c,int i)|ActuatorSettingsChannelMax[c]=i|1
+|void PWMValSet(int c,int i)|ActuatorSettingsChannelNeutral[c]=i
 |int PWMValGet(int c)|µs-value from PWM input channel c
