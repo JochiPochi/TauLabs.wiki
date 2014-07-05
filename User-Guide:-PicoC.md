@@ -103,71 +103,100 @@ exit(main());
 ### Headers and Functions
 There are virtual header files in PicoC. They create functions for calculation and communication between the UAVObjects and the user script.
 
-|Header|Function|Description
-|:---:|:--- |:---
-|built-in|void printf(char *, ...)
-||char *sprintf(char *, char *, ...)
-||char *gets(char *)
-||int getchar()
-||int putchar()
-||void exit(int)| abort the script and write the value to Exit Value
-|string.h|void strcpy(char *,char *)
-||void strncpy(char *,char *,int)
-||int strcmp(char *,char *)
-||int strncmp(char *,char *,int)
-||void strcat(char *,char *)
-||char *index(char *,int)
-||char *rindex(char *,int)
-||int strlen(char *)
-|math.h|float sin(float)
-||float cos(float)
-||float tan(float)
-||float asin(float)
-||float acos(float)
-||float atan(float)
-||float sinh(float)
-||float cosh(float)
-||float tanh(float)
-||float exp(float)
-||float fabs(float)
-||float log(float)
-||float log10(float)
-||float pow(float,float)
-||float sqrt(float)
-||float round(float)
-||float ceil(float)
-||float floor(float)
-|system.h|void delay(int)|delay for given ms-value
-||void sync(int)|like delay but time synchronized. 0 resets interval
-||int armed()|returns true when FlightStatus.Armed == Armed, otherwise false
-||void AccessLevelSet(int)|set the UAVO access level. Used for security
-||void ChangeBaud(long)|changes the rate of PicoC USART
-||int TestValGet()|returns PicoCStatus.TestValue 
-||void TestValSet(int i)|set PicoCStatus.TestValue to i
-||float AccessoryValGet(int i)|returns AccessoryDesired.Instance[i].AccessoryVal
-||void AccessoryValSet(int i,float f)|sets AccessoryDesired.Instance[i].AccessoryVal to f
-||int TxChannelValGet(int i)|returns µs value of channel i from actual transmitter
-|attitudeactual.h|float AttitudeActualRoll()
-||float AttitudeActualPitch()
-||float AttitudeActualYaw()
-|baroaltitude.h|float BaroAltitudeAltitude()
-||float BaroAltitudeTemperature()
-||float BaroAltitudePressure()
-|flightbatterystate.h|float FlightBatteryStateVoltage()
-||float FlightBatteryStateCurrent()
-||float FlightBatteryStateConsumedEnergy()
-||float FlightBatteryStateEstimatedFlightTime()
-|flightstatus.h|int FlightStatusArmed()
-||int FlightStatusFlightMode()
-||int FlightStatusControlSource()
-|gpsposition.h|long GPSPositionLatitude()
-||long GPSPositionLongitude()
-|manualcontrol.h|FlightModeSet(int,int)
-||void Stabilized1Set(int,int,int)
-||void Stabilized2Set(int,int,int)
-||void Stabilized3Set(int,int,int)
-|pwm.h|void PWMFreqSet(int,unsigned int)
-||void PWMMinSet(int,int)
-||void PWMMaxSet(int,int)
-||void PWMValSet(int,int)
-||int PWMValGet(int)
+|Function (built-in)|Description
+|:--- |:---
+|char *sprintf(char *, char *, ...)|ansi c
+|char *gets(char *)|ansi c
+|int getchar()|get a char from stdIn (USART)
+|int putchar(int)|put a char to stdOut (USART), returns the same char
+|void exit(int)| abort the script and write the value to Exit Value
+
+|Function (string.h)|Description
+|:--- |:---
+|void strcpy(char *,char *)|ansi c
+|void strncpy(char *,char *,int)|ansi c
+|int strcmp(char *,char *)|ansi c
+|int strncmp(char *,char *,int)|ansi c
+|void strcat(char *,char *)|ansi c
+|char *index(char *,int)|ansi c
+|char *rindex(char *,int)|ansi c
+|int strlen(char *)|ansi c
+
+|Function(math.h)|Description
+|:--- |:---
+|float sin(float)|sine
+|float cos(float)|cosine
+|float tan(float)|tangent
+|float asin(float)|arc sine
+|float acos(float)|arc cosine
+|float atan(float)|arc tangent
+|float sinh(float)|hyperbolic sine
+|float cosh(float)|hyperbolic cosine
+|float tanh(float)|hyperbolic tangent
+|float exp(float)|e raised to the given power
+|float fabs(float)|absolute value
+|float log(float)|base 2 logarithm
+|float log10(float)|base 10 logarithm
+|float pow(float,float)|number raised to the given power
+|float sqrt(float)|square root
+|float round(float)|nearest integer
+|float ceil(float)|nearest not less integer
+|float floor(float)|nearest not greater integer
+
+|Function (system.h)|Description|
+|:--- |:---
+|void delay(int)|delay for given milliseconds
+|void sync(int)|like delay, but synchronized with last call. 0 resets interval
+|int armed()|true when FlightStatusArmed=Armed, otherwise false
+|void AccessLevelSet(int)|set UAVO access level. Used to secure some functions
+|void ChangeBaud(long)|changes the PicoC USART rate
+|int TestValGet()|PicoCStatusTestValue
+|void TestValSet(int i)|PicoCStatusTestValue=i
+|float AccessoryValGet(int i)|returns AccessoryDesired.Instance[i].AccessoryVal
+|void AccessoryValSet(int i,float f)|sets AccessoryDesired.Instance[i].AccessoryVal to f
+|int TxChannelValGet(int i)|returns µs value of channel i from actual transmitter
+
+|Function (attitudeactual.h)|Description|
+|:--- |:---
+|float AttitudeActualRoll()|AttitudeActualRoll in degress
+|float AttitudeActualPitch()|AttitudeActualPitch in degress
+|float AttitudeActualYaw()|AttitudeActualYaw in degrees
+
+|Function (baroaltitude.h)|Description|
+|:--- |:---
+|float BaroAltitudeAltitude()|BaroAltitudeAltitude in meters
+|float BaroAltitudeTemperature()|BaroAltitudeTemperature in °C
+|float BaroAltitudePressure()|BaroAltitudePressure in kPa
+
+|Function (flightbatterystate.h)|Description|
+|:--- |:---
+|float FlightBatteryStateVoltage()|FlightBatteryStateVoltage in V
+|float FlightBatteryStateCurrent()|FlightBatteryStateCurrent in A
+|float FlightBatteryStateConsumedEnergy()|FlightBatteryStateConsumedEnergy in mAh
+|float FlightBatteryStateEstimatedFlightTime()|FlightBatteryEstimatedFlightTime in sec
+
+|Function (flightstatus.h)|Description|
+|:--- |:---
+|int FlightStatusArmed()|FlightStatusArmed (enum value)
+|int FlightStatusFlightMode()|FlightStatusFlightMode (enum value)
+|int FlightStatusControlSource()|FlightStatusControlSource (enum value)
+
+|Function (gpsposition.h)|Description|
+|:--- |:---
+|long GPSPositionLatitude()|GPSPositionLatitude * 10^7 in degrees
+|long GPSPositionLongitude()|GPSPositionLongitue * 10^7 in degrees
+
+|Function (manualcontrol.h)|Description|
+|:--- |:---
+|FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m
+|void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)
+|void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)
+|void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)
+
+|Function (pwm.h)|Description|
+|:--- |:---
+|void PWMFreqSet(int c,unsigned int i)|ActuatorSettingsChannelUpdateFreq[c]=i
+|void PWMMinSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
+|void PWMMaxSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
+|void PWMValSet(int c,int i)|ActuatorSettingsChannelUpdateFreq[c]=i
+|int PWMValGet(int c)|µs-value from PWM input channel c
