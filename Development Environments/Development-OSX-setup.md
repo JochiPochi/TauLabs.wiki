@@ -14,6 +14,9 @@ Install wget to be able to use make XXX_install
 
 `brew install wget`
 
+## Clone Taulabs repository ##
+`git clone git://github.com/TauLabs/TauLabs.git`
+
 ## Download Required Programs ##
 
 Xcode. If you do not already have Xcode, the latest version can be gotten from the Apple app store.
@@ -29,9 +32,18 @@ Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
 
 SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 
-## Install Required Programs ##
-
 Install all the downloaded programs.
+
+## Automatic download&install of required programs ##
+Wget must be installed to use the following commands
+
+Qt build tools (Be careful to enter the path prompt by the script)
+
+`make qt_sdk_install`
+
+Arm cross compilation toolchain
+
+`make arm_sdk_install`
 
 ## Setup to build
 
