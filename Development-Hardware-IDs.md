@@ -20,7 +20,7 @@ Quanton | [0x86](https://github.com/TauLabs/TauLabs/blob/next/make/boards/quanto
 Sparky | [0x88](https://github.com/TauLabs/TauLabs/blob/next/make/boards/sparky/board-info.mk) | [0x02](https://github.com/TauLabs/TauLabs/blob/next/make/boards/sparky/board-info.mk) | [0x20a0](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/System/inc/pios_usb_board_data.h) | [0x41d0](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/System/inc/pios_usb_board_data.h) | 
 CoreF4 | [0x89](https://github.com/TauLabs/TauLabs/blob/next/make/boards/coref4/board-info.mk) | [0x01](https://github.com/TauLabs/TauLabs/blob/next/make/boards/coref4/board-info.mk) | [0x20a0](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/CoreF4/System/inc/pios_usb_board_data.h) | [0x4195](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/CoreF4/System/inc/pios_usb_board_data.h) | 
 AeroCore | [0x90](https://github.com/TauLabs/TauLabs/blob/next/make/boards/freedom/board-info.mk) | [0x01](https://github.com/TauLabs/TauLabs/blob/next/make/boards/freedom/board-info.mk) | [0x20a0](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/Freedom/System/inc/pios_usb_board_data.h) | [0x41d0](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/Freedom/System/inc/pios_usb_board_data.h) | 
-
+Colibri | 0x91 | 0x01 | 0x20a0 | 0x4235 | 
 
 notes:
 * BOARD_TYPE 0x00 to 0x7f is informally reserved for OpenPilot.  Tau Labs will not assign any new BOARD_TYPE values in that range.
