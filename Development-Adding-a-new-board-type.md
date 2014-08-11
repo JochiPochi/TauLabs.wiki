@@ -68,3 +68,15 @@ It defines low-level hardware configuration specific to the board:
 
 If the other files are changed properly, no changes should be needed here.
 
+# Getting your target into the main code base
+
+There are a number of requirements for adding a target to the main repository:
+
+1. clean implementation consistent with the changes above
+1. person willing to maintain that target if there are problems
+1. have your unique board ID added to the [list of targets](https://github.com/TauLabs/TauLabs/wiki/Development-Hardware-IDs)
+1. open source hardware with the hardware files included in `flight/target/<board name>/hw`
+
+Once those requirements are met, upload your code to github and [create a pull request](https://help.github.com/articles/creating-a-pull-request). 
+
+If you are unsure of things, feel free to upload your code and either point us to it on the forums or create a pull request and ask questions.
