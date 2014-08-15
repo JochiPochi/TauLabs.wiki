@@ -1,0 +1,56 @@
+FrSKY S.PORT telemetry module enables your board to send UAVO data to any FrSky receiver equipped by SmartPort.
+
+### Make the module working
+1. Make hardware connection between receiver S.PORT and FC. It differs flight controller to flight controller depending on used MCU. STM32F3 based controllers (like Sparky) can be connected directly. It means S.PORT signal wire should be directly connected to the flight controller UART Tx pin. For other controllers, you'll need following inverting circuit:
+<br>
+![inverting circuit](https://cloud.githubusercontent.com/assets/2689640/3487545/c723bd82-0486-11e4-96b1-5a9be8c3bed8.png)
+2. Map used UART to FrSKY SPort Telemetry in Board settings.
+3. Enable FrSky S.PORT telemetry module in Modules settings.
+4. Restart flight controller.
+
+### Data sended by module
+Following table is overview of all data sended by the module. OpenTx Name is equal to caption you will see on your OpenTX radio (e.g. Taranis) telemetry page.
+
+|  OpenTX Name       | Description  |
+| ------------- |-------------|
+|Hdg|True heading.|
+|Alt|Altitude relative to home location.|
+|VSpd| Vertical speed.|
+|Cell| Battery voltage divided by cell count. You have to have Battery module enabled and propperly configured.|
+|Cells| Battery voltage.|
+|Curr| Battery current. |
+|Cnsp| Consumed battery power in mAhs. This is not sended by module, but calculated by OpenTX itself by integrating Curr.|
+|T1| Baro sensor temperature.|
+|T2| GPS status. Leftmost digit encodes GPS state as follow:<br>0 - No GPS<br>1 - No fix<br>2 - 2D fix <br>3 - 3D fix<br>4 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
+|Fuel| Battery capacity remaining in percents.
+|Dist| Distance from home. This is not sended by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
+|AccX| Accelerometer X axis.|
+|AccY| Accelerometer Y axis.|
+|AccZ| Accelerometer Z axis.|
+|Lat| GPS lattitude.|
+|Lon| GPS longitude.|
+|GAlt| GPS altitude. Please note OpenTX subtracting offset from this which is equal to GAlt firstly received. This is true for displaying, but not true for logging where un-altered MSL value is logged.|
+|Spd| Horizontal ground speed. |
+|GPSTime| GPS time and date. |
+|ASpd| True airspeed. You have to have Airspeed module enabled and propperly configured to make it work|
+|RPM| This value is currently used to provide feedback about FC arming state and flight mode. Leftmost digit encodes arm state as follow:<br>0 - Disarmd<br>1 - Armed<br> Rightmost digits encodes flight mode number. To make it work propperly, you have to set propeller blade count to 1 in OpenTX settings.|
+
+### Compatibility
+##### Flight controllers
+These FCs are currently supported:
+* FlyingF3
+* Sparky
+* FlyingF4
+* Freedom
+* Quanton
+* Revolution
+* RevoMini
+
+##### OpenTx
+Successfuly tested with version 2.0.8. Some older versions had some bugs regarding telemetry.
+
+##### FrSKy receivers
+All receivers with SmartPort should be supported. I've tested this only with X8R though.
+
+### More sensors on one S.PORT
+SmartPort is enginered as bus, so theoretically it's possible to connect more sensors to it parallel with your TauLabs FC. In practice I doubt it will work, because this module basically utilize almost all defined telemetry values. It also means there is also no point in doing such thing.
