@@ -17,11 +17,3 @@ Functional differences between CC3D and discoveryf3 are:
 * discoveryf3 does not support I2C on FlexiPort (but has dedicated I2C)
 * discoveryf3 does not (yet) support USB VCP
 * discoveryf3 does not (yet) support telemetry on uart because of the missing USB vsense
-
-The prototype looks like this:
-![P1020896.JPG](http://github.com/lilvinz/OpenPilot/wiki/P1020896.JPG)
-![P1020897.JPG](http://github.com/lilvinz/OpenPilot/wiki/P1020897.JPG)
-![P1020900.JPG](http://github.com/lilvinz/OpenPilot/wiki/P1020900.JPG)
-![P1020902.JPG](http://github.com/lilvinz/OpenPilot/wiki/P1020902.JPG)
-![P1020903.JPG](http://github.com/lilvinz/OpenPilot/wiki/P1020903.JPG)
-
