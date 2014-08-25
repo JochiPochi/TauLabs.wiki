@@ -15,5 +15,3 @@ Its features are:
 
 Functional differences between CC3D and discoveryf3 are:
 * discoveryf3 does not support I2C on FlexiPort (but has dedicated I2C)
-* discoveryf3 does not (yet) support USB VCP
-* discoveryf3 does not (yet) support telemetry on uart because of the missing USB vsense
