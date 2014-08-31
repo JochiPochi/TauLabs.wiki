@@ -30,7 +30,7 @@ see http://code.google.com/p/opentx/wiki/OpenTx_FrSky_EN#Telemetry
 3. Enter them in Google Maps or Earth as 54.123456, 12.123456 to find the location
 
 
-Wiring example for Revo and D4R-II
+**Wiring example for Revo and D4R-II**
 
 ![rs232 to ttl converter wiring](https://raw.githubusercontent.com/carbogit/wiki_images/master/rs232-ttl.jpg)
 
