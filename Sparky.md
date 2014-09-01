@@ -1,4 +1,8 @@
-See [this blog post](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html) for some discussion about the early development.  Also check out [this discussion thread](https://groups.google.com/forum/#!searchin/phoenixpilot/Sparky/phoenixpilot/Yw-1yUFcoiE/O80P1omQKNMJ).
+This is a flight controller designed by Peabody124 for Tau Labs. It is designed to be small and easy to assemble, while being highly capable for acrobatic flight, altitude hold, FPV, RTH or PH.
+
+For more details on the design and development see [this blog post](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html).
+
+For information about Sparky 2.0 [go here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
 
 ### The pinout out of Sparky and names of ports
 ![Pinout for Sparky](images/sparky-labeled.jpg)
@@ -9,5 +13,5 @@ Version 1.1 replaces the 4 pin rcvr header with a 3 pin header and a solder brid
 ### The schematic
 ![Schematic for Sparky](images/sparky-schematic.jpg)
 
-Here is the [version 1.0 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.0.pdf) and the [version 2.0 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.1.pdf) as pdfs.
+Here is the [version 1.0 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.0.pdf) and the [version 1.1 schematic](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/sparky/hw/Sparky_v1.1.pdf) as pdfs.
  
