@@ -1,4 +1,4 @@
-This is a flight controller designed by Peabody124 for Tau Labs. It is designed to be small and easy to assemble, while being highly capable for acrobatic flight, altitude hold, FPV, RTH or PH.
+This is a flight controller designed by Peabody124 for Tau Labs. It is designed to be small and easy to assemble, while being highly capable for acrobatic flight, altitude hold, FPV, RTH or PH. It is open hardware and licensed as CC-BY-SA. The gerber files are available on [github](https://github.com/TauLabs/TauLabs/tree/next/flight/targets/sparky/hw).
 
 For more details on the design and development see [this blog post](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html).
 
