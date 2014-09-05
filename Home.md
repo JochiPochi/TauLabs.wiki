@@ -18,7 +18,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 
  * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
- * A greate movie you can find [[here|http://vimeo.com/86279413]]
+ * A great movie can be found [[here|http://vimeo.com/86279413]]
  * The best place to to ask questions is either on [irc](http://taulabs.org/webchat.html) (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).
  * For instructions on using the [Android GCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)  please see the [[Android Users Guide]].
  * To follow the cutting edge development here are the builds from next.  Do not use these unless you know what you are doing.  [Next builds](http://jenkins.taulabs.org/artifacts/)
