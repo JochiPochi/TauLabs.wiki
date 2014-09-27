@@ -14,7 +14,7 @@
 1. Reset TX trims to 0.
 
 ## Second flight in stabilized modes
-1. Do not use Attitude modes. Use AttitudePlus only.
+1. Use Attitude modes. (because AttitudePlus is gone).
 2. Test that flight behavior in manual control is still trimmed properly. 
 3. Fly and tune pitch and roll rate P for good behavior
 4. Fly and tune pitch and roll attitude PI for good behavior. Set I at 1/2 to 1/4 of P.
