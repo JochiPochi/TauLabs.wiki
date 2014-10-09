@@ -1,3 +1,6 @@
+**Note: this process is not reliable due to delays from the bootloader. It is recommended that you perform binding of your receiver to your transmitter using an external receiver first and then skip this step.**
+
+
 Binding satellite receivers can be a tricky process, to find the combination of bind pulses and protocols that produces a good signal. This difficultly comes from the fact the protocol is not well documented, nor are the receivers. If possible, it is much easier to use the traditional bind procedure your transmitter recommends with the satellite attached to a standard receiver.
 
 TODO: explain the steps of using the bind pulses
