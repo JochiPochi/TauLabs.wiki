@@ -8,8 +8,8 @@ FrSKY S.PORT telemetry module enables your board to send UAVO data to any FrSky 
 3. Enable FrSky S.PORT telemetry module in Modules settings.
 4. Restart flight controller.
 
-### Data sended by module
-Following table is overview of all data sended by the module. OpenTx Name is equal to caption you will see on your OpenTX radio (e.g. Taranis) telemetry page.
+### Data sent by module
+Following table is overview of all data sent by the module. OpenTx Name is equal to caption you will see on your OpenTX radio (e.g. Taranis) telemetry page.
 
 |  OpenTX Name       | Description  |
 | ------------- |-------------|
@@ -19,11 +19,11 @@ Following table is overview of all data sended by the module. OpenTx Name is equ
 |Cell| Battery voltage divided by cell count. You have to have Battery module enabled and propperly configured.|
 |Cells| Battery voltage.|
 |Curr| Battery current. |
-|Cnsp| Consumed battery power in mAhs. This is not sended by module, but calculated by OpenTX itself by integrating Curr.|
+|Cnsp| Consumed battery power in mAhs. This is not sent by module, but calculated by OpenTX itself by integrating Curr.|
 |T1| Baro sensor temperature.|
 |T2| GPS status. Leftmost digit encodes GPS state as follow:<br>0 - No GPS<br>1 - No fix<br>2 - 2D fix <br>3 - 3D fix<br>4 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
 |Fuel| Battery capacity remaining in percents.
-|Dist| Distance from home. This is not sended by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
+|Dist| Distance from home. This is not sent by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
 |AccX| Accelerometer X axis.|
 |AccY| Accelerometer Y axis.|
 |AccZ| Accelerometer Z axis.|
