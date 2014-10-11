@@ -143,6 +143,8 @@ There are virtual header files in PicoC. They create functions for calculation a
 |float round(float)|nearest integer
 |float ceil(float)|nearest not less integer
 |float floor(float)|nearest not greater integer
+|M_PI|3.14159265358979323846
+|M_E|2.7182818284590452354
 
 |Function (system.h)|Description|
 |:--- |:---
@@ -160,51 +162,72 @@ There are virtual header files in PicoC. They create functions for calculation a
 |PWMInGet(int ch)|get pwm interval of input ch [µs]
 |int TxChannelValGet(int c)|µs-value of channel c from actual transmitter
 
-|Function (accels.h)|Description|
+|Function (accels.h)|Unit / Description|
 |:--- |:---
-|void AccelsGet(AccelsData *)|get data object Accels
 |typedef struct {|
 |float x;|m/s^2
 |float y;|m/s^2
 |float z;|m/s^2
 |float temperature;|deg C
 |} AccelsData;|
+|void AccelsGet(AccelsData *)|get data object Accels
 
-|Function (attitudeactual.h)|Description|
+|Function (attitudeactual.h)|Unit / Description|
 |:--- |:---
-|void AttitudeActualGet(AttitudeActualData *)|get data object AttitudeActual
 |typedef struct {|
 |float Roll;|degrees
 |float Pitch;|degrees
 |float Yaw;|degrees
 |} AttitudeActualData;|
+|void AttitudeActualGet(AttitudeActualData *)|get data object AttitudeActual
 
-|Function (baroaltitude.h)|Description|
+|Function (baroaltitude.h)|Unit / Description|
 |:--- |:---
-|void BaroAltitudeGet(BaroAltitudeData *)|get data object BaroAltitude
 |typedef struct {|
 |float Altitude;|m
 |float Temperature;|deg C
 |float Pressure;|kPa
 |} BaroAltitudeData;|
+|void BaroAltitudeGet(BaroAltitudeData *)|get data object BaroAltitude
 
-|Function (flightbatterystate.h)|Description|
+|Function (flightbatterystate.h)|Unit / Description|
 |:--- |:---
-|float FlightBatteryStateVoltage()|FlightBatteryStateVoltage in V
-|float FlightBatteryStateCurrent()|FlightBatteryStateCurrent in A
-|float FlightBatteryStateConsumedEnergy()|FlightBatteryStateConsumedEnergy in mAh
-|float FlightBatteryStateEstimatedFlightTime()|FlightBatteryEstimatedFlightTime in sec
+|typedef struct {|
+|float Voltage;|V
+|float Current;|A
+|float BoardSupplyVoltage;|V
+|float PeakCurrent;|A
+|float AvgCurrent;|A
+|float ConsumedEnergy;|mAh
+|float EstimatedFlightTime;|sec
+|} FlightBatteryStateData;|
+|void FlightBatteryStateGet(FlightBatteryStateData *)|get data object FlightBatteryState
 
-|Function (flightstatus.h)|Description|
+|Function (flightstatus.h)|Unit / Description|
 |:--- |:---
-|int FlightStatusArmed()|FlightStatusArmed (enum value)
-|int FlightStatusFlightMode()|FlightStatusFlightMode (enum value)
-|int FlightStatusControlSource()|FlightStatusControlSource (enum value)
+|typedef struct {|
+|unsigned char Armed;|
+|unsigned char FlightMode;|
+|unsigned char ControlSource;|
+|} FlightStatusData;|
+|void FlightStatusGet(FlightStatusData *)|get data object FlightStatus
 
-|Function (gpsposition.h)|Description|
+|Function (gpsposition.h)|Unit / Description|
 |:--- |:---
-|long GPSPositionLatitude()|GPSPositionLatitude in ° * 10^7
-|long GPSPositionLongitude()|GPSPositionLongitue in ° * 10^7
+|typedef struct {|
+|long Latitude;|degrees x 10^-7
+|long Longitude;|degrees x 10^-7
+|float Altitude;|meters
+|float GeoidSeparation;|meters
+|float Heading;|degrees
+|float GroundSpeed;|m/s
+|float PDOP;|
+|float HDOP;|
+|float VDOP;|
+|unsigned char Status;|
+|char Satellites;|
+|} GPSPositionData;|
+|void GPSPositionGet(GPSPositionData *)|get data object GPSPosition
 
 |Function (manualcontrol.h)|Description|Level
 |:--- |:---|:---
