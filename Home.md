@@ -14,6 +14,8 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [Quanton](http://www.quantec-networks.de/quanton/index.html) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 
+Schematics and board layouts for open source hardware designs are available in [/flight/targets/*/hw/](https://github.com/TauLabs/TauLabs/tree/next/flight/targets).
+
 ## Getting started
 
  * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
