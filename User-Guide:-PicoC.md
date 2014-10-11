@@ -248,7 +248,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} MagnetometerData;|
 |void MagnetometerGet(MagnetometerData *)|get data object Magnetometer
 
-|Header file manualcontrol.h)|Description|Level
+|Header file manualcontrol.h|Description|Level
 |:--- |:---|:---
 |FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m|1
 |void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)|1
