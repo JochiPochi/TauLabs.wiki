@@ -229,12 +229,40 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} GPSPositionData;|
 |void GPSPositionGet(GPSPositionData *)|get data object GPSPosition
 
+|Function (gyros.h)|Unit / Description|
+|:--- |:---
+|typedef struct {|
+|float x;|deg/s
+|float y;|deg/s
+|float z;|deg/s
+|float temperature;|deg C
+|} GyrosData;|
+|void GyrosGet(GyrosData *)|get data object Gyros
+
+|Function (magnetometer.h)|Unit / Description|
+|:--- |:---
+|typedef struct {|
+|float x;|deg/s
+|float y;|deg/s
+|float z;|deg/s
+|} MagnetometerData;|
+|void MagnetometerGet(MagnetometerData *)|get data object Magnetometer
+
 |Function (manualcontrol.h)|Description|Level
 |:--- |:---|:---
 |FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m|1
 |void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)|1
+
+|Function (positionactual.h)|Unit / Description|
+|:--- |:---
+|typedef struct {|
+|float North;|m
+|float East;|m
+|float Down;|m
+|} PositionActualData;|
+|void PositionActualGet(PositionActualData *)|get data object PositionActual
 
 |Function (pwm.h)|Description|Level
 |:---|:---|:---
