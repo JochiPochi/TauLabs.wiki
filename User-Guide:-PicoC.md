@@ -157,7 +157,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |void TestValSet(int i)|PicoCStatusTestValue=i
 |float AccessoryValGet(int i)|AccessoryDesiredInstance[i]AccessoryVal
 |void AccessoryValSet(int i,float f)|AccessoryDesiredInstance[i]AccessoryVal=f
-|PWMFreqSet(int i, unsigned int f|set output frequency for channels i to f|1
+|PWMFreqSet(int i, unsigned int f)|set output frequency for channels i to f|1
 |PWMOutSet(int ch,int i)|set pwm output channel ch to interval i [µs]
 |PWMInGet(int ch)|get pwm interval of input ch [µs]
 |int TxChannelValGet(int c)|µs-value of channel c from actual transmitter
