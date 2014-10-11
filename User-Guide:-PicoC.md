@@ -112,7 +112,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |int putchar(int)|put a char to stdOut (USART), returns the same char
 |void exit(int)| abort the script and write the value to Exit Value
 
-|Function (string.h)|Description
+|Header file string.h|Description
 |:--- |:---
 |void strcpy(char *,char *)|ansi c
 |void strncpy(char *,char *,int)|ansi c
@@ -123,7 +123,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |char *rindex(char *,int)|ansi c
 |int strlen(char *)|ansi c
 
-|Function(math.h)|Description
+|Header file math.h|Description
 |:--- |:---
 |float sin(float)|sine
 |float cos(float)|cosine
@@ -146,8 +146,8 @@ There are virtual header files in PicoC. They create functions for calculation a
 |M_PI|3.14159265358979323846
 |M_E|2.7182818284590452354
 
-|Function (system.h)|Description|
-|:--- |:---
+|Header file system.h|Description|Level
+|:--- |:--- |:---
 |void delay(int)|ms-delay for given value
 |void sync(int)|like delay, but synchronized with last call. 0 resets interval
 |int armed()|true when FlightStatusArmed=Armed, otherwise false
@@ -157,12 +157,12 @@ There are virtual header files in PicoC. They create functions for calculation a
 |void TestValSet(int i)|PicoCStatusTestValue=i
 |float AccessoryValGet(int i)|AccessoryDesiredInstance[i]AccessoryVal
 |void AccessoryValSet(int i,float f)|AccessoryDesiredInstance[i]AccessoryVal=f
-|PWMFreqSet(int i, unsigned int f|set output frequency for channels i to f
+|PWMFreqSet(int i, unsigned int f|set output frequency for channels i to f|1
 |PWMOutSet(int ch,int i)|set pwm output channel ch to interval i [µs]
 |PWMInGet(int ch)|get pwm interval of input ch [µs]
 |int TxChannelValGet(int c)|µs-value of channel c from actual transmitter
 
-|Function (accels.h)|Unit / Description|
+|Header file accels.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float x;|m/s^2
@@ -172,7 +172,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} AccelsData;|
 |void AccelsGet(AccelsData *)|get data object Accels
 
-|Function (attitudeactual.h)|Unit / Description|
+|Header file attitudeactual.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float Roll;|degrees
@@ -181,7 +181,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} AttitudeActualData;|
 |void AttitudeActualGet(AttitudeActualData *)|get data object AttitudeActual
 
-|Function (baroaltitude.h)|Unit / Description|
+|Header file baroaltitude.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float Altitude;|m
@@ -190,7 +190,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} BaroAltitudeData;|
 |void BaroAltitudeGet(BaroAltitudeData *)|get data object BaroAltitude
 
-|Function (flightbatterystate.h)|Unit / Description|
+|Header file flightbatterystate.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float Voltage;|V
@@ -203,7 +203,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} FlightBatteryStateData;|
 |void FlightBatteryStateGet(FlightBatteryStateData *)|get data object FlightBatteryState
 
-|Function (flightstatus.h)|Unit / Description|
+|Header file flightstatus.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |unsigned char Armed;|
@@ -212,7 +212,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} FlightStatusData;|
 |void FlightStatusGet(FlightStatusData *)|get data object FlightStatus
 
-|Function (gpsposition.h)|Unit / Description|
+|Header file gpsposition.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |long Latitude;|degrees x 10^-7
@@ -229,7 +229,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} GPSPositionData;|
 |void GPSPositionGet(GPSPositionData *)|get data object GPSPosition
 
-|Function (gyros.h)|Unit / Description|
+|Header file gyros.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float x;|deg/s
@@ -239,7 +239,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} GyrosData;|
 |void GyrosGet(GyrosData *)|get data object Gyros
 
-|Function (magnetometer.h)|Unit / Description|
+|Header file magnetometer.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float x;|deg/s
@@ -248,14 +248,14 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} MagnetometerData;|
 |void MagnetometerGet(MagnetometerData *)|get data object Magnetometer
 
-|Function (manualcontrol.h)|Description|Level
+|Header file manualcontrol.h)|Description|Level
 |:--- |:---|:---
 |FlightModeSet(int pos,int m)|ManualControlSettingsFlightModePosition[pos]=m|1
 |void Stabilized1Set(int r,int p,int y)|ManualControlSettingsStabilization1Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 
-|Function (positionactual.h)|Unit / Description|
+|Header file positionactual.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
 |float North;|m
@@ -264,10 +264,20 @@ There are virtual header files in PicoC. They create functions for calculation a
 |} PositionActualData;|
 |void PositionActualGet(PositionActualData *)|get data object PositionActual
 
-|Function (pwm.h)|Description|Level
-|:---|:---|:---
-|void PWMFreqSet(int c,unsigned int i)|ActuatorSettingsChannelUpdateFreq[c]=i|1
-|void PWMMinSet(int c,int i)|ActuatorSettingsChannelMin[c]=i|1
-|void PWMMaxSet(int c,int i)|ActuatorSettingsChannelMax[c]=i|1
-|void PWMValSet(int c,int i)|ActuatorSettingsChannelNeutral[c]=i
-|int PWMValGet(int c)|µs-value from PWM input channel c
+|Header file pid.h|Description|
+|:---|:---
+|typedef struct {|
+|float p;|Kp
+|float i;|Ki
+|float d;|Kd
+|float iLim;|limits the integral accumulator
+|float iAccumulator;|
+|float lastErr;|
+|float lastDer;|
+|float dTau;|
+|} pid;|
+|float pid_apply(pid *,float err,float dT)|update pid and return controller value
+|float pid_apply_antiwindup(pid *,float err,float min_bound,float max_bound,float dT)|like pid_apply() but with anti windup limit
+|float pid_apply_setpoint(pid *,float setpoint,float measured,float dT)|
+|void pid_zero(pid *)|reset pid structure
+|void pid_configure(pid *,float p,float i,float d,float iLim,float cutoff)|configure the settings for a pid structure
