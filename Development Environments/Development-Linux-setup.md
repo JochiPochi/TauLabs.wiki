@@ -10,7 +10,7 @@ Make sure your package manager is up to date
 
 You'll need a host compiler (gcc/g++), build-related tools (make, patch, gdb) and wget for retrieving files from the Internet.
 
-	sudo apt-get install build-essential gdb wget debhelper libtool automake 
+	sudo apt-get install build-essential gdb wget debhelper
 
 If you are running a 64-bit version of Ubuntu, you'll also need to install 32-bit compatibility libraries. You can tell if you have a 64-bit version by running this:
 
@@ -179,7 +179,7 @@ If you run the following command you should see the target "Google Inc.:Google A
 
 Install the system packages required to build a new version of openocd:
 
-	sudo apt-get build-dep openocd
+	sudo apt-get build-dep openocd libtool automake aclocal libftdi-dev makeinfo texinfo
 
 Download, build and install the openocd tools:
 
