@@ -6,14 +6,15 @@ MinimOSD works by taking a Mavlink data-stream via serial and then displaying th
 
 This article assumes your MinimOSD has been flashed correctly and that you have the MinimOSD-extra configuration utility installed. Details for MinimOSD are here: https://code.google.com/p/minimosd-extra/
 
+# Enable UAVTalk to Mavlink
 In the Tau Labs GCS
-1. Configuration -> Modules -> Tick UAVO Mavlink stream
-2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
-You have now configured Tau Labs to communicate with MinimOSD.
+1. 1. Configuration -> Modules -> Tick UAVO Mavlink stream
+1. 2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
+1. You have now configured Tau Labs to communicate with MinimOSD.
 
 By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
 
-**GPS**
+# GPS
 
 In the Tau Labs GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
