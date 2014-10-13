@@ -14,6 +14,7 @@ You have now configured Tau Labs to communicate with MinimOSD.
 By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
 
 **GPS**
+
 In the Tau Labs GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
 2. Configuration -> Modules -> Tick GPS (reboot)
@@ -22,6 +23,7 @@ If you get issues with your GPS:
 a. Configure your GPS settings here.
 
 **RSSI**
+
 In the Tau Labs GCS
 1. System -> Settings -> ManualControlSettings:
 a. RssiType- Choose between PWM, PPM or ADC.
@@ -39,6 +41,7 @@ rssi min max values of 0 and 100.
 For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
 
 **Battery**
+
 In the Tau Labs GCS
 1. System -> Settings -> FlightBatterySettings:
 a. Enter Capacity (in Mah)
