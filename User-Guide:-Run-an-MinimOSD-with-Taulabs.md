@@ -6,15 +6,15 @@ MinimOSD works by taking a Mavlink data-stream via serial and then displaying th
 
 This article assumes your MinimOSD has been flashed correctly and that you have the MinimOSD-extra configuration utility installed. Details for MinimOSD are here: https://code.google.com/p/minimosd-extra/
 
-# Enable UAVTalk to Mavlink
+## Enable UAVTalk to Mavlink
 In the Tau Labs GCS
-1. 1. Configuration -> Modules -> Tick UAVO Mavlink stream
-1. 2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
-1. You have now configured Tau Labs to communicate with MinimOSD.
+1. Configuration -> Modules -> Tick UAVO Mavlink stream
+2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
+You have now configured Tau Labs to communicate with MinimOSD.
 
 By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
 
-# GPS
+## GPS
 
 In the Tau Labs GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
@@ -23,7 +23,7 @@ If you get issues with your GPS:
 3. System -> Settings -> ModuleSettings -> AdminState
 a. Configure your GPS settings here.
 
-**RSSI**
+## RSSI
 
 In the Tau Labs GCS
 1. System -> Settings -> ManualControlSettings:
@@ -41,7 +41,7 @@ In MinimOSD Configurator
 rssi min max values of 0 and 100.
 For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
 
-**Battery**
+## Battery
 
 In the Tau Labs GCS
 1. System -> Settings -> FlightBatterySettings:
@@ -53,7 +53,7 @@ d. Choose VoltagePin
 a. [Voltage] Enter the number of Mv per volt your sensor outputs.
 b. [Current] Enter the number of Mv per volt your sensor outputs.
 
-Other Tips
+## Other Tips
 1. It is recommended to use the MavlinkTX_GPS_RX as it allows you to use one serial port for both GPS and MinimOSD.
 2. You will need a GPS plugged into your Tau Labs board for the MinimOSD to display GPS data.
 3. To switch the screens with Accessory1 select channel 8
