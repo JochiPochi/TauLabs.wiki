@@ -1,10 +1,58 @@
 Project Homepage: https://code.google.com/p/minimosd-extra/
 
-1. Choose an SerialPort and select MavLinkTX
-2. Open Object Browser and goto Settings/ModulesSettings/AdminState and enable UAVOMavlinkBridge
-3. Setup you MinimOSD-Extra
-   Have a look to the wiki: https://code.google.com/p/minimosd-extra/wiki/Configure 
-4. To switch the screens with Accessory1 select channel 8
+If you are looking for an OSD to use with TauLabs, MinimOSD is the only option that I am aware of at the moment.
+
+MinimOSD works by taking a Mavlink data-stream via serial and then displaying that data on the OSD (based on how you configure MinimOSD). Tau Labs uses UAVTalk and therefore is not natively able to communicate with the MinimOSD. Luckily Tau Labs has a UAVTalk to Mavlink Module.
+
+This article assumes your MinimOSD has been flashed correctly and that you have the MinimOSD-extra configuration utility installed. Details for MinimOSD are here: https://code.google.com/p/minimosd-extra/
+
+In the Tau Labs GCS
+1. Configuration -> Modules -> Tick UAVO Mavlink stream
+2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
+You have now configured Tau Labs to communicate with MinimOSD.
+
+By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
+
+**GPS**
+In the Tau Labs GCS
+1. Configuration -> Hardware -> Enable GPS on an Input
+2. Configuration -> Modules -> Tick GPS (reboot)
+If you get issues with your GPS:
+3. System -> Settings -> ModuleSettings -> AdminState
+a. Configure your GPS settings here.
+
+**RSSI**
+In the Tau Labs GCS
+1. System -> Settings -> ManualControlSettings:
+a. RssiType- Choose between PWM, PPM or ADC.
+b. RssiChannelNumber- Choose the Rssi channel number, ex '0' for ADC channel 0.
+c. Reboot.
+
+2. System -> Data Objects -> ManualControlCommand:
+a. Note RawRssi with Tx next to Rx (max rssi) and at the furthest usable distance (min rssi).
+
+3. System -> Settings -> ManualControlSettings:
+a. Enter RssiMax and RssiMin with the values from step 2.
+
+In MinimOSD Configurator
+rssi min max values of 0 and 100.
+For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
+
+**Battery**
+In the Tau Labs GCS
+1. System -> Settings -> FlightBatterySettings:
+a. Enter Capacity (in Mah)
+b. Enter NbCells (with number of Lipo cells)
+c. Choose CurrentPin
+d. Choose VoltagePin
+1. System -> Settings -> FlightBatterySettings -> SensorCalibrationFactor:
+a. [Voltage] Enter the number of Mv per volt your sensor outputs.
+b. [Current] Enter the number of Mv per volt your sensor outputs.
+
+Other Tips
+1. It is recommended to use the MavlinkTX_GPS_RX as it allows you to use one serial port for both GPS and MinimOSD.
+2. You will need a GPS plugged into your Tau Labs board for the MinimOSD to display GPS data.
+3. To switch the screens with Accessory1 select channel 8
 ![Settings](https://f.cloud.github.com/assets/2094549/927104/b58354b8-ff99-11e2-87a9-8ef3e32326f9.jpg) 
 
 ### The mavlink channel numbers are linked to:
