@@ -6,7 +6,7 @@ MinimOSD works by taking a Mavlink data-stream via serial and then displaying th
 
 This article assumes your MinimOSD has been flashed correctly and that you have the MinimOSD-extra configuration utility installed. Details for MinimOSD are here: https://code.google.com/p/minimosd-extra/
 
-## Enable UAVTalk to Mavlink
+### Enable UAVTalk to Mavlink
 In the Tau Labs GCS
 1. Configuration -> Modules -> Tick UAVO Mavlink stream
 2. Configuration -> Board -> MavlinkTX (or) MavlinkTX_GPS_RX (on one of the serial ports)
@@ -14,7 +14,7 @@ You have now configured Tau Labs to communicate with MinimOSD.
 
 By default Tau Labs will send the below Mavlink messages to the MinimOSD. Most of the information is sent without further configuration but some pieces of data need configuration on both Tau Labs and MinimOSD.
 
-## GPS
+### GPS
 
 In the Tau Labs GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
@@ -23,37 +23,53 @@ If you get issues with your GPS:
 1. System -> Settings -> ModuleSettings -> AdminState
   a. Configure your GPS settings here.
 
-## RSSI
+### RSSI
 
 In the Tau Labs GCS
 1. System -> Settings -> ManualControlSettings:
   a. RssiType- Choose between PWM, PPM or ADC.
   b. RssiChannelNumber- Choose the Rssi channel number, ex '0' for ADC channel 0.
   c. Reboot.
+
 2. System -> Data Objects -> ManualControlCommand:
+  
   a. Note RawRssi with Tx next to Rx (max rssi) and at the furthest usable distance (min rssi).
+
 3. System -> Settings -> ManualControlSettings:
+  
   a. Enter RssiMax and RssiMin with the values from step 2.
 
 In MinimOSD Configurator
+
 1. RSSI min max values of 0 and 100.
+
 Note: For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
 
-## Battery
+### Battery
 
 In the Tau Labs GCS
-1. System -> Settings -> FlightBatterySettings:
-  a. Enter Capacity (in Mah)
-  b. Enter NbCells (with number of Lipo cells)
-  c. Choose CurrentPin
-  d. Choose VoltagePin
-2. System -> Settings -> FlightBatterySettings -> SensorCalibrationFactor:
-  a. [Voltage] Enter the number of Mv per volt your sensor outputs.
-  b. [Current] Enter the number of Mv per volt your sensor outputs.
 
-## Other Tips
+1. System -> Settings -> FlightBatterySettings:
+
+  1. Enter Capacity (in Mah)
+
+  2. Enter NbCells (with number of Lipo cells)
+
+  3. Choose CurrentPin
+
+  4. Choose VoltagePin
+
+2. System -> Settings -> FlightBatterySettings -> SensorCalibrationFactor:
+
+  1. [Voltage] Enter the number of Mv per volt your sensor outputs.
+
+  2. [Current] Enter the number of Mv per volt your sensor outputs.
+
+### Other Tips
 1. It is recommended to use the MavlinkTX_GPS_RX as it allows you to use one serial port for both GPS and MinimOSD.
+
 2. You will need a GPS plugged into your Tau Labs board for the MinimOSD to display GPS data.
+
 3. To switch the screens with Accessory1 select channel 8
 ![Settings](https://f.cloud.github.com/assets/2094549/927104/b58354b8-ff99-11e2-87a9-8ef3e32326f9.jpg) 
 
