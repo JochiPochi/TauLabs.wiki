@@ -20,38 +20,36 @@ In the Tau Labs GCS
 1. Configuration -> Hardware -> Enable GPS on an Input
 2. Configuration -> Modules -> Tick GPS (reboot)
 If you get issues with your GPS:
-3. System -> Settings -> ModuleSettings -> AdminState
-a. Configure your GPS settings here.
+1. System -> Settings -> ModuleSettings -> AdminState
+  a. Configure your GPS settings here.
 
 ## RSSI
 
 In the Tau Labs GCS
 1. System -> Settings -> ManualControlSettings:
-a. RssiType- Choose between PWM, PPM or ADC.
-b. RssiChannelNumber- Choose the Rssi channel number, ex '0' for ADC channel 0.
-c. Reboot.
-
+  a. RssiType- Choose between PWM, PPM or ADC.
+  b. RssiChannelNumber- Choose the Rssi channel number, ex '0' for ADC channel 0.
+  c. Reboot.
 2. System -> Data Objects -> ManualControlCommand:
-a. Note RawRssi with Tx next to Rx (max rssi) and at the furthest usable distance (min rssi).
-
+  a. Note RawRssi with Tx next to Rx (max rssi) and at the furthest usable distance (min rssi).
 3. System -> Settings -> ManualControlSettings:
-a. Enter RssiMax and RssiMin with the values from step 2.
+  a. Enter RssiMax and RssiMin with the values from step 2.
 
 In MinimOSD Configurator
-rssi min max values of 0 and 100.
-For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
+1. RSSI min max values of 0 and 100.
+Note: For systems like FrSky with a very short Rssi PWM period there is and extra setting: ManualControlSettings RssiPwmPeriod.
 
 ## Battery
 
 In the Tau Labs GCS
 1. System -> Settings -> FlightBatterySettings:
-a. Enter Capacity (in Mah)
-b. Enter NbCells (with number of Lipo cells)
-c. Choose CurrentPin
-d. Choose VoltagePin
-1. System -> Settings -> FlightBatterySettings -> SensorCalibrationFactor:
-a. [Voltage] Enter the number of Mv per volt your sensor outputs.
-b. [Current] Enter the number of Mv per volt your sensor outputs.
+  a. Enter Capacity (in Mah)
+  b. Enter NbCells (with number of Lipo cells)
+  c. Choose CurrentPin
+  d. Choose VoltagePin
+2. System -> Settings -> FlightBatterySettings -> SensorCalibrationFactor:
+  a. [Voltage] Enter the number of Mv per volt your sensor outputs.
+  b. [Current] Enter the number of Mv per volt your sensor outputs.
 
 ## Other Tips
 1. It is recommended to use the MavlinkTX_GPS_RX as it allows you to use one serial port for both GPS and MinimOSD.
@@ -82,3 +80,5 @@ b. [Current] Enter the number of Mv per volt your sensor outputs.
 - #74 [VFR_HUD](https://pixhawk.ethz.ch/mavlink/#VFR_HUD)
 
 
+
+***
