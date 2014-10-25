@@ -19,7 +19,7 @@ Schematics and board layouts for open source hardware designs are available in [
 ## Getting started
 
  * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
- * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/TauLabs/TauLabs/releases) * 
+ * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/TauLabs/TauLabs/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great movie can be found [[here|http://vimeo.com/86279413]]
  * The best place to to ask questions is either on [irc](http://taulabs.org/webchat.html) (freenode.net #taulabs) or on the [forums](http://forums.taulabs.org).
