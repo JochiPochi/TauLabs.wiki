@@ -12,6 +12,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 * [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
 * [[FlyingF4|Creating a FlyingF4 from scratch]] - STM32F4 based discovery board but needs a shield to provide sensors.
 * [Quanton](http://www.quantec-networks.de/quanton/index.html) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
+* [Gemini](http://www.team-blacksheep.com/products/prod:gemini) - mini FPV hex racer from Team Black Sheep that uses Colibri flight controller (derivative of Quanton).
 * [Copter Control](http://www.openpilot.org/products/openpilot-coptercontrol-platform/) - Older STM32F1 based platform.  Legacy support and not recommended for new designs.
 
 Schematics and board layouts for open source hardware designs are available in [/flight/targets/](https://github.com/TauLabs/TauLabs/tree/next/flight/targets).
