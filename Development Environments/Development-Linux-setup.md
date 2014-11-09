@@ -169,6 +169,10 @@ Then, install the Android Development Kit (ADK) into the "tools" directory withi
 	make android_sdk_install
 	make android_sdk_update
 
+You may have to run the following command and manually install Android SDK Build-tools version 20. Other packages that appear don't need to be installed or updated.
+
+	./tools/android-sdk-linux/tools/android update sdk
+
 If you run the following command you should see the target "Google Inc.:Google APIs:14" listed.
 
 	./tools/android-sdk-linux/tools/android list targets
