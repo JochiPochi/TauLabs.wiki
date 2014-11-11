@@ -22,6 +22,8 @@ DD - http://www.chrysocome.net/downloads/dd-0.6beta3.zip
 
 JDK - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
+Win32 OpenSSL - http://slproweb.com/products/Win32OpenSSL.html
+
 ## Install Required Programs ##
 
 The following has been validated as providing a working build environment on Windows Server 2008 R2 when using the default paths that the installers provide.
@@ -32,6 +34,7 @@ The following has been validated as providing a working build environment on Win
 4. Install Qt SDK. Qt provides much of the GUI framework behind GCS. If you install the SDK then some MinGW tools are provided.
 5. Copy DD.EXE from your DD-xxx.ZIP to your git bin folder ("c:\Program Files (x86)\Git\bin\dd.exe")
 6. Install JDK if you want to compile AndroidGCS
+7. Install Win32OpenSSL. Copy libeay32.dll and ssleay32.dll from the installed /bin directory to TauLabs/tools/win32openssl. You will have to make the /tools/win32openssl directory.
 
 ## Setup to build
 
