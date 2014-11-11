@@ -1,4 +1,4 @@
-**Note: this process is not reliable due to delays from the bootloader. It is recommended that you perform binding of your receiver to your transmitter using an external receiver first and then skip this step.**
+**Note: this process requires a recent bootloader (0x83) due to delays from earlier bootloaders. It will also not work on boards without a USB Sense connections such as FlyingF3 and FlyingF4 **
 
 
 Binding satellite receivers can be a tricky process, to find the combination of bind pulses and protocols that produces a good signal. This difficultly comes from the fact the protocol is not well documented, nor are the receivers. If possible, it is much easier to use the traditional bind procedure your transmitter recommends with the satellite attached to a standard receiver.
