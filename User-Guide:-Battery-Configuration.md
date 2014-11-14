@@ -1,5 +1,3 @@
-**This documentation currently applies to software from NEXT only and not releases.**
-
 **Most boards CANNOT tolerate more than 3.3V brought into them. Make sure you are using an appropriate sensor for your board, such as [this one](https://www.sparkfun.com/products/9028)**
 
 **Some boards require you to enable the ADC pins. E.g. Sparky you must select an OutPort in the hardware page with ADC functionality. On Quanton select Receiver input "PPM and ADC" for example.**
