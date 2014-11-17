@@ -8,6 +8,18 @@ FrSKY S.PORT telemetry module enables your board to send UAVO data to any FrSky 
 3. Enable FrSky S.PORT telemetry module in Modules settings.
 4. Restart flight controller.
 
+### Supported hardware
+|Board | Supported | External inverter needed |
+| ---- |-----------|--------------------------|
+|Colibri|No|-|
+|CC/CC3D|No|-|
+|DiscoveryF4|No|-|
+|FlyingF3|Yes|No|
+|FlyingF4|Yes|Yes|
+|Quanton|Yes|Yes|
+|Revo|Yes|Yes|
+|Sparky|Yes|No|
+
 ### Data sent by module
 Following table is overview of all data sent by the module. OpenTx Name is equal to caption you will see on your OpenTX radio (e.g. Taranis) telemetry page.
 
