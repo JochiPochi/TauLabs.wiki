@@ -1,55 +1,24 @@
 ### Enable PicoC
-
 - Modules
  - TAB Enable: Check PicoC Interpreter (Save / Reboot)
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Enable.png)
- - TAB PicoC: 
 
 ### First Test
-PicoC in Interactive-Mode 
-
-- ModuleSettings
- - PicoCSettings
-   - Startup = OnBoot
-    - Source  = Demo
+- Modules
+ - TAB PicoC
+   - Startup = Disabled
+   - Source  = Disabled
+![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Settings4Test.png)
 
 ### Serial Port 
-
-USB_VCPPort = PicoC
+- Hardware
+--USB_VCPPort = PicoC
 In this case you have a virtual serial parallel to you normal USB for GCS
-If Source = Demo you see a counter written to you terminal. If this is ok, change Source to File and save the settings.
+![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_UART.png)
 
 ### Scripts
-
 **Howto put a script to you board**
 
-goto 
-- Data Objects
- - PicoCStatus
-   - Command = USARTmode
-
-Goto to your terminal and enter **Ctrl-A** you should get **start of heading** as answer.
-If yes, your terminal work well. On windows Putty didn't work for me. I use Tera Term.
-You have the following commands in USARTmode:
-- CTRL-A: Clear buffer, pointer to zero
-- CTRL-B: Open buffer, all input goes to the buffer now
-- CTRL-C: Block buffer, save pointer. Ctrl-B enable writing again
-- CTRL-D: Block buffer, pointer to zero
-- CTRL-E: read out the whole buffer
-
-To write a file to the buffer, use this stepps:
-1. Ctrl-A
-2. Ctrl-B
-3. Copy your source to clipboard
-4. Send Clipboard to board (Ctrl-V in terminal)
-5. Ctrl-C
-6. Ctrl-D
-
-now you can check the buffer with Ctrl-E. You should now see your source!
-
-- Data Objects
- - PicoCStatus
-   - Command = SaveFile or Idle
 
 ![PicoC Status](http://www.klick-punkte.info/download/TauLabs/PicoCStatus.png)
 
