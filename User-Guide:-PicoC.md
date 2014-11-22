@@ -1,18 +1,18 @@
 ### Enable PicoC
-# Modules
+#### Modules
 TAB Enable: Check PicoC Interpreter (Save / Reboot)
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Enable.png)
 
 ### First Test
-#Modules
+####Modules
 TAB PicoC
    + Startup = Disabled
    + Source  = Disabled
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Settings4Test.png)
 
 ### Serial Port 
-- Hardware
- - USB_VCPPort = PicoC
+####Hardware
+USB_VCPPort = PicoC
 In this case you have a virtual serial parallel to you normal USB for GCS
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_UART.png)
 
