@@ -6,13 +6,13 @@
 ### First Test
 - Modules
  - TAB PicoC
-   - Startup = Disabled
-   - Source  = Disabled
+   + Startup = Disabled
+   + Source  = Disabled
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Settings4Test.png)
 
 ### Serial Port 
 - Hardware
---USB_VCPPort = PicoC
+ - USB_VCPPort = PicoC
 In this case you have a virtual serial parallel to you normal USB for GCS
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_UART.png)
 
