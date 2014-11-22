@@ -2,7 +2,7 @@
 
 - Modules
  - TAB Enable: Check PicoC Interpreter (Save / Reboot)
-![Enable PicoC](http://http://www.klick-punkte.info/download/TauLabs/PicoC_Enable.png)
+![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Enable.png)
  - TAB PicoC: 
 
 ### First Test
