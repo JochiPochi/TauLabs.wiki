@@ -1,11 +1,11 @@
 ### Enable PicoC
-- Modules
- - TAB Enable: Check PicoC Interpreter (Save / Reboot)
+# Modules
+TAB Enable: Check PicoC Interpreter (Save / Reboot)
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Enable.png)
 
 ### First Test
-- Modules
- - TAB PicoC
+#Modules
+TAB PicoC
    + Startup = Disabled
    + Source  = Disabled
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_Settings4Test.png)
