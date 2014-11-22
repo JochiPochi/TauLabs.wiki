@@ -18,6 +18,7 @@ In this case you have a virtual serial parallel to you normal USB for GCS
 
 ### Scripts
 **Howto put a script to you board**
+
 GCS: Enable "Edit Gadgets Mode"
 Choose PicoC in a panel of your choice
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_TestScript.png)
