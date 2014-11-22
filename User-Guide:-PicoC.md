@@ -22,9 +22,13 @@ GCS: Enable "Edit Gadgets Mode"
 Choose PicoC in a panel of your choice
 ![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_TestScript.png)
 Enter: printf("Here is your sript ...\n");
+
 Click Button 1 
+
 Connect a Terminal application to your UART (perhaps [CoolTerm](http://freeware.the-meiers.org/)) and connect
+
 Click Button 2
+
 Now you should see **Here is your sript ...**
 
 ##Following some example scripts.
