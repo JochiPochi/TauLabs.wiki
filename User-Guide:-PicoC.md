@@ -1,8 +1,9 @@
 ### Enable PicoC
 
-- ModuleSettings
- - AdminState
-   - PicoC = Enable
+- Modules
+ - TAB Enable: Check PicoC Interpreter (Save / Reboot)
+![Enable PicoC](https://www.dropbox.com/s/dvlgtggvupzt3fw/PicoC_Enable.png?dl=0)
+ - TAB PicoC: 
 
 ### First Test
 PicoC in Interactive-Mode 
