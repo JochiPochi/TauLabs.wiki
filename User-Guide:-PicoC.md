@@ -18,13 +18,16 @@ In this case you have a virtual serial parallel to you normal USB for GCS
 
 ### Scripts
 **Howto put a script to you board**
+GCS: Enable "Edit Gadgets Mode"
+Choose PicoC in a panel of your choice
+![Enable PicoC](http://www.klick-punkte.info/download/TauLabs/PicoC_TestScript.png)
+Enter: printf("Here is your sript ...\n");
+Click Button 1 
+Connect a Terminal application to your UART (perhaps [CoolTerm](http://freeware.the-meiers.org/)) and connect
+Click Button 2
+Now you should see **Here is your sript ...**
 
-
-![PicoC Status](http://www.klick-punkte.info/download/TauLabs/PicoCStatus.png)
-
-Should save the file to the flash or simply end the USARTmode.
-
-Following some example scripts.
+##Following some example scripts.
 
 **Sonar HC-SR04**
 - PPM+PWM+ADC
