@@ -233,6 +233,28 @@ There are virtual header files in PicoC. They create functions for calculation a
 |void Stabilized2Set(int r,int p,int y)|ManualControlSettingsStabilization2Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 |void Stabilized3Set(int r,int p,int y)|ManualControlSettingsStabilization3Settings[Roll,Pitch,Yaw]=(r,p,y)|1
 
+|Header file pathdesired.h|Unit / Description|
+|:--- |:---
+|typedef struct {|
+|float Start[3];|North,East,Down m
+|float End[3];|North,East,Down m
+|float StartingVelocity;|m/s
+|float EndingVelocity;|m/s
+|float ModeParameters;|
+|unsigned char Mode;|
+|} PathDesiredData;|
+|void PathDesiredGet(PathDesiredData *)|get data object PathDesired
+|void PathDesiredSet(PathDesiredData *)|set data object PathDesired
+
+|Header file pathstatus.h|Unit / Description|
+|:--- |:---
+|typedef struct {|
+|float fractional_progress;|
+|float error;|m
+|unsigned char Status;|
+|} PathStatusData;|
+|void PathStatusGet(PathStatusData *)|get data object PathStatus
+
 |Header file positionactual.h|Unit / Description|
 |:--- |:---
 |typedef struct {|
