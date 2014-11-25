@@ -25,13 +25,20 @@ These modes are for customizing what each axis does. So, for example, Stabilized
 
 In this mode, by default you will be flying in a vario mode. That means that if your throttle is high the aircraft will climb and if it is low it will descend. There is a deadband around mid throttle where it will hold the current altitude and an exponential component to the range to make it less sensitive in the middle.
 
-In Altitude Hold mode there is compensation for the bank angle to allow the MR to hold altitude as it flies forward. This can be disabled by setting AltitudeHoldSettings.TiltCompensation to 0. TiltCompensation can also be adjusted if you find it drops as you start flying forward, by setting it to greater than 100%.
-
-To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. Set AltitudeHoldSettings.Expo to change the stick sensitivity in the middle.
-
 See examples of this mode https://vimeo.com/88439963 and https://vimeo.com/88549064
 
-*To use this, make sure you enable the AltitudeHold module and reboot, or you will have a configuration error*
+*To use this, make sure you enable the AltitudeHold module and reboot, or you will have a configuration error. Also with the current code you cannot arm in this mode so if you are disarmed and in AltitudeHold mode you will have an error.*
+
+#### Altitude Hold Settings 
+ - **AltitudeHoldSettings.TiltCompensation**: In Altitude Hold mode there is compensation for the bank angle to allow the MR to hold altitude as it flies forward. This can be disabled by setting AltitudeHoldSettings.TiltCompensation to 0. TiltCompensation can also be adjusted if you find it drops as you start flying forward, by setting it to greater than 100%. Often values like 200% are needed.
+
+ - **AltitudeHoldSettings.MaxRate**: To change the stick sensitivity, change AltitudeHoldSettings.MaxRate.  Set this to zero if you do not want to be able to climb or descend and just want it to hold altitude. 
+
+ - **AltitudeHoldSettings.Expo**: adjustable exponential on the throttle around 50%. Increase to make it less sensitive near the middle. 
+
+ - **AltitudeHoldSettings.{PositionKp,VelocityKp,VelocityKi}**: PID settings for the altitude controller. There is an outer loop (that is tuned by PositionKp) that requests a faster desired velocity (up to MaxRate) the further from the set point the FC is. There is a VelocityKp and VelocityKi for the inner loop that goes from velocity error to throttle position. When moving the stick (requesting a change in height) only VelocityKp and VelocityKi matter as the stick sets the desired velocity.
+
+ - **AltitudeHoldSettings.Deadband**: _(not in the current release)_ deadband near the center position where the board will just hold altitude
 
 ### ReturnToHome. PositionHold and PathPlanner
 
