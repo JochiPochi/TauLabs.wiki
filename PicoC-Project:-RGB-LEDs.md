@@ -2,6 +2,7 @@
 
 We need ATTiny45 or ATTiny85 and WS2812 LED scripts
 Save this code to your device:
+
 `
 /**
  *****************************************************************************
@@ -227,6 +228,7 @@ while(TestValGet() > 0)
 
 	delay(500);
 }
+
 TestValSet(2);
 .
 
