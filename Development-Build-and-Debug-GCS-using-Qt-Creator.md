@@ -7,4 +7,5 @@ NOTE
 If you get an error related to "backendcapabilities.h: No such file or directory" change line #include "backendcapabilities.h" to #include "phonon/backendcapabilities.h"
 
 
- 
+NOTE
+Windows users may need to run Creator as admin.
