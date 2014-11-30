@@ -7,5 +7,8 @@ NOTE
 If you get an error related to "backendcapabilities.h: No such file or directory" change line #include "backendcapabilities.h" to #include "phonon/backendcapabilities.h"
 
 
-NOTE
-Windows users may need to run Creator as admin.
+WINDOWS NOTES
+
+You may need to run Creator as admin.
+
+Make sure Creator can find your Python27 install (i.e. put it in system path).
