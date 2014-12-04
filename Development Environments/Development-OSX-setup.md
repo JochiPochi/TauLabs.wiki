@@ -46,10 +46,12 @@ Arm cross compilation toolchain
 `make arm_sdk_install`
 
 SDL.framework needs to be copied to /Library/Frameworks (probably as root)
+
 At least on Yosemite the file TauLabs/tools/Qt5.3.1/5.3/clang_64/mkspecs/qdevice.pri 
 needs some tweaking. Change "!host_build:QMAKE_MAC_SDK = macosx10.8" to " ... = maxos10.10"
 if You get the error message "Project ERROR: Could not resolve SDK path for 'macosx10.8'".
  
 ## Setup to build
 
-You should be ready to go. Type `make all` to compile the entire project. Type `make` to see a list of possible make arguments. 
+You should be ready to go. Type `make all` to compile the entire project. Type `make` to see a list of possible make arguments. Use 'make package' to create a .dmg containing everything, ready to install.
+ 
