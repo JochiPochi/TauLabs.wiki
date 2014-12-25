@@ -186,7 +186,7 @@ There are virtual header files in PicoC. They create functions for calculation a
 |:--- |:---
 |typedef struct {|
 |unsigned char Armed;|
-|unsigned char FlightMode;| FLIGHTSTATUS_FLIGHTMODE_MANUAL=0, FLIGHTSTATUS_FLIGHTMODE_ACRO=1, FLIGHTSTATUS_FLIGHTMODE_LEVELING=2, FLIGHTSTATUS_FLIGHTMODE_VIRTUALBAR=3, FLIGHTSTATUS_FLIGHTMODE_STABILIZED1=4, FLIGHTSTATUS_FLIGHTMODE_STABILIZED2=5, FLIGHTSTATUS_FLIGHTMODE_STABILIZED3=6, FLIGHTSTATUS_FLIGHTMODE_AUTOTUNE=7, FLIGHTSTATUS_FLIGHTMODE_ALTITUDEHOLD=8, FLIGHTSTATUS_FLIGHTMODE_VELOCITYCONTROL=9, FLIGHTSTATUS_FLIGHTMODE_POSITIONHOLD=10, FLIGHTSTATUS_FLIGHTMODE_RETURNTOHOME=11, FLIGHTSTATUS_FLIGHTMODE_PATHPLANNER=12, FLIGHTSTATUS_FLIGHTMODE_TABLETCONTROL=13 
+|unsigned char FlightMode;| Manual=0, Acro=1, Leveling=2, VirtualBar=3, Stabilized1=4, Stabilized2=5, Stabilized3=6, Autotune=7, AltitudeHold=8, VelocityControlL=9, PositionHold=10, ReturnToHome=11, PathPlanner=12, TabletControll=13 
 |unsigned char ControlSource;|
 |} FlightStatusData;|
 |void FlightStatusGet(FlightStatusData *)|get data object FlightStatus
