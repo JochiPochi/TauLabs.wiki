@@ -8,6 +8,7 @@ The build system requires
 * Python
 * make
 * gcc
+* wget
 
 The instructions for getting these prerequisites varies by operating system. For these instructions please check
 * [Linux](https://github.com/TauLabs/TauLabs/wiki/Development-Linux-setup)
