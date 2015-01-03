@@ -6,8 +6,7 @@ The build system requires
 
 * git
 * Python
-* make
-* gcc
+* make and gcc
 * wget
 
 The instructions for getting these prerequisites varies by operating system. For these instructions please check
