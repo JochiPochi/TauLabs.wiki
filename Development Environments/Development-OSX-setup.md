@@ -1,6 +1,6 @@
-_**This is a work in progress. If you see anything wrong or have extra info, please fix or add it.**_
+The high level description of the setting up a development environment can be found [here](https://github.com/TauLabs/TauLabs/wiki/Creating-a-Development-Environment). This walks you through the process specifically for OSX.
 
-This page describes the procedures for setting up a OSX machine to compile _TauLabs_ firmware and GCS software. This setup is based on the [OpenPilot OSX setup]http://wiki.openpilot.org/display/Doc/OS+X%3A+Building+and+Packaging).
+# Setting up prerequisites for a build environment
 
 ## Get Home Brew ##
 
@@ -14,9 +14,6 @@ Install wget to be able to use make XXX_install
 
 `brew install wget`
 
-## Clone Taulabs repository ##
-`git clone git://github.com/TauLabs/TauLabs.git`
-
 ## Download Required Programs ##
 
 Xcode. If you do not already have Xcode, the latest version can be gotten from the Apple app store.
@@ -24,15 +21,13 @@ For Command Line Tools Installation for Xcode >= 4.0:
 Start Xcode and go through the initial setup.
 Once Xcode is running, go to Xcode > Preferences > Downloads > Components and install "Command Line Tools".
 
-Qt libraries 5.0 or higher - http://qt-project.org/downloads
-
-Qt Creator - http://qt-project.org/downloads
-
-Arm Toolchain - https://launchpad.net/gcc-arm-embedded/+download
-
 SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 
-Install all the downloaded programs.
+# Downloading the TauLabs tools and building the firmware
+
+## Clone Taulabs repository ##
+`git clone git://github.com/TauLabs/TauLabs.git`
+`cd TauLabs`
 
 ## Automatic download&install of required programs ##
 Wget must be installed to use the following commands
