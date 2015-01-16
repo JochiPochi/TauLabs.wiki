@@ -4,7 +4,10 @@ First you need a adapter because on Taulabs we have Rx/Tx but Graupner support o
 ![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/HoTT-Telemetrie_Overview.png)
 
 For using HoTT Telemetrie you have to enable one or more so called sensors:
-![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/Modules_Enable_HoTT.png)
+![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/Modules_Enable_HoTT.jpg)
+
+Settings can be do one the HoTT tab
+![Graupner HoTT Telemetrie Adapter](http://www.klick-punkte.info/download/TauLabs/Modules_Settings_HoTT.jpg)
 
 How the sensors work, you can read in the Graupner Manual:
 * [Vario](http://www.klick-punkte.info/download/TauLabs/33601_VarioModul_WEB_V1.6_EN.pdf)
