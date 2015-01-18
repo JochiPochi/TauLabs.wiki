@@ -35,11 +35,3 @@ Ok you can say that you buy 2 Neo-6M GPS element's and make 1.0-1.5 preccision.
 No - it wouldn't be so. By the theory of the smallest equals - n times of measurement must be straight to the infinity. How you see infinity is not equals 2 measurement from 2 differnt GPS element's. And one more thing - cheapy antenas cach reflection signal (for preccision GPS mesurment it's one of most bigest errors), summary in one moment it can give a big coordinat jump out in any side.
 
 For me 1 GPS/GNSS elemnt enought :)
-
-
-
-y Neo 6 series NEO 8 series
-Why not 7, because it work only with GPS or GLONASS not GPS+GLONASS togeather!
-Main differenec between 6 and 8 - it's that 8 have Glonass 6 haven't.
-Precission - is the same for all 3 series, you never get sub meter precision on this modules, eaven if put 2 GPS modules...
-I recomend tou use 6 or 8 series with "M" letter it's cost effective any other is more expansive and that parameters that better than M models - on UAV not need it.
