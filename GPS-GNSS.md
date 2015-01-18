@@ -1,4 +1,8 @@
-First of all lets split GPS Modules and GPS Antena, becouse it's a different thing's, but can be as one part called GPS
+Disclamer:
+- lets split **GPS Modules** and **GPS Antena**, becouse it's a different thing's, but can be as one part called GPS
+- [**Global Positioning System (GPS)**](http://en.wikipedia.org/wiki/Global_Positioning_System) - was created and realized by the U.S. Department of Defense. GPS also known as NAVSTAR GPS.
+
+Mostly you can buy 
 
 
 
