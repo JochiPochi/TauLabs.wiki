@@ -12,7 +12,10 @@ On today U-Blox (01/2015) propouse 3 series:
 also all this generation work with SBAS - but mostly precions of that system is not enught for the UAVs, so this parameter we will not describe here.
 
 All this generation have prodact's line like - NEO, LEA, MAX and else. My recomendation to buy **NEO** product line - becouse all parameters almost identical exept price, if not - than mostly of that parameters be unused or unneed it in UAV's - **NEO product line is the cheapest and the best for our needs**.
+
 **NEO product line** have sub lines that marks with letters - M, L, Q, P. We choose **M**, else sub lines has almost the same parametrs but how I said before it will be unused or unneed.
+
+Summry: you must buy **NEO-6M** series or **NEO-M8** series.
 
 
 
