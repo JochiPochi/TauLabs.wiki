@@ -3,6 +3,7 @@ Disclamer:
 - [**Global Positioning System (GPS)**](http://en.wikipedia.org/wiki/Global_Positioning_System) - was created and realized by the USA. GPS also known as NAVSTAR GPS.
 - [**GLONASS/ГЛОНАСС**](http://en.wikipedia.org/wiki/GLONASS) - was created by and realized by Soviet Union now it's belong to the Russion Federation. 
 - [**Global Navigation Satellite System (GNSS)**](http://en.wikipedia.org/wiki/Satellite_navigation) - a satellite navigation or satnav system is a system of satellites that provide autonomous geo-spatial positioning with global coverage. For now - only the United States NAVSTAR GPS and the Russian GLONASS are global operational GNSSs.
+- maximum precision accuracy you get from GPS element's with preice below 1000$ is 2.0-2.5 meters. Iteresting why - read belowe.
 
 Mostly you can buy a GPS/GNSS element with or without compass built on U-Blox modules. 
 On today U-Blox (01/2015) propouse 3 series:
@@ -15,9 +16,25 @@ All this generation have prodact's line like - NEO, LEA, MAX and else. My recome
 
 **NEO product line** have sub lines that marks with letters - M, L, Q, P. We choose **M**, else sub lines has almost the same parametrs but how I said before it will be unused or unneed.
 
-Summry: you must buy **NEO-6M** series or **NEO-M8** series.
+Summary: you must buy **NEO-6M** series or **NEO-M8** series.
 
+If you whant know some more - you can continiue to read.
 
+In all series of U-Blox modules you can find sub line of products marked with letter **P** and you can say that this subline is more precision than **M**. You are rght and wrong :). Yes it's can give sub metere precision but with great BUT.
+
+First of all you must change that cheapy ceramic antena to the normal (stil not not precision antena), for [example](http://www.tallysman.com/gnss-antennas.php). Second you must use one of your domestic DGPS services (they are not free), and GPS element or flight controller (FC), or GPS element and FC togeather can work with [RTKLIB](http://www.rtklib.com/) **live** and offcourse it must be connected to DGPS service (internet, modem communcation, etc). If all this work togeather maximum you can have precsion of 0.30 m - not more.
+
+But, if I'm right P sub line of U-blox series only can give offline raw data from GPS/GNSS, if you want it online (live) you must buy another GPS/GNSS module - for example [NovAtel](http://www.novatel.com/), they are cheapest and it will be about 1000$.
+
+Ok it's great you buy OEM GPS model from NovAtel or else manufacture greater than 1000$, now you can have sub 0.30 m precision, - but you must change your antena to the precision one. Their prices and size you can look [here](http://www.tallysman.com/).
+
+Are you really need sub meter preccision :)
+
+Ok you can say that you buy 2 Neo-6M GPS element's and make 1.0-1.5 preccision.
+
+No - it wouldn't be so. By the theory of the smallest equals - n times of measurement must be straight to the infinity. How you see infinity is not equals 2 measurement from 2 differnt GPS element's. And one more thing - cheapy antenas cach reflection signal (for preccision GPS mesurment it's one of most bigest errors), summary in one moment it can give a big coordinat jump out in any side.
+
+For me 1 GPS/GNSS elemnt enought :)
 
 
 
