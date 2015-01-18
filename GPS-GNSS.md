@@ -6,9 +6,9 @@ Disclamer:
 
 Mostly you can buy a GPS/GNSS element with or without compass built on U-Blox modules. 
 On today U-Blox (01/2015) propouse 3 series:
-6 generation - only GPS
-7 generation - GPS or GLONASS (it can work only with GPS or GLONASS, **not GPS+GLONASS togeather!**)
-8 generation - GPS and GLONAS (**GPS+GLONASS**)
+* 6 generation - only GPS
+* 7 generation - GPS or GLONASS (it can work only with GPS or GLONASS, **not GPS+GLONASS togeather!**)
+* 8 generation - GPS and GLONAS (**GPS+GLONASS**)
 
 
 I should buy Neo 6 series NEO 8 series
