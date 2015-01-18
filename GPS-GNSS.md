@@ -9,6 +9,8 @@ On today U-Blox (01/2015) propouse 3 series:
 * 6 generation - only GPS
 * 7 generation - GPS or GLONASS (it can work only with GPS or GLONASS, **not GPS+GLONASS togeather!**)
 * 8 generation - GPS and GLONAS (**GPS+GLONASS**)
+also all this generation work with SBAS - but mostly precions of that system is not enught for the UAVs, so this parameter we will not describe.
+
 
 
 I should buy Neo 6 series NEO 8 series
