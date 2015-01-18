@@ -1,6 +1,7 @@
 Disclamer:
-- lets split **GPS Modules** and **GPS Antena**, becouse it's a different thing's, but can be as one part called GPS
-- [**Global Positioning System (GPS)**](http://en.wikipedia.org/wiki/Global_Positioning_System) - was created and realized by the U.S. Department of Defense. GPS also known as NAVSTAR GPS.
+- lets split **GPS Modules** and **GPS Antena**, becouse it's a different thing's, but can be as one part called - "GPS"
+- [**Global Positioning System (GPS)**](http://en.wikipedia.org/wiki/Global_Positioning_System) - was created and realized by the USA. GPS also known as NAVSTAR GPS.
+- [**GLONASS/ГЛОНАСС**](http://en.wikipedia.org/wiki/GLONASS) - was created by and realized by Soviet Union now it's belonge to the Russion Federation. 
 
 Mostly you can buy 
 
