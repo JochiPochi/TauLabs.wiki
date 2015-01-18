@@ -2,11 +2,13 @@ Disclamer:
 - lets split **GPS Modules** and **GPS Antena**, becouse it's a different thing's, but can be as one part called - "GPS"
 - [**Global Positioning System (GPS)**](http://en.wikipedia.org/wiki/Global_Positioning_System) - was created and realized by the USA. GPS also known as NAVSTAR GPS.
 - [**GLONASS/ГЛОНАСС**](http://en.wikipedia.org/wiki/GLONASS) - was created by and realized by Soviet Union now it's belong to the Russion Federation. 
-- [**Global Navigation Satellite System (GNSS)**](http://en.wikipedia.org/wiki/Satellite_navigation) - a satellite navigation or satnav system is a system of satellites that provide autonomous geo-spatial positioning with global coverage. For now - only the United States NAVSTAR Global Positioning System (GPS) and the Russian GLONASS are global operational GNSSs.
+- [**Global Navigation Satellite System (GNSS)**](http://en.wikipedia.org/wiki/Satellite_navigation) - a satellite navigation or satnav system is a system of satellites that provide autonomous geo-spatial positioning with global coverage. For now - only the United States NAVSTAR GPS and the Russian GLONASS are global operational GNSSs.
 
-
-Mostly you can buy 
-
+Mostly you can buy a GPS/GNSS element with or without compass built on U-Blox modules. 
+On today U-Blox (01/2015) propouse 3 series:
+6 generation - only GPS
+7 generation - GPS or GLONASS (it can work only with GPS or GLONASS, **not GPS+GLONASS togeather!**)
+8 generation - GPS and GLONAS (**GPS+GLONASS**)
 
 
 I should buy Neo 6 series NEO 8 series
