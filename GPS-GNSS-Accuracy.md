@@ -8,7 +8,7 @@ Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 
 **NAVSTAR GPS** accuracy - about 2-4* m
 
-**Glonass** accuracy - 3-6** m
+**Glonass** accuracy - 3-6** m, (may be I'm wrong, but outside of Russia accuracy fall down to 9 m)
 
 **In development**
 
@@ -22,9 +22,16 @@ Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 
 **Quasi-Zenith Satellite System** - accuracy unknown (for Japan)
 
+How we see Global Position system is only Navstar GPS and Glonass, if use both of this system we will have GNSS that totally more accuracy than GPS or Glonas separate. To get more accuracy we must use our Satellite-based augmentation system (SBAS).
 
+EU - EGNOS
 
+USA - WAAS
 
-First of all where are you from? If you are from Russian or neighbors country than yours better choice will be U-blox 8 generation (GNSS) if not choose U-blox 6 generation (GPS).
+Russia - SDCM
 
-Why so. According to this [document](https://www.u-blox.com/images/downloads/Product_Docs/u-blox_multi-GNSS_whitepaper_(GPS.G7-X-12003).pdf), accuracy of GLONASS outside of Russia is  less than 9 meters.
+Japan - MSAS and QZSS
+
+and else...
+
+For example EGNOS with GPS give the horizontal position accuracy is at the meter level.
