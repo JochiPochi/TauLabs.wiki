@@ -8,7 +8,7 @@ Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 
 **NAVSTAR GPS** accuracy - about 2-4* m
 
-**Glonass** accuracy - 3-6** m, (may be I'm wrong, but outside of Russia accuracy fall down to 9 m)
+**Glonass** accuracy - 3-6** m, (outside of Russia accuracy fall down to 9 m)
 
 **In development**
 
