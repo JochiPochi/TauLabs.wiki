@@ -11,6 +11,7 @@ Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 **Glonass** accuracy - 3-6** m
 
 **In development**
+
 **Galileo** - first services should be launched at the turn of 2014 and 2015. Full completion of the Galileo system is expected by 2019
 
 **BeiDou** - accuracy 10 m in Asia-Pacific (by 2020 global  BeiDou-2 also known as COMPASS)
