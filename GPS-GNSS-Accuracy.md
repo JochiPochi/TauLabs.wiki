@@ -36,7 +36,7 @@ and else...
 
 For example **EGNOS** in EU with **GPS** give the horizontal position accuracy is at the meter level.
 
-Now we come clouser tou our **U-Blox** modules and other GPS/GNSS modules.
+Now we come clouser to our **U-Blox** modules and other GPS/GNSS modules.
 
 In all series of **U-Blox** modules you can find sub line of products marked with letter **P** and you can say that this sub line is more precision than **M**. You are right and wrong :). Yes it's can give sub meter precision but with great "BUT".
 
