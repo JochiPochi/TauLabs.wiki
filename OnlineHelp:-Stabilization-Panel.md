@@ -56,7 +56,7 @@ The default value is 150 degrees per second, but a higher value may be required 
 This setting has no effect in the Attitude mode.
 
 **Maximum rate in attitude mode (deg/s)**: This sets the maximum rotation rate on an axis. 
-For example, if you move the stick from one extreme to the other, this setting limits how fast the movement on that axis occurs. This term should not normally require changing, but may be useful for limiting rapid movement of aerial photography ships,or for increasing stick sensitivity in attitude mode on aircraft which utilize low PID values. Despite the name, this setting has an effect in all modes.
+For example, if you move the stick from one extreme to the other, this setting limits how fast the movement on that axis occurs. This term should not normally require changing, but may be useful for limiting rapid movement of aerial photography ships,or for increasing stick sensitivity in attitude mode on aircraft which utilize low PID values.
 
 ###Expert
 ![Stabilization Configuration Expert](http://www.klick-punkte.info/download/TauLabs/Stabilization-Expert.png)
