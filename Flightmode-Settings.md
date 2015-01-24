@@ -66,6 +66,9 @@ This feels similar to rate mode but can provide a more locked in feeling.
 ### WeakLeveling: 
 Weak leveling is basically rate mode with a slow component to make the attitude go towards zero. In weak leveling your aircraft slowly drifts back to level - sort of rate mode with an assist. Note that it's not recommended for yaw because it basically will turn your nose facing forward again.
 
+### VirtualBar: 
+This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate can be achieved. More information can be found here.
+
 ### Horizon:
 
 Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitude mode in the middle to rate mode on the stick extremes. It uses the tuning from the separate modes so once they are both well tuned it should work well. This is useful for FPV where you might want tight self leveling and control plus rate mode.
@@ -74,12 +77,9 @@ Horizon is based on MultiiWii Horizon mode. It smoothly transitions from attitud
 
 RateMW is based on MultiiWii Acro mode. This mode has is own PID settings. Please see Stabilization / MultiWiiRate
 
-### VirtualBar: 
-This mode is released in the upcoming firmware, for helis it can be compared to a standard flybarless controller and for multi rotors a much more aggressive roll and flip rate can be achieved. More information can be found here.
+### SystemIdent:
 
-### RelayRate / RelayAttitude:
-
-These modes are used by relay tuning for automatically tuning your airframe. Not recommended for normal use.
+??? These modes are used by relay tuning for automatically tuning your airframe. Not recommended for normal use.
 
 ### POI:
 
