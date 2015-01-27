@@ -7,7 +7,7 @@ Actual we know 5 tabs:
 - [Misc] (https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Misc)
 - [Battery] 
 (https://github.com/TauLabs/TauLabs/wiki/OnlineHelp:-Modules-Battery)
-- Aisspeed
+- Airspeed
 - Vibration
 
 ![Modules - Enable](http://www.klick-punkte.info/download/TauLabs/Modules_Enable.png)
