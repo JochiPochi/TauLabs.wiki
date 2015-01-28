@@ -41,12 +41,10 @@ Now you should see **Here is your sript ...**
 
 ```
 #include "system.h"
-#include "pwm.h"
 PWMFreqSet(2,10); /* set channel 5-6 to 10Hz */
-PWMMinSet(5,0);   /* set channel 5 Min to 0 */
-PWMValSet(5,10);  /* set channel 5 to 10µs pulse */
+PWMOutSet(5,10);  /* set channel 5 to 10µs pulse */
 while (getchar() != 27) {
- float distance = PWMValGet(1)/58.0;
+ float distance = PWMInGet(1)/58.0;
  printf("Distance = %f cm\n", distance);
  delay(500);
 }
