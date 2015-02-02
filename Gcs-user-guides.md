@@ -8,9 +8,9 @@
 * [Trimming level using attitude plus](https://github.com/TauLabs/TauLabs/wiki/Level-triming)
 * [Passing an input directly to an output](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-Direct-Transmitter-Passthrough)
 * [Using the board as a USB to serial converter](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-Enabling-VCP-pass-through)
-* [[Using Graupner HoTT Telemetrie|User-Guide:-Graupner-HoTT-Telemetrie]]
+* [[Telemetry, using Graupner HoTT Telemetry|User-Guide:-Graupner-HoTT-Telemetrie]]
 
 #### And a few other helpful guides
 * [GPS, Ublox Configuration](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
-* [[Telentrie, configuring MinimOSD|User Guide: Using MinimOSD with Taulabs]]
-* [Telentrie,  configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
+* [[Telemetry, configuring MinimOSD|User Guide: Using MinimOSD with Taulabs]]
+* [Telemetry,  configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
