@@ -11,6 +11,6 @@
 * [[Using Graupner HoTT Telemetrie|User-Guide:-Graupner-HoTT-Telemetrie]]
 
 #### And a few other helpful guides
-* [UBlox configuration](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
-* [[Configuring MinimOSD|User Guide: Using MinimOSD with Taulabs]]
-* [Configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
+* [GPS, Ublox Configuration](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
+* [[Telentrie, configuring MinimOSD|User Guide: Using MinimOSD with Taulabs]]
+* [Telentrie,  configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
