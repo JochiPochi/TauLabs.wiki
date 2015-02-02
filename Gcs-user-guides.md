@@ -12,5 +12,5 @@
 
 #### And a few other helpful guides
 * [GPS, Ublox Configuration](https://github.com/TauLabs/TauLabs/wiki/Ublox-GPS-Configuration-for-Tau-Labs-FC)
-* [[Telemetry, configuring MinimOSD|User Guide: Using MinimOSD with Taulabs]]
+* [[Telemetry, configuring an MinimOSD|User Guide: Using MinimOSD with Taulabs]]
 * [Telemetry,  configuring an XBee](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux)
