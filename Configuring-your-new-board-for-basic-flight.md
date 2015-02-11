@@ -33,6 +33,8 @@ For setting up a multirotor there is a setup wizard that will help with many of 
 
 If you are using a target that says it does not support configuring the input type, please do this manually (see instructions for your particular target).  After saving this, please power cycle the board.
 
+If your vehicle type isn't listed, you'll need to use a [[Custom Frame Type]].
+
 ### Radio wizard
 
 First apply external power to the flight controller.  Then, select "Radio Setup Wizard" from the "Tools" menu, which will guide you through detecting the sticks and calibrating your inputs.
