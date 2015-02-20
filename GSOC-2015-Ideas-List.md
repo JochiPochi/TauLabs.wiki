@@ -25,7 +25,7 @@
 **Knowledge required**: Android java development.
 
 ###Project: Follow me usability###
-**Brief Explanation**: Work on improving the usability of the follow me feature where UAV follows and points camera at android phone. Ideas for improvements: Allow configuration and enabling both camera tracking and position tracking within android application. Testing and improve filtering of relative position within firmware. Improve zeroing off position error between phone and UAV. 
+**Brief Explanation**: Work on improving the usability of the follow me feature where UAV follows and points camera at android phone. Ideas for improvements: Allow configuration and enabling both camera tracking and position tracking within android application. Testing and improve filtering of relative position within firmware. Improve zeroing off position error between phone and UAV.  
 **Knowledge required**: Android java development. C embedded software development.
 
 ###Project: Support for generic payload messages over telemetry, with proof of concept###
