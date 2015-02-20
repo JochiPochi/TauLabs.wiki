@@ -1,3 +1,5 @@
+**Important**: [Student Expectations](https://wiki.python.org/moin/SummerOfCode/Expectations)
+
 **Prerequisite for all students**: Experience flying small unmanned vehicles is not required, but an interest in learning is preferred. Ideally, the student should be familiar with Tau Labs and own a supported flight controller (refer to https://github.com/TauLabs/TauLabs/wiki for a list of supported flight controllers). If the student does not already own a controller, Tau Labs will lend a one to the student.
 
 ###Project: Flight log visualization using Javascript###
