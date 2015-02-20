@@ -17,7 +17,7 @@
 **Knowledge required**: C++, the QT framework
 
 ###Project: Ground Control Station flight planning plugin###
-**Brief explanation**: implement a plugin on the Ground Control Station that lets the operator entirely plan a flight, including waypoints and patterns, then follows execution of the flight - either in manual or autonomous mode.  Allow placing points of interest along path to control camera pointing.
+**Brief explanation**: implement a plugin on the Ground Control Station that lets the operator entirely plan a flight, including waypoints and patterns, then follows execution of the flight - either in manual or autonomous mode.  Allow placing points of interest along path to control camera pointing.  
 **Knowledge required**: C++, the QT Framework, C embedded on STM32 targets
 
 ###Project: Ground Control Station Android App###
