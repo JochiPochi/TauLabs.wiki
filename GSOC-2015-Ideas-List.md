@@ -27,5 +27,5 @@
 **Knowledge required**: Embedded C on STM32 targets, C++, the QT Framework.
 
 ###Project: Full MAVLINK support for Tau Labs###
-**Brief Explanation**: Implement full support for the MAVLINK protocol (http://qgroundcontrol.org/mavlink/start) as an optional module in Tau Labs. This will allow Tau Labs vehicles to be configured and controlled through ground control software that supports MAVLINK, such as, the Tower Android Application.  
+**Brief Explanation**: Implement full support for the MAVLINK protocol (http://qgroundcontrol.org/mavlink/start) as an optional module in Tau Labs. This will allow Tau Labs vehicles to be configured and controlled by any ground control software that supports MAVLINK, such as, the Tower Android Application.  
 **Knowledge required**: C embedded on STM32 targets, Android java development  
