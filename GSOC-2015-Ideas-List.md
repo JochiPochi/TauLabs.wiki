@@ -15,12 +15,16 @@
 **Knowledge required**: C++, the QT framework
 
 ###Project: Ground Control Station flight planning plugin###
-**Brief explanation**: implement a plugin on the Ground Control Station that lets the operator entirely plan a flight, including waypoints and patterns, then follows execution of the flight - either in manual or autonomous mode.  
+**Brief explanation**: implement a plugin on the Ground Control Station that lets the operator entirely plan a flight, including waypoints and patterns, then follows execution of the flight - either in manual or autonomous mode.  Allow placing points of interest along path to control camera pointing.
 **Knowledge required**: C++, the QT Framework, C embedded on STM32 targets
 
 ###Project: Ground Control Station Android App###
-**Brief Explanation**: Work on improving the android application. Ideas for improvements: improve path planner so that one can draw paths using freehand drawing, add magnetometer calibration, extend configuration features.  
+**Brief Explanation**: Work on improving the android application. Ideas for improvements: implement path planner so that one can draw paths using freehand drawing, add magnetometer calibration, extend configuration features.  
 **Knowledge required**: Android java development.
+
+###Project: Follow me usability###
+**Brief Explanation**: Work on improving the usability of the follow me feature where UAV follows and points camera at android phone. Ideas for improvements: Allow configuration and enabling both camera tracking and position tracking within android application. Testing and improve filtering of relative position within firmware. Improve zeroing off position error between phone and UAV. 
+**Knowledge required**: Android java development. C embedded software development.
 
 ###Project: Support for generic payload messages over telemetry, with proof of concept###
 **Brief Explanation**: Extend/configure existing flight and ground code to enable channeling data coming from payloads connected to a Tau Labs flight controller through telemetry, and make the data stream available through a network socket on the ground station. Implement the required configuration code/plugin on the Ground Control Station. Deliver a simple proof of concept using hardware lent by Tau Labs.  
