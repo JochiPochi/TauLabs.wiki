@@ -4,11 +4,11 @@ For an overview of the software architecture please [read this](https://github.c
 
 # Firmware code changes
 
-The changes you will need to make for your target should be largely confined to the `flight/target/<board name>` directory, which you will need to create. It is probably easiest to start by copying a directory of a board most similar to yours.
+The changes you will need to make for your target should be largely confined to the `flight/targets/<board name>` directory, which you will need to create. It is probably easiest to start by copying a directory of a board most similar to yours.
 * if you are doing an F1 board, start with `flight/targets/coptercontrol`
 * if you are doing an F3 board, start with `flight/targets/sparky`
 * if you are doing an F4 board, start with `flight/targets/quanton`
-and copy that file to your `flight/target/<board name>` where `<board name>` is what you want to call your new target.
+and copy that file to your `flight/targets/<board name>` where `<board name>` is what you want to call your new target.
 
 ## Main Makefile
 
