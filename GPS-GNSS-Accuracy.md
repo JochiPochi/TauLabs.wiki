@@ -2,9 +2,7 @@ Please read this [page](https://github.com/TauLabs/TauLabs/wiki/Recommendation-f
 
 Who more accuracy U-blox 6 generation (GPS) or U-blox 8 generation (GNSS)?
 
-**Global**
-
-**Operational**
+**Global Operational**
 
 **NAVSTAR GPS** accuracy - about 2-4* m
 
