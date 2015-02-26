@@ -1,4 +1,4 @@
-** Be warned. There have been a number of reports of boards from Ready to fly quads/Witespy/various cheaper boards having bad regulators and barometers. They fly but are unable to perform well with altitude hold or navigation.**
+**Be warned. There have been a number of reports of boards from Ready to fly quads/Witespy/various cheaper boards having bad regulators and barometers. They fly but are unable to perform well with altitude hold or navigation.**
 
 This is a flight controller designed by Peabody124 for Tau Labs. It is designed to be small and easy to assemble, while being highly capable for acrobatic flight, altitude hold, FPV, RTH or PH. It is open hardware and licensed as CC-BY-SA. The gerber files are available on [github](https://github.com/TauLabs/TauLabs/tree/next/flight/targets/sparky/hw).
 
