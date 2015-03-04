@@ -1,4 +1,4 @@
-* How do I access a UAVObject?
+# How do I access a UAVObject?
 
 The UAVObjectManager maintains the data for all the objects and you query it from this. An example of this would be the following:
 
