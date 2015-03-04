@@ -7,6 +7,7 @@ The UAVObjectManager maintains the data for all the objects and you query it fro
 
 And then in the code:
 
+    // get handle to the object manager via the general plugin manager
     ExtensionSystem::PluginManager *pm = ExtensionSystem::PluginManager::instance();
     UAVObjectManager *objManager = pm->getObject<UAVObjectManager>();
 
