@@ -34,6 +34,9 @@ At this time there is no option to enable oneshot through the GUI and it must be
 
 As noted above you will also have to change the output min/max values to 1500/3000 respectively a value of approximately 1575 should result in the motors spinning and is a good starting point for neutral.
 
+**Gyro Rate** - 
+With oneshot enabled on Tau the gyro rate now controls how quickly updates are sent to the ESC's raising the gyro rate will increase the speed at which updates are sent to the ESC's.  The maximum rate achievable depends on the gyro and what the ESC can handle.  Rates up to 2khz should be safe on most oneshot capable ESC's.  The Gyro rate can be changed in the GCS on the hardware tab.
+
 ## Potential Issues
 Currently not all flight targets are supported.  At this time F3 and F4 based targets are supported but using OneShot with PWM inputs may not work due to the available timers.  CC3D now supports OneShot as well but due to the limited timers not all inputs will work with OneShot:
 
