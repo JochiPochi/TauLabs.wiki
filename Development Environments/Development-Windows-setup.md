@@ -66,3 +66,10 @@ To enter the build environment, launch cmd.exe and type"sh" (without quotes) int
 1. Launch cmd.exe and type "sh"
 
 At this point you should have a command shell and go to c:\ and enter `git clone git@github.com:TauLabs/TauLabs.git` to get a copy of the repository. 
+
+
+-------------------------------
+#notes from jys0305
+1 Install NSIS Unicode，not NSIS，if you want make gcs installer.otherwise when you make package,you will get an error like this:Invalid command: 锘?  !include: error in script: ".\translations\languages.nsh" on line 1
+Error in script .
+2close Anti-virus software,if you get error like permission denied
