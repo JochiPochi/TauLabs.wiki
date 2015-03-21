@@ -16,6 +16,8 @@ PiOS (Pilot Operating System) is the hardware abstraction layer. It is divided i
 
 **shared/uavobjectdefinition**
 
+Details on adding a new UAVObject can be found [here](https://github.com/TauLabs/TauLabs/wiki/Development-UAVObjects)
+
 UAVObjects are the data (and setting) representation used on both the firmware side and the GCS side.  They are implemented as data structures generated dynamically from xml definitions. These data objects are transferred from the firmware side to the ground control side and also used for inter-module communication on the firmware.
 
 On the firmware side these interface via FreeRTOS primitives such as queues. Modules can block on updates from an object, so that when another module performs an update the first module resumes. Based on the meta data for that object, updates may be transferred to the ground control system with different frequencies.
