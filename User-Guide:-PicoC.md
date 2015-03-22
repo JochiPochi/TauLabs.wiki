@@ -1,3 +1,16 @@
+### Targets supporting PicoC
+PicoC is supported on:
+
+- Sparky2
+- Colibri (TBS Gemini)
+- FlyingF4
+- Freedom
+- Quanton
+- Revolution
+- Revomini
+
+... in other words, F4-based platforms.
+
 ### Enable PicoC
 #### Modules
 TAB Enable: Check PicoC Interpreter (Save / Reboot)
