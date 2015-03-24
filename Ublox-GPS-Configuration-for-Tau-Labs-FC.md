@@ -1,4 +1,4 @@
-Current TauLabs code is able to autoconfigure UBlox GPS units, irrespective of their initial configuration, including baudrate. as long as the default baudrate is 2400, 4800, 9600, 19200, 38400, 57600, 115200 or 230400.
+Current TauLabs code is able to autoconfigure UBlox GPS units, irrespective of their initial configuration, including baudrate as long as the default baudrate is 2400, 4800, 9600, 19200, 38400, 57600, 115200 or 230400.
 
 In the ModuleSettings UAV Object, just double check that ModuleSettings/GPSAutoConfigure is set to "TRUE", speed is left to the default 57600 and protocol is set to UBLOX. The GPS should be detected automatically, you will see it succeeded once you get a fix (use the GPS widget in the GCS, or UAVObject browser).
 
