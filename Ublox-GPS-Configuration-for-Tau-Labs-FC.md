@@ -1,5 +1,8 @@
-The current code does not include initialization strings to configure the GPS on each start-up. Therefore "manual" configuration is required in order to get the GPS working properly with TL. 
-There are two ways to configure GPS for navigation. 
+Current TauLabs code is able to autoconfigure UBlox GPS units, irrespective of their initial configuration, including baudrate. as long as the default baudrate is 2400, 4800, 9600, 19200, 38400, 57600, 115200 or 230400.
+
+In the ModuleSettings UAV Object, just double check that ModuleSettings/GPSAutoConfigure is set to "TRUE", speed is left to the default 57600 and protocol is set to UBLOX. The GPS should be detected automatically, you will see it succeeded once you get a fix (use the GPS widget in the GCS, or UAVObject browser).
+
+Alternatively, below are two ways to configure GPS for navigation. 
 
 ## 1. Upload Preset Configuration File
 The configuration file can be found.
