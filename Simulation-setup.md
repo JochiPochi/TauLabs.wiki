@@ -29,7 +29,6 @@ The following are the steps of how I setup gcs and the board's config (theflash.
 # Errata
 
 1. Floating point exceptions in the Posix simulator.  It seems some parts of the navigation and state estimation code are prone to divide by zero, underflow, and overflow.  For now, I have edited the simulator as follows:
-
 ```diff
 diff --git a/flight/PiOS.posix/posix/pios_sys.c b/flight/PiOS.posix/posix/pios_s
 index 667d4a0..8f8863e 100644
@@ -74,3 +73,4 @@ index 667d4a0..8f8863e 100644
 2. The quad's starting location relative to the home location seems random.  This makes testing return to home tricky.  I need to look into why this is.
 3. If you ctrl-c the simulator or the simulator crashes while GCS is connected, it will be awhile before you can start it again, because of sockets in the TIME_WAIT state.  I believe the simulator uses SO_REUSEADDR properly, but the gcs does not-- so if you are running these on the same host you hit this problem.  I will fix this soon.
 4. Using GCS means you can't really neutralize yaw or other sticks readily, so it's difficult to prevent the quad from spinning.
+5. Actuators are always 1000 in scopes from what I can see-- would be nice to have real values.
