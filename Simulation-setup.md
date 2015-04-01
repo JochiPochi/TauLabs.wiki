@@ -71,7 +71,6 @@ index 667d4a0..8f8863e 100644
 +       //feenableexcept(FE_DIVBYZERO | FE_UNDERFLOW | FE_OVERFLOW | FE_INVALID)
  }
 ```
-
 2. The quad's starting location relative to the home location seems random.  This makes testing return to home tricky.  I need to look into why this is.
 3. If you ctrl-c the simulator or the simulator crashes while GCS is connected, it will be awhile before you can start it again, because of sockets in the TIME_WAIT state.  I believe the simulator uses SO_REUSEADDR properly, but the gcs does not-- so if you are running these on the same host you hit this problem.  I will fix this soon.
 4. Using GCS means you can't really neutralize yaw or other sticks readily, so it's difficult to prevent the quad from spinning.
