@@ -31,4 +31,4 @@ Next you need to launch the TauLabs GCS
  6. On the lower right side where it says connections, disconnect any existing connections, select TCP:localhost and connect. 
  7. You should see RX light up and then under the lower tabs present you should see movement under Scopes.
 
-Have fun and let us know how we can help.
+Have fun and let us know how we can help.  For further details on how you can get the simulator to do something useful, see [[Simulation-setup]].
