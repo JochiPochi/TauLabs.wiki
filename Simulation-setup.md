@@ -28,7 +28,7 @@ The following are the steps of how I setup gcs and the board's config (theflash.
 
 # Errata
 
-1. Floating point exceptions in the Posix simulator.  It seems some parts of the navigation and state estimation code are prone to divide by zero, underflow, and overflow.  ~~For now, I have edited the simulator as follows~~ (superseded by pull request 1540 which adds a command line option to enable the floating point exceptions):
+1. Floating point exceptions in the Posix simulator.  It seems some parts of the navigation and state estimation code are prone to divide by zero, underflow, and overflow.  ~~For now, I have edited the simulator as follows~~ (superseded by [pull request #1539](https://github.com/TauLabs/TauLabs/pull/1539) which adds a command line option to enable the floating point exceptions):
 ```diff
 diff --git a/flight/PiOS.posix/posix/pios_sys.c b/flight/PiOS.posix/posix/pios_s
 index 667d4a0..8f8863e 100644
