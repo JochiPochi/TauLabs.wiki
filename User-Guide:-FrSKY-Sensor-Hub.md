@@ -2,18 +2,26 @@
 
 FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. This a replacement of real FrSKY Sensor Hub hardware.
 
-To get the module working follow these steps:
 
-## Connecting inverter
+## Getting module working
+
+[This video](https://vimeo.com/124118272) demonstrated configuring the Sensor Hub telemetry on Sparky
+
+### Making connection
 If you are using F1 or F4 hardware, external hardware is required to connect to your receiver. This is to invert the signal transmitted from the flight controller to the protocol received on receiver. For an F3 board (e.g. Sparky) this hardware is not required as there is a built in inverter.
 
 1. Create a suitable connection cable with TTL<=>RS232 converter
 1. Connect RS232 side to the FrSKY receiver.
 1. Connect TTL side to a free uart
+
+For Sparky simply connect the TX from the flight controller to the RX on the receiver.
+
+### Configuring flight controller
 1. Set that serial ports on your board to "FrSKY Sensor Hub" in the hardware settings
 1. Enable the UAVOFrSKYSensorHubBridge module in module settings
 1. Restart your flight control
 
+## Data you will receive
 The module will send this data:
 * altitude (variable 'Alt')
 * temperatures (from baro and from accelerometer, variables 'T1' and 'T2')
