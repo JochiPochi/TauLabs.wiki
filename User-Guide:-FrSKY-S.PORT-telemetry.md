@@ -1,12 +1,16 @@
+*Note: this S.Port module applies to "D16" mode telemetry. If you are using D8 mode (i.e. Sensor Hub) then see [this](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-FrSKY-Sensor-Hub) article for the Sensor Hu  module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-SB uses D16. *
+
 FrSKY S.PORT telemetry module enables your board to send UAVO data to any FrSky receiver equipped by SmartPort.
 
-### Make the module working
+### Get the module working
 1. Make hardware connection between receiver S.PORT and FC. It differs flight controller to flight controller depending on used MCU. STM32F3 based controllers (like Sparky) can be connected directly. It means S.PORT signal wire should be directly connected to the flight controller UART Tx pin. For other controllers, you'll need following inverting circuit:
 <br>
 ![inverting circuit](https://cloud.githubusercontent.com/assets/2689640/4235887/5d5876d2-39c3-11e4-8a23-13f01bba1f5b.png)
 2. Map used UART to FrSKY SPort Telemetry in Board settings.
 3. Enable FrSky S.PORT telemetry module in Modules settings.
 4. Restart flight controller.
+
+1. For Sparky simply connect the TX pin from the flight controller to the telemetry pin.
 
 ### Data sent by module
 Following table is overview of all data sent by the module. OpenTx Name is equal to caption you will see on your OpenTX radio (e.g. Taranis) telemetry page.
