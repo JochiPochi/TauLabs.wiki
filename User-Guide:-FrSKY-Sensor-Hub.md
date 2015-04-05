@@ -6,11 +6,12 @@ To get the module working follow these steps:
 
 ## Connecting inverter
 If you are using F1 or F4 hardware, external hardware is required to connect to your receiver. This is to invert the signal transmitted from the flight controller to the protocol received on receiver. For an F3 board (e.g. Sparky) this hardware is not required as there is a built in inverter.
+
 1. Create a suitable connection cable with TTL<=>RS232 converter
 1. Connect RS232 side to the FrSKY receiver.
 1. Connect TTL side to a free uart
-1. Map this uart to the FrSKY sensor hub module in hardware settings
-1. Enable module in module settings
+1. Set that serial ports on your board to "FrSKY Sensor Hub" in the hardware settings
+1. Enable the UAVOFrSKYSensorHubBridge module in module settings
 1. Restart your flight control
 
 The module will send this data:
