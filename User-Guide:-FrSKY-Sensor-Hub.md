@@ -1,7 +1,10 @@
+* Note: this Sensor Hub module applies to "D8" mode telemetry. If you are using D16 mode (i.e. S.Port then see [this](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-FrSKY-S.PORT-telemetry) article for the SmartPort module. Different receivers either use D8 or D16 mode, so make sure you check what your receiver uses. E.g. D4R-ii uses D8.*
+
 FrSKY Sensor Hub enables your board to send UAVO data to a FrSKY receiver. This a replacement of real FrSKY Sensor Hub hardware.
 
 To get the module working follow these steps:
 
+## If you are using F1 or F4 hardware, external hardware is required to connect to your receiver. This is to invert the signal transmitted from the flight controller to the protocol received on receiver. For an F3 board (e.g. Sparky) this hardware is not required as there is a built in inverter.
 1. Create a suitable connection cable with TTL<=>RS232 converter
 1. Connect RS232 side to the FrSKY receiver.
 1. Connect TTL side to a free uart
@@ -17,7 +20,7 @@ The module will send this data:
 * gps data (if gps module has a fix, variable 'GPS Alt' latitude, longitude)
 
 see http://code.google.com/p/opentx/wiki/OpenTx_FrSky_EN#Telemetry
-
+or http://frsky-rc.com/download/down.php?id=126 for protocol documentation
 
 **Using GPS coordinates in Google Maps**
 
