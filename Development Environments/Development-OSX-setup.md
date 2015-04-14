@@ -6,7 +6,7 @@ The high level description of the setting up a development environment can be fo
 
 In a [terminal](http://www.google.com/search?q=osx+terminal+tutorial) window, type:
 
-`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 `brew doctor`
 
