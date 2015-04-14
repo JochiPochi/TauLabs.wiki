@@ -21,6 +21,7 @@ For Command Line Tools Installation for Xcode >= 4.0:
 Start Xcode and go through the initial setup.
 Once Xcode is running, go to Xcode > Preferences > Downloads > Components and install "Command Line Tools".
 
+_SDL is not required unless you want an external joystick input to your computer_
 SDL - http://www.libsdl.org/release/SDL-1.2.15.dmg
 
 # Downloading the TauLabs tools and building the firmware
