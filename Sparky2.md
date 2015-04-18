@@ -1,6 +1,6 @@
 # Sparky2
 
-** Note: this target design files have not been released yet and it is not yet merged into next **
+_Note: this target design files have not been released yet and it is not yet merged into next_
 
 Sparky2 is a powerful STM32F4 based flight controller. For development history see [peabody124's blog](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
 
