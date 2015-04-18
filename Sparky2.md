@@ -1,6 +1,6 @@
 # Sparky2
 
-Sparky2 is a powerful STM32F4 based flight controller. For documentation on it see [peabody124's blog](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
+Sparky2 is a powerful STM32F4 based flight controller. For development history see [peabody124's blog](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
 
 ## Features
 * Runs Tau Labs (of course ;-). Same great flight performance you've come to expect and standard features.
