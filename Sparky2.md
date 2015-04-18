@@ -1,5 +1,7 @@
 # Sparky2
 
+** Note: this target design files have not been released yet and it is not yet merged into next **
+
 Sparky2 is a powerful STM32F4 based flight controller. For development history see [peabody124's blog](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
 
 ## Features
@@ -39,6 +41,10 @@ Bottom connectors:
 * CAN: CAN bus header. Used for connecting to external devices such as SparkyBGC or TauOSD+VTX.
 * I2C: auxiliary I2C bus (I2C1). This is the same bus that the MS5611 is connected to. can be used for external mag.
 * LED: 4 buffered PWM outputs. These are passed through an [N-channel FET](http://www.digikey.com/product-detail/en/FDC6401N/FDC6401NCT-ND/1626191). Can power external LEDs or brushed motors (rated for 3A)
+
+## Schematics:
+
+To be released shortly
 
 # TauLink
 
