@@ -12,6 +12,7 @@ Open source hardware! (also of course)
 * Flash chip which can be used to store flight plans, picoC code, or logging
 * RFM22b radio can be used for telemetry or with openLSRng. The receiver antenna uses the same * U.Fl. connector that Freedom has. I really like this because it is very small and you can easily an SMA break out cable or a whip antenna. It also has just the right amount of tension - strong enough to hold together in flight but in a crash it will disconnect and not damage the board. There is a small hole at the front to provide strain release for a whip antenna that you can just pass through and solder straight to the RFM22b for minimal configurations.
 * [OpenLRS support](https://vimeo.com/124850842): directly control from your OpenLRSng radio if you don't want a TauLink. Also [OpenLRS beacon](https://instagram.com/p/1l6EGUFqjq) for finding lost frames.
+* FrSky Telemetry support for either [Sensor Hub](https://vimeo.com/124118272) or [S.Port](https://vimeo.com/124182780) style receivers.
 * Four buffered outputs to drive either LEDs (indicate flight status) or brushed motors. I'm really excited to have different colored LED strips turn on to indicate the direction it is facing relative to home.
 * DAC output for VTX audio telemetry. I'd like to be able to add some prerecorded audio sounds so the headphones can provide useful information for FPV.
 * Dual analog input for voltage and current monitoring. The DAC output can also be used as an analog input.
@@ -41,6 +42,13 @@ Bottom connectors:
 * CAN: CAN bus header. Used for connecting to external devices such as SparkyBGC or TauOSD+VTX.
 * I2C: auxiliary I2C bus (I2C1). This is the same bus that the MS5611 is connected to. can be used for external mag.
 * LED: 4 buffered PWM outputs. These are passed through an [N-channel FET](http://www.digikey.com/product-detail/en/FDC6401N/FDC6401NCT-ND/1626191). Can power external LEDs or brushed motors (rated for 3A)
+
+## Relevant user guides and how to videos
+
+* [Getting started and initial configuration](https://vimeo.com/86279413)
+* [Binding TauLink or TauLink module to Sparky2](https://vimeo.com/124224156)
+* [Running System Identification](https://vimeo.com/1048064600
+* [Configuring a TauLink with a Bluetooth relay](https://vimeo.com/124122989)
 
 ## Schematics:
 
