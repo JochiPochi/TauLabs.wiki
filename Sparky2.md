@@ -1,0 +1,49 @@
+# Sparky2
+
+Sparky2 is a powerful STM32F4 based flight controller. For documentation on it see [peabody124's blog](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
+
+## Features
+* Runs Tau Labs (of course ;-). Same great flight performance you've come to expect and standard features.
+Open source hardware! (also of course) 
+* More powerful processor. Uses an STM32F4 running at 168 Mhz with increased memory and flash. This is useful for storing and flying longer waypoint sequences and running more complicated code like picoC scripting.
+* More connectivity. (RCVR, Flexi, Main, I2C Aux). This is really useful if you want to have an external mag, gps, and spektrum receiver or other things like OSD.
+* Flash chip which can be used to store flight plans, picoC code, or logging
+* RFM22b radio can be used for telemetry or with openlrng (not implemented yet). The receiver antenna uses the same * U.Fl. connector that Freedom has. I really like this because it is very small and you can easily an SMA break out cable or a whip antenna. It also has just the right amount of tension - strong enough to hold together in flight but in a crash it will disconnect and not damage the board. There is a small hole at the front to provide strain release for a whip antenna that you can just pass through and solder straight to the RFM22b for minimal configurations.
+* OpenLRS support directly control from your OpenLRSng radio if you don't want a TauLink 
+* Four buffered outputs to drive either LEDs (indicate flight status) or brushed motors. I'm really excited to have different colored LED strips turn on to indicate the direction it is facing relative to home.
+* DAC output for VTX audio telemetry. I'd like to be able to some prerecorded audio sounds so the headphones can provide useful information for FPV.
+* Dual analog input for voltage and current monitoring. The DAC output can also be used as an analog input.
+* CAN Bus which is very useful for talking to external devices like the brushless gimbal to coordinate POI tracking or control the gimbal pitch from transmitter. Also CAN enabled ESCs are coming out which will allow serious improvements in flight quality.
+* Full sensor suite of course. MS5611 baro and MPU-9250 combined gyro/accel/mag. I was really conflicted on switching from the MPU-9150 to the MPU-9250. However, being able to utilize an SPI bus which is much better handled on the processor side made it worthwhile.
+* Optional single sided assembly - the necessary things to fly are all on the top of the board. The bottom has the CAN bus connector, RFM22b, antenna, external LED drivers. So if you just want a more powerful flight controller with more memory and CPU over Sparky it's still single sided.
+
+## Images of top and bottom
+
+Note this shows the pin orderings on the headers, which is not on all silkscreens.
+
+<img src="images/sparky2-front.png" height=400 />
+<img src="images/sparky2-back.png" height=400 />
+
+## Ports
+
+Top connectors:
+* Main Port: USART1. Capable of Telemetry, GPS, DSM, Debug, ComBridge, MavLink, HOTT, FrSky Sensor, Lighttelemetry, PicoC
+* FlexiPort: USART3/I2C2. Similar to MainPort but also capable of external I2C.
+* Rcvr: USART6. Convenient connection for receivers with selectable power between external power or 3.3V. PPM, S.Bus, DSM, HOTT.
+* Analog: current, voltage, RSSI or DAC output
+* Servo outputs: 6 PWM headers. capable of traditional PWM or OneShot.
+
+Bottom connectors:
+* Radio: U.Fl. header for RFM22b module. Typically 433 MHz module. Either use a [U.Fl whip connector](http://www.digikey.com/product-detail/en/66089-0406/1173-1021-ND/3069143)
+* Power selector: select power for the Rcvr header by soldering either the 3.3V bridge or 5.0V (which passes power from the external power supply such as BEC)
+* CAN: CAN bus header. Used for connecting to external devices such as SparkyBGC or TauOSD+VTX.
+* I2C: auxiliary I2C bus (I2C1). This is the same bus that the MS5611 is connected to. can be used for external mag.
+* LED: 4 buffered PWM outputs. These are passed through an [N-channel FET](http://www.digikey.com/product-detail/en/FDC6401N/FDC6401NCT-ND/1626191). Can power external LEDs or brushed motors (rated for 3A)
+
+# TauLink
+
+TauLink is an RFM22B based thumbstick radio modem using an RFM22B. It is pin compatible with the PipXtreme so runs the same code as PipXtreme and OPLink. It is a convenient form factor to plug directly into USB on a computer or a USB OTG converter when using [AndroidGCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)
+<img src="images/taulink.png" height=400 />
+
+TauLinkModule is similar but designed to be compatible with a JR Module plugin. It has ports for passing information back to a taranis radio to directly show battery and GPS information on the transmitter. It also has a bluetooth relay for easily connecting to the [AndroidGCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en).
+<img src="images/taulinkmodule.png" height=400 />
