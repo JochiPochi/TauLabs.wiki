@@ -43,7 +43,9 @@ Bottom connectors:
 # TauLink
 
 TauLink is an RFM22B based thumbstick radio modem using an RFM22B. It is pin compatible with the PipXtreme so runs the same code as PipXtreme and OPLink. It is a convenient form factor to plug directly into USB on a computer or a USB OTG converter when using [AndroidGCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en)
+
 <img src="images/taulink.jpg" height=400 />
 
 TauLinkModule is similar but designed to be compatible with a JR Module plugin. It has ports for passing information back to a taranis radio to directly show battery and GPS information on the transmitter. It also has a bluetooth relay for easily connecting to the [AndroidGCS](https://play.google.com/store/apps/details?id=org.taulabs.androidgcs&hl=en).
+
 <img src="images/taulinkmodule.jpg" height=400 />
