@@ -47,7 +47,7 @@ Bottom connectors:
 
 * [Getting started and initial configuration](https://vimeo.com/86279413)
 * [Binding TauLink or TauLink module to Sparky2](https://vimeo.com/124224156)
-* [Running System Identification](https://vimeo.com/1048064600
+* [Running System Identification](https://vimeo.com/1048064600)
 * [Configuring a TauLink with a Bluetooth relay](https://vimeo.com/124122989)
 
 ## Schematics:
