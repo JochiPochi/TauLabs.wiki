@@ -45,7 +45,7 @@ Bottom connectors:
 
 ## Using buffered PWM outputs
 
-These are mapped in software to PWM 7-10 and are availabled on the "LED" header on the back which is a 6 pin JST-SH header. They use an N-Channel FET so when the PWM pulse is high the FET is on and pulling the output towards ground. 
+These outputs can handle more current and can be used for directly controlling external LEDs (see [video here](https://vimeo.com/105504442)). These are mapped in software to PWM 7-10 and are available on the "LED" header on the back which is a 6 pin JST-SH header. They use an N-Channel FET so when the PWM pulse is high the FET is on and pulling the output towards ground. 
 
 Looking at the board as shown above, the pins are from left to right
 * Ground
