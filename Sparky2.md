@@ -43,6 +43,24 @@ Bottom connectors:
 * I2C: auxiliary I2C bus (I2C1). This is the same bus that the MS5611 is connected to. can be used for external mag.
 * LED: 4 buffered PWM outputs. These are passed through an [N-channel FET](http://www.digikey.com/product-detail/en/FDC6401N/FDC6401NCT-ND/1626191). Can power external LEDs or brushed motors (rated for 3A)
 
+## Using buffered PWM outputs
+
+These are mapped in software to PWM 7-10 and are availabled on the "LED" header on the back which is a 6 pin JST-SH header. They use an N-Channel FET so when the PWM pulse is high the FET is on and pulling the output towards ground. 
+
+Looking at the board as shown above, the pins are from left to right
+* Ground
+* Power
+* PWM7
+* PWM8
+* PWM9
+* PWM10
+
+The power pin is connected to the power on the servo headers, so you can use this power pin to drive your LEDs if they are 5V tolerant and the BEC can handle the current.
+
+You can get a cable here https://www.sparkfun.com/products/10361
+
+If you want to use the outputs to directly control a servo or ESC you either need to remove the output FETs and solder wires to bypass them (_photos to come_) or use an external board that inverts them again (_design to come on OSHPark_).
+
 ## Relevant user guides and how to videos
 
 * [Getting started and initial configuration](https://vimeo.com/86279413)
