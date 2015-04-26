@@ -27,7 +27,7 @@ Ok guys, so you have all volunteered to be guinea pigs.  First thing, disclaimer
 #### Important checks, preflights, gotchas:
 
 * Recommended to use next
-* Always keep throttle above minimum level while autonomous or it will automatically disarm
+* Always keep throttle above minimum level while autonomous or it will automatically disarm. You can change this behaviour by settings ManualControlSettings/ArmTimeoutAutonomous to DISABLED which will disable disarming on low throttle while in autonomous mode. Your choice.
 * Must have solid satellite lock.  Dropping below 6 satellites or PDOP 3.5 will make it go to random places (android will announce a GPS warning and attitude error when this occurs).
 * Absolutely must be in INSOutdoor mode.  You can easily have fly away or really bad flight otherwise and currently no alarms block this.  #453
 * To get a good altitude hold, make sure your accelerometers are well calibrated.  It should be quite close to 9.81 when sitting flat.
