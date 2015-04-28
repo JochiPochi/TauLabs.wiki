@@ -1,0 +1,15 @@
+TauLabs supports directly detecting packets from OpenLRS when using a board that has an RFM22B module (e.g. Sparky2 or BrushedSparky).
+
+## Binding
+
+https://vimeo.com/124850842
+
+1. in the HwSparky2 settings set the Radio field to "OpenLRS"
+1. Save settings
+1. If you have previously bound to OpenLRS and want to bind again, go to the UAVObjectBrowser and erase OpenLRS
+1. Reboot board
+1. You should see the RF LED blinking at 5 Hz
+1. Put the OpenLRS TX module in binding mode
+1. You should see the RF LED stop blinking
+
+At this point you should be bound and can perform input configuration like normal.
