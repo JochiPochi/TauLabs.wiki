@@ -4,7 +4,7 @@ TauLabs supports directly detecting packets from OpenLRS when using a board that
 
 https://vimeo.com/124850842
 
-**Note: you should make sure to bind your OpenLRS with telemetry turned off**
+**Note: you should make sure to bind your OpenLRS with telemetry turned off**. I have tried with FrSky SmartPort and had success but this is less tested.
 
 1. in the HwSparky2 settings set the Radio field to "OpenLRS"
 1. Save settings
