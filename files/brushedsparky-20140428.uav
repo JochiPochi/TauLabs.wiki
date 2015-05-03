@@ -1,0 +1,130 @@
+<!DOCTYPE UAVObjects>
+<uavobjects>
+    <version>
+        <hardware type="92" revision="1" serial="350019000e51333439333633"/>
+        <firmware date="20150428 16:05" hash="a2a7d93f" tag="sparky2-dirty"/>
+        <gcs date="20150428" hash="a2a7d93f" tag="sparky2"/>
+    </version>
+    <settings>
+        <object id="0x50780700" name="ModuleSettings">
+            <field values="Disabled,Enabled,Enabled,Enabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled,Disabled" name="AdminState"/>
+            <field values="57600" name="TelemetrySpeed"/>
+            <field values="57600" name="GPSSpeed"/>
+            <field values="UBX" name="GPSDataProtocol"/>
+            <field values="TRUE" name="GPSAutoConfigure"/>
+            <field values="57600" name="ComUsbBridgeSpeed"/>
+            <field values="None" name="I2CVMProgramSelect"/>
+            <field values="57600" name="MavlinkSpeed"/>
+            <field values="2400" name="LightTelemetrySpeed"/>
+        </object>
+        <object id="0x4E485B94" name="MixerSettings">
+            <field values="0,0.22,0.45,0.68,1" name="ThrottleCurve1"/>
+            <field values="0,0.25,0.5,0.75,1" name="ThrottleCurve2"/>
+            <field values="Throttle" name="Curve2Source"/>
+            <field values="Motor" name="Mixer1Type"/>
+            <field values="127,0,64,64,-85" name="Mixer1Vector"/>
+            <field values="Motor" name="Mixer2Type"/>
+            <field values="127,0,-63,64,85" name="Mixer2Vector"/>
+            <field values="Motor" name="Mixer3Type"/>
+            <field values="127,0,-63,-63,-85" name="Mixer3Vector"/>
+            <field values="Motor" name="Mixer4Type"/>
+            <field values="127,0,64,-63,85" name="Mixer4Vector"/>
+            <field values="Accessory0" name="Mixer5Type"/>
+            <field values="0,0,0,0,0" name="Mixer5Vector"/>
+            <field values="Disabled" name="Mixer6Type"/>
+            <field values="0,0,0,0,0" name="Mixer6Vector"/>
+            <field values="Disabled" name="Mixer7Type"/>
+            <field values="0,0,0,0,0" name="Mixer7Vector"/>
+            <field values="Disabled" name="Mixer8Type"/>
+            <field values="0,0,0,0,0" name="Mixer8Vector"/>
+            <field values="Disabled" name="Mixer9Type"/>
+            <field values="0,0,0,0,0" name="Mixer9Vector"/>
+            <field values="Disabled" name="Mixer10Type"/>
+            <field values="0,0,0,0,0" name="Mixer10Vector"/>
+        </object>
+        <object id="0x391F094C" name="FlightBatterySettings">
+            <field values="750" name="Capacity"/>
+            <field values="3.3,3.2" name="VoltageThresholds"/>
+            <field values="515,60" name="SensorCalibrationFactor"/>
+            <field values="0,0" name="SensorCalibrationOffset"/>
+            <field values="ADC1" name="CurrentPin"/>
+            <field values="ADC0" name="VoltagePin"/>
+            <field values="1" name="NbCells"/>
+            <field values="120,30" name="FlightTimeThresholds"/>
+        </object>
+        <object id="0xBA09F7C2" name="StateEstimation">
+            <field values="Complementary" name="AttitudeFilter"/>
+            <field values="None" name="NavigationFilter"/>
+        </object>
+        <object id="0x6F3BB6B0" name="SystemSettings">
+            <field values="874577920,0,0,0" name="AirframeCategorySpecificConfiguration"/>
+            <field values="QuadX" name="AirframeType"/>
+        </object>
+        <object id="0xBD3B5F28" name="MWRateSettings">
+            <field values="0.004,0.00857,6e-05,0.3" name="RollRatePID"/>
+            <field values="0.004,0.00857,6e-05,0.3" name="PitchRatePID"/>
+            <field values="0.0085,0.01286,0,0.3" name="YawRatePID"/>
+            <field values="0" name="DerivativeGamma"/>
+            <field values="40" name="RollPitchRate"/>
+            <field values="100" name="YawRate"/>
+        </object>
+        <object id="0x6022D22E" name="ActuatorSettings">
+            <field values="8000,8000,2000,8000,8000,8000" name="ChannelUpdateFreq"/>
+            <field values="125,125,125,125,375,2000,125,125,125,125" name="ChannelMax"/>
+            <field values="10,10,10,10,0,1000,0,0,0,0" name="ChannelNeutral"/>
+            <field values="0,0,0,0,0,1000,0,0,0,0" name="ChannelMin"/>
+            <field values="PWM,PWM,PWM,PWM,PWM,PWM,PWM,PWM,PWM,PWM" name="ChannelType"/>
+            <field values="0,1,2,3,4,5,6,7,8,9" name="ChannelAddr"/>
+            <field values="TRUE" name="MotorsSpinWhileArmed"/>
+        </object>
+        <object id="0x4E09A748" name="TrimAnglesSettings">
+            <field values="0" name="Roll"/>
+            <field values="0" name="Pitch"/>
+        </object>
+        <object id="0x2FF9D2" name="StabilizationSettings">
+            <field values="150,150,300" name="ManualRate"/>
+            <field values="300,300,300" name="MaximumRate"/>
+            <field values="30,30,30" name="PoiMaximumRate"/>
+            <field values="0.00177,0.00567,5.1e-05,0.3" name="RollRatePID"/>
+            <field values="0.00208,0.00665,6e-05,0.3" name="PitchRatePID"/>
+            <field values="0.0035,0.0035,0,0.3" name="YawRatePID"/>
+            <field values="5.898,0,50" name="RollPI"/>
+            <field values="5.898,0,50" name="PitchPI"/>
+            <field values="2,0,50" name="YawPI"/>
+            <field values="0.5,0.5,0.5" name="VbarSensitivity"/>
+            <field values="0.005,0.002,0" name="VbarRollPID"/>
+            <field values="0.005,0.002,0" name="VbarPitchPID"/>
+            <field values="0.005,0.002,0" name="VbarYawPID"/>
+            <field values="0.5" name="VbarTau"/>
+            <field values="0.005" name="GyroTau"/>
+            <field values="1" name="DerivativeGamma"/>
+            <field values="0.1" name="WeakLevelingKp"/>
+            <field values="0,0.1,0.5" name="CoordinatedFlightYawPI"/>
+            <field values="55" name="RollMax"/>
+            <field values="55" name="PitchMax"/>
+            <field values="35" name="YawMax"/>
+            <field values="0,0,0" name="RateExpo"/>
+            <field values="30,30,30" name="HorizonExpo"/>
+            <field values="75,0" name="RollRateTPA"/>
+            <field values="75,0" name="PitchRateTPA"/>
+            <field values="75,0" name="YawRateTPA"/>
+            <field values="30" name="VbarGyroSuppress"/>
+            <field values="FALSE" name="VbarPiroComp"/>
+            <field values="10" name="VbarMaxAngle"/>
+            <field values="22" name="DerivativeCutoff"/>
+            <field values="15" name="MaxAxisLock"/>
+            <field values="2" name="MaxAxisLockRate"/>
+            <field values="5" name="MaxWeakLevelingRate"/>
+            <field values="TRUE" name="LowThrottleZeroIntegral"/>
+        </object>
+        <object id="0x93E52E4C" name="AltitudeHoldSettings">
+            <field values="1" name="PositionKp"/>
+            <field values="0.3" name="VelocityKp"/>
+            <field values="0.3" name="VelocityKi"/>
+            <field values="100" name="AttitudeComp"/>
+            <field values="4" name="MaxRate"/>
+            <field values="40" name="Expo"/>
+            <field values="10" name="Deadband"/>
+        </object>
+    </settings>
+</uavobjects>
