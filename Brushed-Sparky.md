@@ -6,6 +6,8 @@ For development history and additional information see [this](http://buildandcra
 
 **Note**: Version 0.2 and 0.3 has a footprint for a TX5823 5.8 ghz VTX module that uses Boscam E frequencies. Make sure your receiver hardware is compatible with this.
 
+[Click here to see an assembly and configuration video](https://vimeo.com/126726640).
+
 # Assembly
 1. Install the motor mounts by pressing them through from the bottom and then crushing the pins with needle nosed pliers.
 1. Install the motors with red and blue wires in the front left and back right motor mounts by pushing them firmly from below. Repeat with the white and black leads in the front right and back left positions. If a motor feels loose, then apply some electrical tape.
