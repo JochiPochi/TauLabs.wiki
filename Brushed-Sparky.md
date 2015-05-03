@@ -2,6 +2,8 @@ Brushed Sparky is a different form factor for [Sparky2](https://github.com/TauLa
 
 For development history and additional information see [this](http://buildandcrash.blogspot.com/2015/03/brushedsparky-v02.html) and [this](http://buildandcrash.blogspot.com/2015/02/brushedsparky-sparky2-microquads.html) blog posts.
 
+<img src="images/brushedsparky.png" height=400 />
+
 **Note**: Version 0.2 and 0.3 has a footprint for a TX5823 5.8 ghz VTX module that uses Boscam E frequencies. Make sure your receiver hardware is compatible with this.
 
 # Assembly
@@ -17,7 +19,7 @@ For development history and additional information see [this](http://buildandcra
 
 # Configuration
 1. Connect to GCS.
-1. Import (File->Import SettingS) [this](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/brushedsparky-20140428.uav) configuration file. Click save to flash.
+1. Import (File->Import Settings) [this](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/brushedsparky-20140428.uav) configuration file. Click save to flash.
 1. Power cycle the board.
 1. Import and save again.
 1. Select your VTX channel in the hardware configuration page.
