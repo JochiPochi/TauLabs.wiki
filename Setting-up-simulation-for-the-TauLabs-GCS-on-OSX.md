@@ -17,10 +17,10 @@ On to the setup steps:
  8. Then follow the instructions. You want to check that you have Qt5.2.1 inside tools and that folder is populated with other directories and files (5.2.1 is one of them)
  9. Make the simulator :)
  10. type this from inside TauLabs on cmd line:
-  * `make sim_osx_revolution_clean && make sim_osx_revolution`
+  * `make sim_posix_revolution_clean && make sim_posix_revolution`
  11. let it run if all goes well it should finish after a few minutes
  12. Run the simulator
- 13. Type: `./build/sim_osx_revolution/sim_osx_revolution.elf`
+ 13. Type: `./build/sim_posix_revolution/sim_posix_revolution.elf`
 
 Next you need to launch the TauLabs GCS
  1. Get it [TauLabs GCS](https://github.com/TauLabs/TauLabs/releases)
