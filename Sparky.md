@@ -1,4 +1,5 @@
 For information about Sparky 2.0 [go here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
+
 **Sparky2 is available here: http://www.hobbiesfly.com/taulabs-sparky2-0.html**
 
 **Be warned. There have been a number of reports of boards from Ready to fly quads/Witespy/various cheaper boards having bad regulators and barometers. They fly but are unable to perform well with altitude hold or navigation.**
