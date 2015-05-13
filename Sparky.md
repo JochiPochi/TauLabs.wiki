@@ -1,4 +1,4 @@
-For information about Sparky 2.0 [go here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html).
+For information about Sparky 2.0 [go here](Sparky2).
 
 **Sparky2 is available here: http://www.hobbiesfly.com/taulabs-sparky2-0.html**
 
