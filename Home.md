@@ -9,6 +9,7 @@ This is a partial list of targets(flight controller) that run the Tau Labs softw
 
 * [[Flying F3|Creating-a-FlyingF3-from-scratch]] - cheap (<15$) commercially available STM32F3 based platform system.  Typically requires a shield to break out the connectors or some manual wiring. Capable of RTH and PH.
 * [[Sparky]] - small single sided STM32F3 flight controller. Capable of altitude hold, RTH and PH. [more information here](http://buildandcrash.blogspot.com/2013/05/sparky-testing-and-building-no-crashing.html)
+* [[Sparky2]] - more powerful STM32F4 version of Sparky with integrated radio. Capable of altitude hold, RTH and PH and navigation. [more information here](http://buildandcrash.blogspot.com/2014/08/sparky-20-and-taulink.html)
 * [[RevoMini|RevoMini]] - OpenPilot STM32F4 based board.
 * [[FlyingF4|Creating a FlyingF4 from scratch]] - STM32F4 based discovery board but needs a shield to provide sensors.
 * [Quanton](http://www.quantec-networks.de/shop/en/quanton/1/quanton-flight-control-rev.-1) - powerful STM32F4 based platform with large amounts of connectivity including 8 PWM in and 8 PWM out, and four serial ports.  Fully navigation capable.
