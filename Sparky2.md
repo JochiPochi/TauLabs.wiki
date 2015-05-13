@@ -1,5 +1,7 @@
 # Sparky2
 
+<img src="images/sparky2-inarray.png" height=400 />
+
 **Sparky2 is available here: http://www.hobbiesfly.com/taulabs-sparky2-0.html**
 
 ## Features
