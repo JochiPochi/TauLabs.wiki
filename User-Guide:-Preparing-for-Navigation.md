@@ -28,6 +28,7 @@ What GPS should you use? We are having good success with UBlox8 and it is quite 
 1. Set ```StateFilter.AttitudeFilter``` to Complementary and ```StateFilter.AttitudeFilter``` to INS
 1. Enable the GPS module and assign a serial port for your particular board to GPS. _Note: in order for the GPS to autoconfigure correctly, you must apply power to the flight controller first instead of USB first
 1. Enable the _VtolPathFollower_ under the Modules page in Configuration.
+1. You no longer have to change any settings in ```INSSettings``` or ```VtolPathFollower``` to tune it - the defaults should work well. Make sure to erase these objects and use fresh values.
 1. Set one of your flight modes to _PositionHold_ (and/or _ReturnToHome_).
 
 ## Configuring Geofenec
