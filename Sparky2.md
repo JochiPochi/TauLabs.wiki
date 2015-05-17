@@ -39,7 +39,7 @@ Note this shows the pin orderings on the headers, which is not on all silkscreen
 Top connectors:
 * Main Port: USART1. Capable of Telemetry, GPS, DSM, Debug, ComBridge, MavLink, HOTT, FrSky Sensor, Lighttelemetry, PicoC
 * FlexiPort: USART3/I2C2. Similar to MainPort but also capable of external I2C.
-* Rcvr: USART6. Convenient connection for receivers with selectable power between external power or 3.3V. PPM, S.Bus, DSM, HOTT.
+* Rcvr: USART6. Convenient connection for receivers with selectable power between external power or 3.3V. PPM, S.Bus, DSM, HOTT. **NOTE: because of the XOR on this port to support inverter protocols like SBus it is not possible to send a DSM Bind pulse with the receiver port**
 * Analog: current, voltage, RSSI or DAC output
 * Servo outputs: 6 PWM headers. capable of traditional PWM or OneShot.
 
