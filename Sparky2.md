@@ -1,11 +1,11 @@
 # Sparky2
 
-<img src="images/sparky2-inarray.jpg" height=400 />
-
 **Sparky2 is now available**
 Hawkeye is an authorized manufacturer of Sparky2. His store is available here: http://www.hobbiesfly.com/taulabs-sparky2-0.html
 He also resells through these distributors:
  * http://www.fpvmodel.com/taulabs-sparky2-0-flight-controller_g954.html
+
+<img src="images/sparky2-inarray.jpg" height=400 />
 
 ## Software
 Here is the latest software for Sparky2:
