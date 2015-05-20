@@ -76,6 +76,10 @@ Here is an example wiring harness for external LEDs:
 
 Note that the external power (in this case 3S) goes directly to the positive of the LEDs. The ground side of the LEDs then goes to each of the FET pins. Finally the ground from the LED header returns to the external power connector.
 
+Or how to connect it to brushed motors:
+<img src="images/sparky2_brushed_harness.jpg" height=400 />
+demo video: https://vimeo.com/128400842
+
 ## Relevant user guides and how to videos
 
 * [Getting started and initial configuration](https://vimeo.com/86279413)
@@ -83,6 +87,7 @@ Note that the external power (in this case 3S) goes directly to the positive of 
 * [Running System Identification](https://vimeo.com/1048064600)
 * [Configuring a TauLink with a Bluetooth relay](https://vimeo.com/124122989)
 * [Enabling OneShot125 mode](https://github.com/TauLabs/TauLabs/wiki/User-Guide:-OneShot125)
+* [Building a Brushed Quadcopter](https://vimeo.com/128400842)
 
 ## Schematics:
 
