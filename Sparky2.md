@@ -72,12 +72,12 @@ You can get a cable here https://www.sparkfun.com/products/10361
 If you want to use the outputs to directly control a servo or ESC you either need to remove the output FETs and solder wires to bypass them (_photos to come_) or use an external board that inverts them again (_design to come on OSHPark_).
 
 Here is an example wiring harness for external LEDs:
-<img src="images/sparky2_led_harness.jpg" height=400 />
+<img src="images/sparky2_led_harness.png" height=400 />
 
 Note that the external power (in this case 3S) goes directly to the positive of the LEDs. The ground side of the LEDs then goes to each of the FET pins. Finally the ground from the LED header returns to the external power connector.
 
 Or how to connect it to brushed motors:
-<img src="images/sparky2_brushed_harness.jpg" height=400 />
+<img src="images/sparky2_brushed_harness.png" height=400 />
 demo video: https://vimeo.com/128400842
 
 ## Relevant user guides and how to videos
