@@ -73,14 +73,14 @@ If you want to use the outputs to directly control a servo or ESC you either nee
 
 Here is an example wiring harness for external LEDs:
 <br/>
-<img src="images/sparky2_led_harness.png" height=400 />
+<img src="images/sparky2_led_harness.png" height=600 />
 <br/>
 
 Note that the external power (in this case 3S) goes directly to the positive of the LEDs. The ground side of the LEDs then goes to each of the FET pins. Finally the ground from the LED header returns to the external power connector.
 
 Or how to connect it to brushed motors:
 <br/>
-<img src="images/sparky2_brushed_harness.png" height=400 />
+<img src="images/sparky2_brushed_harness.png" height=600 />
 <br/>
 
 demo video: https://vimeo.com/128400842
