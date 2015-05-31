@@ -12,3 +12,9 @@ Blink codes for the red LED
  * 4 pulses - MS5611
  * 5 pulses - gyro I2C bus locked
  * 6 pulses - mag/baro I2C bus locked
+
+Currently UART4, UART5 and ADC is not implemented. 
+External SPI flash is disabled in default build.
+
+![Flying F4 pinout](http://1.bp.blogspot.com/-vi_tCZpzKXc/VWspkfiCyLI/AAAAAAABI-M/qzHtAyHPRmc/s1600/flyingf4-pinout.PNG)
+
