@@ -14,7 +14,12 @@ Blink codes for the red LED
  * 6 pulses - mag/baro I2C bus locked
 
 Currently UART4, UART5 and ADC is not implemented. 
+
 External SPI flash is disabled in default build.
+
+SBUS input in UART1 is not working.
+
+UART1 is RX only
 
 ![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
 
