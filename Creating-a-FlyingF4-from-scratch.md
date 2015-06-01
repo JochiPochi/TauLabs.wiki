@@ -3,7 +3,7 @@
 3. [Wiring](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/flyingf4/hw/pinout.txt)
 4. [Flash the bootloader](Flashing-bootloaders)
 5. [Flash the firmware](Flashing-firmware)
-6. See this (https://github.com/lilvinz/OpenPilot/wiki/Discovery-F4-what-this-is-about)
+6. [See lilvinz setup](https://github.com/lilvinz/OpenPilot/wiki/Discovery-F4-what-this-is-about)
 
 You now have a fully functional FlyingF4. Enjoy!
 
