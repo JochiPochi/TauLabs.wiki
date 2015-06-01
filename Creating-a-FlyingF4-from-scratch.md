@@ -16,5 +16,5 @@ Blink codes for the red LED
 Currently UART4, UART5 and ADC is not implemented. 
 External SPI flash is disabled in default build.
 
-![Flying F4 pinout](http://1.bp.blogspot.com/-vi_tCZpzKXc/VWspkfiCyLI/AAAAAAABI-M/qzHtAyHPRmc/s1600/flyingf4-pinout.PNG)
+![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
 
