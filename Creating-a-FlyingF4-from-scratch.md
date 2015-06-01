@@ -1,3 +1,5 @@
+# Step by step
+
 1. Buy an [STM32F4Discovery](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419)
 2. Buy a shield with MPU6050, HMC5883, MS5611: [GY-86](http://www.aliexpress.com/premium/ms5611-hmc5883l-mpu6050.html?g=y&needQuery=n&SearchText=ms5611%2Bhmc5883l%2Bmpu6050&CatId=0&shipCountry=br&initiative_id=SB_20150531192116&SortType=total_tranpro_desc&filterCat=400103,523,4099&groupsort=1) is a good canidate 
 3. [Wiring](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/flyingf4/hw/pinout.txt)
@@ -7,6 +9,8 @@
 
 You now have a fully functional FlyingF4. Enjoy!
 
+# Diagnostics
+
 Blink codes for the red LED
  * 1 pulse - flash chip
  * 2 pulses - MPU6050
@@ -15,6 +19,8 @@ Blink codes for the red LED
  * 5 pulses - gyro I2C bus locked
  * 6 pulses - mag/baro I2C bus locked
 
+# Notes about current release
+
 Currently UART4, UART5 and ADC is not implemented. 
 
 External SPI flash is disabled in default build.
@@ -22,6 +28,8 @@ External SPI flash is disabled in default build.
 SBUS input in UART1 is not working.
 
 UART1 is RX only
+
+# Pinout
 
 ![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
 
