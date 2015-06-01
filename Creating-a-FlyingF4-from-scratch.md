@@ -1,7 +1,7 @@
 # Step by step
 
 1. Buy an [STM32F4Discovery](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419)
-2. Buy a shield with MPU6050, HMC5883, MS5611: [GY-86](http://www.aliexpress.com/premium/ms5611-hmc5883l-mpu6050.html?g=y&needQuery=n&SearchText=ms5611%2Bhmc5883l%2Bmpu6050&CatId=0&shipCountry=br&initiative_id=SB_20150531192116&SortType=total_tranpro_desc&filterCat=400103,523,4099&groupsort=1) is a good canidate 
+2. Buy a shield with MPU6050, HMC5883, MS5611: [GY-86](http://www.aliexpress.com/premium/ms5611-hmc5883l-mpu6050.html?g=y&needQuery=n&SearchText=ms5611%2Bhmc5883l%2Bmpu6050&CatId=0&shipCountry=br&initiative_id=SB_20150531192116&SortType=total_tranpro_desc&filterCat=400103,523,4099&groupsort=1) is a good candidate
 3. [Wiring](https://github.com/TauLabs/TauLabs/blob/next/flight/targets/flyingf4/hw/pinout.txt)
 4. [Flash the bootloader](Flashing-bootloaders)
 5. [Flash the firmware](Flashing-firmware)
