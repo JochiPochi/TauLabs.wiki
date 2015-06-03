@@ -8,10 +8,10 @@
 
 You now have a fully functional FlyingF4. Enjoy!
 
-# Example setups
+# Walkthroughs
 
-1. [Lilvinz setup](https://github.com/lilvinz/OpenPilot/wiki/Discovery-F4-what-this-is-about)
-2. [Murix setup](http://www.murilopontes.eng.br/p/drone-usando-stm32f4.html)
+1. [by Lilvinz](https://github.com/lilvinz/OpenPilot/wiki/Discovery-F4-what-this-is-about)
+2. [by Murix](http://www.murilopontes.eng.br/p/drone-usando-stm32f4.html)
 
 # SBUS input
 To use UART1 as SBUS invert is required invert SBUS signal. 
