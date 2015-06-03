@@ -21,7 +21,7 @@ Schematics and board layouts for open source hardware designs are available in [
 ## Getting started
 
  * **Download software [here](https://github.com/TauLabs/TauLabs/releases)**
- * Download OpenGL software render for Qt [here](https://wiki.qt.io/Cross-compiling-Mesa-for-Windows)
+ * Download OpenGL software render for Qt [here](https://wiki.qt.io/Cross-compiling-Mesa-for-Windows), extract opengl32.dll in taulabsgcs.exe folder.
  * Having problems with the GCS on windows on an intel graphics based PC? Look [here](https://github.com/TauLabs/TauLabs/wiki/Running-the-GCS-on-non-OpenGL-2.1-capable-systems)
  * A guide for getting started flying can be found [[here|Configuring-your-new-board-for-basic-flight]].
  * A great movie can be found [[here|http://vimeo.com/86279413]]
