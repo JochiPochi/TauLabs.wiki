@@ -9,6 +9,16 @@
 
 You now have a fully functional FlyingF4. Enjoy!
 
+# SBUS input
+To use UART1 as SBUS invert is required invert SBUS signal. 
+
+![sbus inverter](http://2.bp.blogspot.com/-1-B-MJb7Vq0/VW5rRs5uF8I/AAAAAAABJDk/7Da6GpOz9O4/s1600/flyingf4-sbus-inverter.png)
+
+** BOM List
+* 1 x 4.7k ohm resistor
+* 1 x 10k ohm resistor
+* 1 x 2N3904 NPN transistor
+
 # Diagnostics
 
 Blink codes for the red LED
@@ -32,4 +42,3 @@ UART1 is RX only
 # Pinout
 
 ![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
-
