@@ -35,11 +35,11 @@ Blink codes for the red LED
 
 # Notes about current release
 
-Currently UART4, UART5 and ADC is not implemented. 
+Currently UART4, UART5 and ADC are not implemented. 
 
 External SPI flash is disabled in default build.
 
-SBUS input in UART1 is not working.
+SBUS input in UART1 require external sbus inverter.
 
 UART1 is RX only
 
