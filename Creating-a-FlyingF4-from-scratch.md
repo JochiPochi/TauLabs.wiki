@@ -43,6 +43,10 @@ SBUS input in UART1 require external sbus inverter.
 
 UART1 is RX only
 
+FrSky Hub Sensor in any uart required external single inverter.
+
+FrSky Smart port work only in uart 2 and 3 and require dual inverter.
+
 # Pinout
 
 ![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
