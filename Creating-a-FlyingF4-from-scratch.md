@@ -13,7 +13,7 @@ You now have a fully functional FlyingF4. Enjoy!
 1. by [Lilvinz](https://github.com/lilvinz/OpenPilot/wiki/Discovery-F4-what-this-is-about) outdated
 2. by [Murix](http://www.murilopontes.eng.br/p/drone-usando-stm32f4.html) updated
 
-# SBUS input
+# FrSky X8R SBUS input
 To use UART1 as SBUS invert is required invert SBUS signal. 
 
 ![sbus inverter](http://2.bp.blogspot.com/-1-B-MJb7Vq0/VW5rRs5uF8I/AAAAAAABJDk/7Da6GpOz9O4/s1600/flyingf4-sbus-inverter.png)
@@ -22,6 +22,11 @@ To use UART1 as SBUS invert is required invert SBUS signal.
 * 1 x 4.7k ohm resistor
 * 1 x 10k ohm resistor
 * 1 x 2N3904 NPN transistor
+
+# FrSky X8R SPort Telemetry
+To use UART3 as SPort Telemetry is required invert both RX and TX.
+
+![X8R Smart Port inverter](http://1.bp.blogspot.com/-nxLq2qQjY5Q/VXQx7mXd68I/AAAAAAABJPE/7I1K35pRT0A/s1600/smart-port-inverter.png)
 
 # Diagnostics
 
