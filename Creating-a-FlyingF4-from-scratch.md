@@ -47,11 +47,15 @@ FrSky Hub Sensor in any uart required external single inverter.
 
 FrSky Smart port work only in uart 2 and 3 and require dual inverter.
 
-# Wiring setup: GPS, FrSky X8R with external inverters (SBus and SPort)
+# Wiring / Pinout
 
 ![Flying F4 pinout](http://4.bp.blogspot.com/-Kz1FhGvOTew/VXQftSJl_XI/AAAAAAABJO0/uw-f7BqcKHI/s1600/flyingf4-pinout-x8r-apm.PNG)
+* X8R SBus required one single channel inverter
+* X8R Sport required dual channel inverter 
+* D8R-II-Plus required one single channel inverter
+* ADC max voltage is 3.3V, APM PM output 3.3V @ 60A
 
-# Wiring setup: GPS, Frsky D8R-II-Plus, ESP-01
 
-![Flying F4 pinout](http://3.bp.blogspot.com/-Fq7PJ0VVbo4/VWvMtnlMF2I/AAAAAAABJA0/eq0MmPa2XFM/s1600/flyingf4-pinout.PNG)
+
+ 
 
