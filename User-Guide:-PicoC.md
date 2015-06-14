@@ -151,6 +151,8 @@ There are virtual header files in PicoC. They create functions for calculation a
 |PWMOutSet(int ch,int i)|set pwm output channel ch to interval i [µs]
 |PWMInGet(int ch)|get pwm interval of input ch [µs]
 |int TxChannelValGet(int c)|µs-value of channel c from actual transmitter
+|void GPIOWrite(unsigned int  pin_num, unsigned int command)|Write a GPIO pin (0=resets the pin to low voltage , 1=sets the pin to high voltage, 2=toggle between high and low voltage)
+|int GPIORead(unsigned int pin_num)|Read the value of a GPIO pin
 
 |Header file accels.h|Unit / Description|
 |:--- |:---
