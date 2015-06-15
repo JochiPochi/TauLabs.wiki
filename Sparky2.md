@@ -96,7 +96,7 @@ demo video: https://vimeo.com/128400842
 
 ## Schematics:
 
-To be released shortly
+https://github.com/TauLabs/TauLabs/tree/next/flight/targets/sparky2/hw
 
 # TauLink
 
