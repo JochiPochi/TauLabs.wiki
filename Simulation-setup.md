@@ -1,4 +1,4 @@
-The simulator can be built with a command like `make sim_posix_revolution` or `make sim_osx_revolution` (detailed instructions for the dependencies at OSX can be found at [[Setting-up-simulation-for-the-TauLabs-GCS-on-OSX]]. It is then deposited in `build/sim_posix_revolution.elf` and can be run.  However, the revolution board that the simulator is mimicking starts with no configuration in flash, and how you set this up is a bit different from a normal flight board.
+The simulator can be built with a command like `make sim_posix` (detailed instructions for the dependencies at OSX can be found at [[Setting-up-simulation-for-the-TauLabs-GCS-on-OSX]]. It is then deposited in `build/sim_posix_revolution.elf` and can be run.  However, the revolution board that the simulator is mimicking starts with no configuration in flash, and how you set this up is a bit different from a normal flight board.
 
 First it's necessary to configure GCS to use TCP for its telemetry session to the board.  From the tools menu, select options and enter the item "IP Network Telemetry".  Select "TCP connection" and port 9000, and hit apply.
 
