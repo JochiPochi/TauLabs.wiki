@@ -53,3 +53,7 @@ I tested with channel 1..6 with Saleae, a KISS 18A on output 1 and SUMH on Main 
 
 [Original post about CC3D support] (http://forum.taulabs.org/viewtopic.php?f=17&t=451&start=30#p4519)
 
+From IRC:
+<Kawobei> so is oneshot not in the next builds?
+[09:05] <SystemsGuy> Kawobei it's in the next builds
+[09:10] <icee> Kawobei: you do it by selecting "syncpwm", the 12 mhz timer, and a pulse duration min = 125, max = 250
