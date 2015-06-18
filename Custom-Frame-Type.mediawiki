@@ -92,4 +92,4 @@ Motor 1 FL:CCW Motor 2 FR:CW Motor 3 RR:CCW Motor 4 RL:CW
 | -64
 |}
 
-http://forum.taulabs.org/viewtopic.php?f=12&t=738&p=6048#p6048[Forum Thread with details I used]
+http://forum.taulabs.org/viewtopic.php?f=12&t=738&p=6048#p6048
