@@ -14,6 +14,8 @@ Install wget to be able to use make XXX_install
 
 `brew install wget`
 
+dfuutil_install also requires you to run `brew install pkg-config libusb`
+
 ## Download Required Programs ##
 
 Xcode. If you do not already have Xcode, the latest version can be gotten from the Apple app store.
