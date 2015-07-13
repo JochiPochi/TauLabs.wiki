@@ -10,12 +10,12 @@ The changes you will need to make for your target should be largely confined to 
 * if you are doing an F4 board, start with `flight/targets/quanton`
 and copy that file to your `flight/targets/<board name>` where `<board name>` is what you want to call your new target.
 
-## Main Makefile
+## Target-defs.mk
 
-`flight/targets/<board name>/fw/Makefile`
+`flight/targets/<board name>/target-defs.mk`
 
 Add your board name (lowercase) to the "ALL_BOARDS" variable
-Add your board name (capitalised) to the Friendly names variable
+Add your board name (capitalised) to the Short names variable
 If necessary, exclude your board from the boot loader updater targets.
 
 
