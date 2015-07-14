@@ -8,7 +8,7 @@ Git - http://git-scm.com/downloads
 
 Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
 
-Qt 5.5.x - https://www.qt.io/download-open-source/ (use version with MinGW included)
+Qt 5.5.x - https://www.qt.io/download-open-source/ (use version with MinGW included, and make sure you check it on installation)
 
 Qt Creator (is a part of Qt install usually)
 
