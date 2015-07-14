@@ -10,7 +10,7 @@ Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
 
 Qt 5.5.x - https://www.qt.io/download-open-source/ (use version with MinGW included)
 
-Qt Creator - http://qt-project.org/downloads (is a part of Qt install usually)
+Qt Creator (is a part of Qt install usually)
 
 GNU Tools for ARM Embedded Processors 4.7+ - https://launchpad.net/gcc-arm-embedded/+download
 
