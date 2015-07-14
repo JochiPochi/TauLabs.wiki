@@ -8,9 +8,7 @@ Git - http://git-scm.com/downloads
 
 Python 2.7.3 - http://www.python.org/download/releases/2.7.3/
 
-Qt 4.8.1 - http://jenkins.taulabs.org/distfiles/
-
-NOTE: to build NEXT you need Qt >= 5.0.1. (http://qt-project.org/downloads - use version with MinGW included)
+Qt 5.5.x - https://www.qt.io/download-open-source/ (use version with MinGW included)
 
 Qt Creator - http://qt-project.org/downloads (is a part of Qt install usually)
 
