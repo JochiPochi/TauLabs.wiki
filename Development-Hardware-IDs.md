@@ -22,7 +22,7 @@ CoreF4 | [0x89](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/ta
 Brain | 0x8A | 0x01 | 0x20a0 | 0x4242 | 
 AeroCore | [0x90](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/freedom/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/freedom/board-info/board-info.mk) | [0x20a0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/Freedom/fw/pios_usb_board_data.h) | [0x41d0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/Freedom/fw/pios_usb_board_data.h) | 
 Colibri | 0x91 | 0x01 | 0x20a0 | 0x4235 | 
-OpenNaze/Naze Family | [0x90](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | various | various
+OpenNaze/Naze Family | [0xA0](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | [0x01](https://raw.githubusercontent.com/TauLabs/TauLabs/next/flight/targets/naze32/board-info/board-info.mk) | various | various
 
 notes:
 * BOARD_TYPE 0x00 to 0x7f is informally reserved for OpenPilot.  Tau Labs will not assign any new BOARD_TYPE values in that range.
