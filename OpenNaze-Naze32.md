@@ -1,3 +1,4 @@
+#OpenNaze/Naze32
 Tau Labs now offers basic support for the [OpenNaze rev. 4](https://github.com/Brotronics/OpenNaze_rev4) (Naze32 compatible). More features will be implemented in future.
 ##Supported Features
 - PWM and PPM receivers
@@ -12,6 +13,12 @@ Tau Labs now offers basic support for the [OpenNaze rev. 4](https://github.com/B
 - Serial receivers
 - Barometer
 - Magnetometer
+
+##GCS Connection
+GCS can be connected using the USB port. The Naze uses an SILabs CP2102 USB->UART chip to connect the USB port to UART1, which presents as a virtual serial port on the host OS. For Windows users this will require a [driver](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx). Linux users will need to be in the dialout group, acomplished using this command (change user to your username):
+```
+usermod -a -G dialout user
+```
 
 ##Flashing
 ###Entering Bootloader Mode
