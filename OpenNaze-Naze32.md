@@ -1,0 +1,50 @@
+Tau Labs now offers basic support for the [OpenNaze rev. 4](https://github.com/Brotronics/OpenNaze_rev4) (Naze32 compatible). More features will be implemented in future.
+##Supported Features
+- PWM and PPM receivers
+- PWM outputs on motor pins and receiver pins
+- GCS telemetry on USB/UART1
+- SyncPWM and FastPWM (Oneshot)
+- Autotune
+
+##Currently Unsupported
+- ADC
+- UART on receiver pins
+- Serial receivers
+- Barometer
+- Magnetometer
+
+##Flashing
+###Entering Bootloader Mode
+The GCS is not yet capable of flashing Naze boards. A python script is provided to put the board into bootloader mode (ST Microelectronics bootloader, not Tau Labs bootloader) if it already has Tau Labs loaded. The python script can be used with Tau Labs firmware:
+```
+> python ./python/doiap.py -s -b 57600 /dev/ttyUSB0
+3
+1122
+2233
+3344
+```
+To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded.
+###Flashing Firmware
+An example sequence of commands to flash the board:
+```
+> make fw_naze32
+...snip...
+> ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -v -g 0x0 /dev/ttyUSB0
+stm32flash - http://stm32flash.googlecode.com/
+
+Using Parser : Raw BINARY
+Serial Config: 57600 8E1
+Version      : 0x22
+Option 1     : 0x00
+Option 2     : 0x00
+Device ID    : 0x0410 (Medium-density)
+RAM          : 20KiB  (512b reserved by bootloader)
+Flash        : 128KiB (sector size: 4x1024)
+Option RAM   : 15b
+System RAM   : 2KiB
+
+Wrote and verified address 0x0801d064 (100.00%) Done.
+
+Starting execution at address 0x08000000... done.
+```
+Note: you will need stm32flash in your tools directory, this can be done using the command `make stm32flash_install`.
