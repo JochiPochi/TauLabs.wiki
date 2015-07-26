@@ -1,4 +1,6 @@
 * [Development Environments](Development-Environments)
-* [[Development Linux setup]Linux] 
-* [[OSX]] 
-* [[Windows]] 
+* [[Linux|Development Linux setup]]
+* [[Mac OSX|Development OSX setup]]
+* [[Windows|Development Windows setup]]
+* [[Virtual machine|Development virtual machine]]
+
