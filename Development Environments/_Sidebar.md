@@ -1,4 +1,4 @@
 * [Development Environments](Development-Environments)
-* [[Linux]Development Linux setup] 
+* [[Development Linux setup]Linux] 
 * [[OSX]] 
 * [[Windows]] 
