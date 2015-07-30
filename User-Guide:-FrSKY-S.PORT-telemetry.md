@@ -32,8 +32,8 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Cells| Battery voltage.|
 |Curr| Battery current. |
 |Cnsp| Consumed battery power in mAhs. This is not sent by module, but calculated by OpenTX itself by integrating Curr.|
-|T1| Baro sensor temperature.|
-|T2| GPS status. Leftmost digit encodes GPS state as follow:<br>0 - No GPS<br>1 - No fix<br>2 - 2D fix <br>3 - 3D fix<br>4 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
+|T2| GPS dilution of precision <br> Bits 0-7  = hDop * 100, max 255 (hDop = 2.55) <br> Bits 8-15 = vDop * 100, max 255 (vDop = 2.55)|
+|T1| GPS status. Leftmost digit encodes GPS state as follow:<br>1 - No GPS<br>2 - No fix<br>3 - 2D fix <br>4 - 3D fix<br>5 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
 |Fuel| Battery capacity remaining in percents.
 |Dist| Distance from home. This is not sent by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
 |AccX| Accelerometer X axis.|
@@ -45,7 +45,7 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Spd| Horizontal ground speed. |
 |GPSTime| GPS time and date. |
 |ASpd| True airspeed. You have to have Airspeed module enabled and propperly configured to make it work|
-|RPM| This value is currently used to provide feedback about FC arming state and flight mode. Leftmost digit encodes arm state as follow:<br>0 - Disarmd<br>1 - Armed<br> Rightmost digits encodes flight mode number. To make it work propperly, you have to set propeller blade count to 1 in OpenTX settings.|
+|RPM| This value is currently used to provide feedback about FC arming state and flight mode. Leftmost digit encodes arm state as follow:<br>1 - Disarmd<br>2 - Armed<br> Rightmost digits encodes flight mode number. To make it work propperly, you have to set propeller blade count to 1 in OpenTX settings.|
 
 ### Compatibility
 ##### Flight controllers
@@ -59,12 +59,13 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Quanton|Yes|Yes|
 |Revo|Yes|Yes|
 |Sparky|Yes|No|
+|Sparky2|Yes|Yes|
 
 ##### OpenTx
-Successfuly tested with version 2.0.8. Some older versions had some bugs regarding telemetry.
+Successfuly tested with version 2.0.8 and 2.1.0. Some older versions had some bugs regarding telemetry.
 
 ##### FrSKy receivers
 All receivers with SmartPort should be supported. I've tested this only with X8R though.
 
 ### More sensors on one S.PORT
-SmartPort is enginered as bus, so theoretically it's possible to connect more sensors to it parallel with your TauLabs FC. In practice I doubt it will work, because this module basically utilize almost all defined telemetry values. It also means there is also no point in doing such thing.
+SmartPort is enginered as bus, so theoretically it's possible to connect more sensors to it parallel with your TauLabs FC. We also have positive reports from some users this really works in practice. TauLabs uses fixed sensor ID 0x1B, so your sensors must have different IDs assigned (it can be changed by FrSky Servo Channel Changer). With newer OpenTx(>=2.1.0) there is no longer problem with telemetry items duplicity, so battery voltage can be monitored by both your flight controller and FLVSS sensor and you can distinguish them in OpenTx!
