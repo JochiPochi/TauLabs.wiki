@@ -1,8 +1,8 @@
-# The release
+## The release
 
 On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/releases/tag/20150713).  This is the page that summarizes work on the next release cycle, aimed to be nominally 2.5 months long.  The release is codenamed 'endomorphism' (name offered by @stac)  This is to avoid issues where a release has been named something like "September release" in the past and then things got confusing when it didn't ship in September.
 
-# The nominal schedule
+## The nominal schedule
 
 | Date&nbsp;(scheduled) | Date&nbsp;(actual) | Milestone |
 |------------------|---------------|----------------------------------------------------------------------|
@@ -14,7 +14,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
 
-# Work accepted so far
+## Work accepted so far
 
 * Targets added: OpenNaze/Naze family of boards, AeroQuad32
 * Sparky2 moved to ChibiOS
