@@ -4,7 +4,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 # The nominal schedule
 
-| Date (scheduled) | Date (actual) | Milestone |
+| Date&nbsp;(scheduled) | Date&nbsp;(actual) | Milestone |
 |------------------|---------------|----------------------------------------------------------------------|
 | 2015-07-13 | 2015-07-13 | Work begins |
 | 2015-08-09 |  | Deadline for high risk PRs to be opened |
