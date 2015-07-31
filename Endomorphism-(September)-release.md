@@ -1,0 +1,40 @@
+# The release
+
+On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/releases/tag/20150713).  This is the page that summarizes work on the next release cycle, aimed to be nominally 2.5 months long.  The release is codenamed 'endomorphism' (name offered by @stac)  This is to avoid issues where a release has been named something like "September release" in the past and then things got confusing when it didn't ship in September.
+
+# The nominal schedule
+
+| Date (scheduled) | Date (actual) | Milestone |
+|------------------|---------------|----------------------------------------------------------------------|
+| 2015-07-13 | 2015-07-13 | Work begins |
+| 2015-08-09 |  | Deadline for high risk PRs to be opened |
+| 2015-08-16 |  | Tagging of high-priority issues for this release complete |
+| 2015-08-31 |  | Feature freeze: all functional work must merge before this date |
+| 2015-09-05 |  | Production of first snapshot build for widespread test |
+| 2015-09-19 |  | Creation of release branch; work begins on following release in next |
+| 2015-09-26 |  | Nominal ship date |
+
+# Work accepted so far
+
+* Targets added: OpenNaze/Naze family of boards, AeroQuad32
+* Sparky2 moved to ChibiOS
+* QT 5.5 merged
+* Failure to initialize external I2C is no longer a boot-time panic on some platforms
+* Removal of obsolete targets: Freedom, original Revolution
+* Improve FrSky Sensor Hub and FrSky SPort support
+* GCS is now compiled with C++11
+* Various stability and performance improvements: INS, error reporting
+
+# Known pending work
+
+* Experimental: Build with MSVC
+* Zippy/high-performance loiter mode
+* Target refactor
+* Marginal: Rpi2/sensors on posix work
+* Marginal: Higher sensor sampling rates
+
+# Known new issues / regression in Next branch
+
+* Packaging may not be correct
+* QT 5.5 UI regressions / GCS crashes
+* Naze32 serial port
