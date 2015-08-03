@@ -36,9 +36,7 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |T1| GPS status. Leftmost digit encodes GPS state as follow:<br>1 - No GPS<br>2 - No fix<br>3 - 2D fix <br>4 - 3D fix<br>5 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
 |Fuel| Battery capacity remaining in percents.
 |Dist| Distance from home. This is not sent by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
-|AccX| Accelerometer X axis.|
-|AccY| Accelerometer Y axis.|
-|AccZ| Accelerometer Z axis.|
+|AccXYZ| You can select in ModulesSettings->FrskyAccelData what you want to be sended. You can select between:<br>Accels - raw accelerometer values(default)<br>NEDAccels - acceleraction in Earth frame of reference<br>NEDVelocity -  vehicle velocities in all axis <br> AttitudeAngles - roll, pitch, yaw attitude angles|
 |Lat| GPS lattitude.|
 |Lon| GPS longitude.|
 |GAlt| GPS altitude. Please note OpenTX subtracting offset from this which is equal to GAlt firstly received. This is true for displaying, but not true for logging where un-altered MSL value is logged.|
