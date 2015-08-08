@@ -30,3 +30,7 @@ The following are the steps of how I setup gcs and the board's config (theflash.
 
 1. Using GCS means you can't really neutralize yaw or other sticks readily, so it's difficult to prevent the quad from spinning.
 2. Actuators are always 1000 in scopes from what I can see-- would be nice to have real values.
+
+# Platform Tips
+
+On Linux 64bit you will need 32bit build libs installed. On Opensuse I needed gcc-32bit and glibc-devel-32bit.
