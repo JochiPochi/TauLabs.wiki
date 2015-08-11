@@ -7,7 +7,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | Date&nbsp;(scheduled) | Date&nbsp;(actual) | Milestone |
 |------------------|---------------|----------------------------------------------------------------------|
 | 2015-07-13 | 2015-07-13 | Work begins |
-| 2015-08-09 |  | Deadline for high risk PRs to be opened |
+| 2015-08-09 | 2015-08-08 | Deadline for high risk PRs to be opened |
 | 2015-08-16 |  | Tagging of high-priority issues for this release complete |
 | 2015-08-31 |  | Feature freeze: all functional work must merge before this date |
 | 2015-09-05 |  | Production of first snapshot build for widespread test |
