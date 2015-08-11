@@ -38,3 +38,4 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * Packaging may not be correct
 * QT 5.5 UI regressions / GCS crashes
 * Naze32 serial port
+* PFD
