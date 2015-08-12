@@ -35,7 +35,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 # Test matrix for 1759
 
-[ ] DSM on CC
+- [ ] DSM on CC
 
 |                      	| Sparky2 Flexi 	| RevoMini 	| PipXtreme 	|
 |----------------------	|---------------	|----------	|-----------	|
