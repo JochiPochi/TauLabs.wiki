@@ -33,7 +33,7 @@ Following table is overview of all data sent by the module. OpenTx Name is equal
 |Curr| Battery current. |
 |Cnsp| Consumed battery power in mAhs. This is not sent by module, but calculated by OpenTX itself by integrating Curr.|
 |T2| GPS dilution of precision <br> Bits 0-7  = hDop * 100, max 255 (hDop = 2.55) <br> Bits 8-15 = vDop * 100, max 255 (vDop = 2.55)|
-|T1| GPS status. Leftmost digit encodes GPS state as follow:<br>1 - No GPS<br>2 - No fix<br>3 - 2D fix <br>4 - 3D fix<br>5 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 411 means GPS has 3D fix, home location is set and 11 satellites are in use.|
+|T1| GPS status. Leftmost digit encodes GPS state as follow:<br>1 - No GPS<br>2 - No fix<br>3 - 2D fix <br>4 - 3D fix<br>5 - 3D fix and home location is set<br> Rightmost digits encodes number of satellites in use. <br> Example: Value 511 means GPS has 3D fix, home location is set and 11 satellites are in use.|
 |Fuel| Battery capacity remaining in percents.
 |Dist| Distance from home. This is not sent by this module, but calculated by OpenTX itself by subtracting current GPS coordinates from the first valid coordinates received.
 |AccXYZ| You can select in ModulesSettings->FrskyAccelData what you want to be sended. You can select between:<br>Accels - raw accelerometer values(default)<br>NEDAccels - acceleraction in Earth frame of reference<br>NEDVelocity -  vehicle velocities in all axis <br> AttitudeAngles - roll, pitch, yaw attitude angles|
