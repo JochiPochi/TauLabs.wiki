@@ -33,6 +33,28 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * Marginal: Rpi2/sensors on posix work
 * Marginal: Higher sensor sampling rates
 
+# Test matrix for 1759
+
+[ ] DSM on CC
+
+|                      	| Sparky2 Flexi 	| RevoMini 	| PipXtreme 	|
+|----------------------	|---------------	|----------	|-----------	|
+| USBHID USBTelemetry  	|               	|          	|           	|
+| USBHID RCTransmitter 	|               	|          	|           	|
+| USBVCP Telemetry     	|               	|          	|           	|
+| USBVCP ComBridge     	|               	|          	|           	|
+| USBVCP PicoC         	|               	|          	|           	|
+| Rcvr PPM             	|               	|          	|           	|
+| Flexi I2C            	|               	|          	|           	|
+| SBUS                 	|               	|          	|           	|
+| PicoC                	|               	|          	|           	|
+| DSM                  	|               	|          	|           	|
+| GPS                  	|               	|          	|           	|
+| MavLink              	|               	|          	|           	|
+| LightTelemetry       	|               	|          	|           	|
+| Radio         	|               	|          	|           	|
+| Radio (openlrs)	|               	|          	|           	|
+
 # Known new issues / regression in Next branch
 
 * Packaging may not be correct
