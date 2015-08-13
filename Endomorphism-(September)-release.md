@@ -36,6 +36,8 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 # Test matrix for 1759
 
 - [ ] DSM on CC
+- [ ] Thorough test of UAV object browser constants / gaps
+- [ ] Thorough test of board HW pane in config tab
 
 |                      	| Sparky2	| RevoMini 	| PipXtreme 	|
 |----------------------	|---------------	|----------	|-----------	|
