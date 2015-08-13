@@ -48,6 +48,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | SBUS                 	|               	|          	| N/A          	|
 | PicoC                	|               	|          	| N/A          	|
 | DSM                  	|               	|          	| N/A          	|
+| Combridge           	|               	|          	|           	|
 | GPS                  	|               	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	|           	|
@@ -59,4 +60,4 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * Packaging may not be correct
 * QT 5.5 UI regressions / GCS crashes
 * Naze32 serial port
-* PFD
+* PFD GPS satellite count, still not happy
