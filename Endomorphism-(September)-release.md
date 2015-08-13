@@ -52,7 +52,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | GPS                  	|               	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	|           	|
-| Radio         	|               	|          	|           	|
+| Radio         	| MPL-OK 8/11          	|          	| MPL-FAIL 8/11	|
 | Radio (openlrs)	|               	|          	| N/A          	|
 
 # Known new issues / regression in Next branch
