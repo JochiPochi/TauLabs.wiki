@@ -39,21 +39,20 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 |                      	| Sparky2	| RevoMini 	| PipXtreme 	|
 |----------------------	|---------------	|----------	|-----------	|
-| USBHID USBTelemetry  	| MPL-OK 8/11              	|          	|           	|
-| USBHID RCTransmitter 	|               	|          	|           	|
+| USBHID USBTelemetry  	| MPL-OK 8/11   	|          	|           	|
 | USBVCP Telemetry     	|               	|          	|           	|
 | USBVCP ComBridge     	|               	|          	|           	|
 | USBVCP PicoC         	|               	|          	|           	|
-| Rcvr PPM             	| MPL-OK 8/11              	|          	|           	|
+| Rcvr PPM             	| MPL-OK 8/11      	|          	|           	|
 | Flexi I2C            	|               	|          	|           	|
-| SBUS                 	|               	|          	|           	|
-| PicoC                	|               	|          	|           	|
-| DSM                  	|               	|          	|           	|
+| SBUS                 	|               	|          	| N/A          	|
+| PicoC                	|               	|          	| N/A          	|
+| DSM                  	|               	|          	| N/A          	|
 | GPS                  	|               	|          	|           	|
-| MavLink              	|               	|          	|           	|
+| MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	|           	|
 | Radio         	|               	|          	|           	|
-| Radio (openlrs)	|               	|          	|           	|
+| Radio (openlrs)	|               	|          	| N/A          	|
 
 # Known new issues / regression in Next branch
 
