@@ -64,7 +64,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 # Known new issues / regression in Next branch
 
-* Packaging may not be correct
+* Packaging on OSX
 * QT 5.5 UI regressions / GCS crashes
 * Naze32 serial port
 * PFD GPS satellite count, still not happy
