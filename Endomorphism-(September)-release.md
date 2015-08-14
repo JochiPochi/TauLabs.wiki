@@ -24,14 +24,16 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * Improve FrSky Sensor Hub and FrSky SPort support
 * GCS is now compiled with C++11
 * Various stability and performance improvements: INS, error reporting
+* Experimental: Build with MSVC
 
 # Known pending work
 
-* Experimental: Build with MSVC
+* Mavlink flight modes infrastructure
 * Zippy/high-performance loiter mode
 * Target refactor
 * Marginal: Rpi2/sensors on posix work
 * Marginal: Higher sensor sampling rates
+* Marginal: Taranis / TauLinkModule infrastructure
 
 # Test matrix for 1759
 
