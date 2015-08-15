@@ -45,14 +45,14 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 |----------------------	|---------------	|----------	|-----------	|
 | USBHID USBTelemetry  	| MPL-OK 8/11-8/15   	|          	| MPL-OK 8/11b 	|
 | USBVCP Telemetry     	| MPL-OK 8/12-8/15   	|          	|           	|
-| USBVCP ComBridge     	| MPL-OK 8/15         	|          	|           	|
+| USBVCP ComBridge     	| MPL-OK 8/15*         	|          	|           	|
 | USBVCP PicoC         	| MPL-OK 8/12-8/15     	|          	| N/A        	|
 | Rcvr PPM             	| MPL-OK 8/11-8/15    	|          	|           	|
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	|          	| N/A          	|
 | PicoC                	| MPL-OK 8/12       	|          	| N/A          	|
 | DSM                  	|               	|          	| N/A          	|
-| Combridge           	| MPL-OK 8/15         	|          	|           	|
+| Combridge           	| MPL-OK 8/15*         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
