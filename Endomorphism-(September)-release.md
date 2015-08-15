@@ -63,7 +63,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * 8/11b: cc25793
 * 8/12: 3a86cb9
 * 8/15: f18976be
-* *: fails on next, works on release branch
+* *: fails on next, works on feature branch
 
 # Known new issues / regression in Next branch
 
