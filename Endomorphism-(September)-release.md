@@ -53,7 +53,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | PicoC                	|               	|          	| N/A          	|
 | DSM                  	|               	|          	| N/A          	|
 | Combridge           	|               	|          	|           	|
-| GPS                  	|               	|          	|           	|
+| GPS                  	| MPL-OK 8/12    	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
 | Radio         	| MPL-OK 8/11          	|          	| MPL-OK 8/11b	|
@@ -61,6 +61,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 8/11:  e6cc049
 8/11b: cc25793
+8/12: 3a86cb9
 
 # Known new issues / regression in Next branch
 
