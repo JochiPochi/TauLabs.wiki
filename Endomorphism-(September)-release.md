@@ -43,26 +43,27 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 |                      	| Sparky2	| RevoMini 	| PipXtreme 	|
 |----------------------	|---------------	|----------	|-----------	|
-| USBHID USBTelemetry  	| MPL-OK 8/11   	|          	| MPL-OK 8/11b 	|
-| USBVCP Telemetry     	| MPL-OK 8/12   	|          	|           	|
-| USBVCP ComBridge     	| FAIL*              	|          	|           	|
-| USBVCP PicoC         	| MPL-OK 8/12          	|          	| N/A        	|
-| Rcvr PPM             	| MPL-OK 8/11      	|          	|           	|
+| USBHID USBTelemetry  	| MPL-OK 8/11-8/15   	|          	| MPL-OK 8/11b 	|
+| USBVCP Telemetry     	| MPL-OK 8/12-8/15   	|          	|           	|
+| USBVCP ComBridge     	| MPL-OK 8/15         	|          	|           	|
+| USBVCP PicoC         	| MPL-OK 8/12-8/15     	|          	| N/A        	|
+| Rcvr PPM             	| MPL-OK 8/11-8/15    	|          	|           	|
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	|          	| N/A          	|
 | PicoC                	| MPL-OK 8/12       	|          	| N/A          	|
 | DSM                  	|               	|          	| N/A          	|
-| Combridge           	| FAIL*              	|          	|           	|
+| Combridge           	| MPL-OK 8/15         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
 | Radio         	| MPL-OK 8/11          	|          	| MPL-OK 8/11b	|
 | Radio (openlrs)	|               	|          	| N/A          	|
 
-8/11:  e6cc049
-8/11b: cc25793
-8/12: 3a86cb9
-FAIL*: Failed on branch, but also failed on next/previous release. :(
+* 8/11:  e6cc049
+* 8/11b: cc25793
+* 8/12: 3a86cb9
+* 8/15: f18976be
+* *: fails on next, works on release branch
 
 # Known new issues / regression in Next branch
 
