@@ -52,7 +52,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | SBUS                 	|               	|          	| N/A          	|
 | PicoC                	|               	|          	| N/A          	|
 | DSM                  	|               	|          	| N/A          	|
-| Combridge           	|               	|          	|           	|
+| Combridge           	| FAIL*              	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
@@ -62,6 +62,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 8/11:  e6cc049
 8/11b: cc25793
 8/12: 3a86cb9
+FAIL*: Failed on branch, but also failed on next/previous release. :(
 
 # Known new issues / regression in Next branch
 
