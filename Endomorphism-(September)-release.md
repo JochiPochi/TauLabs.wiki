@@ -45,7 +45,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 |----------------------	|---------------	|----------	|-----------	|
 | USBHID USBTelemetry  	| MPL-OK 8/11   	|          	| MPL-OK 8/11b 	|
 | USBVCP Telemetry     	|               	|          	|           	|
-| USBVCP ComBridge     	|               	|          	|           	|
+| USBVCP ComBridge     	| FAIL*              	|          	|           	|
 | USBVCP PicoC         	|               	|          	| N/A        	|
 | Rcvr PPM             	| MPL-OK 8/11      	|          	|           	|
 | Flexi I2C            	|               	|          	| N/A       	|
@@ -70,3 +70,4 @@ FAIL*: Failed on branch, but also failed on next/previous release. :(
 * QT 5.5 UI regressions / GCS crashes
 * Naze32 serial port
 * PFD GPS satellite count, still not happy
+* Combridge issues
