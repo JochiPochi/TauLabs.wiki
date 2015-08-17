@@ -18,7 +18,7 @@ This is a list of known good combinations, originally sourced from [[the OpenPil
 
 <tr> <td>DX8</td> <td>Frame rate DSMx</td> <td>Spektrum DSMX</td> <td>DSMX (11-bit)</td> <td>9</td> <td>8 channels</td> </tr>
 <tr> <td>DX8</td> <td>Frame rate DSMx</td> <td>OrangeRX</td> <td>DSMX (11-bit)</td> <td>5</td> <td>8 channels</td></tr>
-<tr> <td>DX7</td> <td></td> <td>OrangeRX</td> <td>DSM2</td> <td>5</td> <td>7 channels</td> </tr>
+<tr> <td>DX7</td> <td></td> <td>OrangeRX</td> <td>DSM2</td> <td>5,2</td> <td>7 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX</td> <td>DSMX (10-bit)</td> <td>5</td> <td>6 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX R100</td> <td>DSMX (10-bit)</td> <td>3</td> <td>5 channels</td> </tr>
 <tr> <td>DX6i</td> <td></td>  <td>OrangeRX R100</td> <td>DSM2</td> <td>3</td> <td>5 channels</td> </tr>
