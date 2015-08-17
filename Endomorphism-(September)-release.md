@@ -52,7 +52,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	|          	| N/A          	|
 | PicoC                	| MPL-OK 8/12       	|          	| N/A          	|
-| DSM                  	|               	|          	| N/A          	|
+| DSM                  	|               	| VAR-OK 8/15	| N/A          	|
 | Combridge           	| MPL-OK 8/15*         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	|          	|           	|
 | MavLink              	|               	|          	| N/A          	|
