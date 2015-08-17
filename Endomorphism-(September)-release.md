@@ -51,7 +51,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | Rcvr PPM             	| MPL-OK 8/11-8/15    	| SG-OK 8/15    |           	|
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	|          	| N/A          	|
-| PicoC                	| MPL-OK 8/12       	|          	| N/A          	|
+| PicoC                	| MPL-OK 8/12       	| SG- #1801    	| N/A          	|
 | DSM                  	|               	| VAR-OK 8/15	| N/A          	|
 | Combridge           	| MPL-OK 8/15*         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	| SG-OK 8/15  	|           	|
