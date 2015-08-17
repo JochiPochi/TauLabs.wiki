@@ -37,7 +37,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 # Test matrix for 1759
 
-- [x] DSM on CC
+- [x] DSM on CC - via Varcht
 - [x] GCS: Thorough test of UAV object browser constants / gaps
 - [x] GCS: Thorough test of board HW pane in config tab
 
@@ -50,8 +50,8 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | Rcvr PWM              | N/A                   | VAR-OK 8/15   | N/A           |
 | Rcvr PPM             	| MPL-OK 8/11-8/15    	| SG-OK 8/15    |           	|
 | Flexi I2C            	|               	|          	| N/A       	|
-| SBUS                 	|               	|          	| N/A          	|
-| PicoC                	| MPL-OK 8/12       	| SG- #1801    	| N/A          	|
+| SBUS                 	|               	| SG-OK 8/15   	| N/A          	|
+| PicoC                	| MPL-OK 8/12       	| SG- FAIL #1801 | N/A          	|
 | DSM                  	|               	| VAR-OK 8/15	| N/A          	|
 | Combridge           	| MPL-OK 8/15*         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	| SG-OK 8/15  	|           	|
