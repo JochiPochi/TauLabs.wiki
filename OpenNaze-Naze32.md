@@ -32,11 +32,11 @@ The GCS is not yet capable of flashing Naze boards. A python script is provided 
 ```
 To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded.
 ###Flashing Firmware
-To build the firmware from source:
+####Building firmware from source
 ```
 > make fw_naze32
 ```
-To flash firmware and erase settings on board:
+####Flash firmware and erase settings:
 ```
 > ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -b 115200 -v -g 0x0 /dev/ttyUSB0
 stm32flash - http://stm32flash.googlecode.com/
@@ -56,7 +56,7 @@ Wrote and verified address 0x0801d000 (100.00%) Done.
 
 Starting execution at address 0x08000000... done.
 ```
-To flash firmware and retain previous settings:
+####Flash firmware and retain settings:
 ```
 > ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -b 115200 -v -g 0x0 -e 116 /dev/ttyUSB0
 stm32flash - http://stm32flash.googlecode.com/
