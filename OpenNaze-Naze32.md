@@ -32,15 +32,17 @@ The GCS is not yet capable of flashing Naze boards. A python script is provided 
 ```
 To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded.
 ###Flashing Firmware
-An example sequence of commands to flash the board:
+To build the firmware from source:
 ```
 > make fw_naze32
-...snip...
-> ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -v -g 0x0 /dev/ttyUSB0
+```
+To flash firmware and erase settings on board:
+```
+> ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -b 115200 -v -g 0x0 /dev/ttyUSB0
 stm32flash - http://stm32flash.googlecode.com/
 
 Using Parser : Raw BINARY
-Serial Config: 57600 8E1
+Serial Config: 115200 8E1
 Version      : 0x22
 Option 1     : 0x00
 Option 2     : 0x00
@@ -50,8 +52,30 @@ Flash        : 128KiB (sector size: 4x1024)
 Option RAM   : 15b
 System RAM   : 2KiB
 
-Wrote and verified address 0x0801d064 (100.00%) Done.
+Wrote and verified address 0x0801d000 (100.00%) Done.
 
 Starting execution at address 0x08000000... done.
 ```
-Note: you will need stm32flash in your tools directory, this can be done using the command `make stm32flash_install`.
+To flash firmware and retain previous settings:
+```
+> ./tools/stm32flash/stm32flash -w ./build/fw_naze32/fw_naze32.tlfw -b 115200 -v -g 0x0 -e 116 /dev/ttyUSB0
+stm32flash - http://stm32flash.googlecode.com/
+
+Using Parser : Raw BINARY
+Serial Config: 115200 8E1
+Version      : 0x22
+Option 1     : 0x00
+Option 2     : 0x00
+Device ID    : 0x0410 (Medium-density)
+RAM          : 20KiB  (512b reserved by bootloader)
+Flash        : 128KiB (sector size: 4x1024)
+Option RAM   : 15b
+System RAM   : 2KiB
+
+Wrote and verified address 0x0801d000 (100.00%) Done.
+
+Starting execution at address 0x08000000... done.
+```
+Note: 
+* You will need stm32flash in your tools directory, this can be done using the command `make stm32flash_install`.
+* Replace /dev/ttyUSB0 with the appropriate port, on Windows this will be COMn where n is a number.
