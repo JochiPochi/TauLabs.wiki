@@ -41,9 +41,9 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 - [x] GCS: Thorough test of UAV object browser constants / gaps
 - [x] GCS: Thorough test of board HW pane in config tab
 
-|                      	| Sparky2	| RevoMini 	| PipXtreme 	|
+|                      	| Sparky2       	| RevoMini 	| PipXtreme 	|
 |----------------------	|---------------	|----------	|-----------	|
-| USBHID USBTelemetry  	| MPL-OK 8/11-8/15   	| VAR-OK 8/15         	| MPL-OK 8/11b 	|
+| USBHID USBTelemetry  	| MPL-OK 8/11-8/15   	| VAR-OK 8/15 	| MPL-OK 8/11b 	|
 | USBVCP Telemetry     	| MPL-OK 8/12-8/15   	|          	|           	|
 | USBVCP ComBridge     	| MPL-OK 8/15*         	|          	|           	|
 | USBVCP PicoC         	| MPL-OK 8/12-8/15     	|          	| N/A        	|
@@ -51,11 +51,11 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | Rcvr PPM             	| MPL-OK 8/11-8/15    	| SG-OK 8/15    |           	|
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	| SG-OK 8/15   	| N/A          	|
-| PicoC                	| MPL-OK 8/12       	| SG- FAIL #1801 | N/A          	|
-| DSM                  	|               	| VAR-OK 8/15	| N/A          	|
+| PicoC                	| MPL-OK 8/12       	| SG- FAIL #1801 | N/A        	|
+| DSM                  	| MPL-OK NEXT         	| VAR-OK 8/15	| N/A          	|
 | Combridge           	| MPL-OK 8/15*         	|          	|           	|
 | GPS                  	| MPL-OK 8/12    	| SG-OK 8/15  	|           	|
-| MavLink              	|               	|          	| N/A          	|
+| MavLink              	| MPL-OK NEXT    	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
 | Radio         	| MPL-OK 8/11          	|          	| MPL-OK 8/11b	|
 | Radio (openlrs)	|               	|          	| N/A          	|
