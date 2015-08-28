@@ -14,27 +14,6 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
 
-## Work accepted so far
-
-* Targets added: OpenNaze/Naze family of boards, AeroQuad32
-* Sparky2 moved to ChibiOS
-* QT 5.5 merged
-* Failure to initialize external I2C is no longer a boot-time panic on some platforms
-* Removal of obsolete targets: Freedom, original Revolution
-* Improve FrSky Sensor Hub and FrSky SPort support
-* GCS is now compiled with C++11
-* Various stability and performance improvements: INS, error reporting
-* Experimental: Build with MSVC
-
-# Known pending work
-
-* Mavlink flight modes infrastructure
-* Zippy/high-performance loiter mode
-* Target refactor
-* Marginal: Rpi2/sensors on posix work
-* Marginal: Higher sensor sampling rates
-* Marginal: Taranis / TauLinkModule infrastructure
-
 # Test matrix for 1759
 
 - [x] DSM on CC - via Varcht
@@ -70,6 +49,4 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 * Packaging on OSX
 * QT 5.5 UI regressions / GCS crashes
-* Naze32 serial port
 * PFD GPS satellite count, still not happy
-* Combridge issues
