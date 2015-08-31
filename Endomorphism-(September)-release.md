@@ -24,15 +24,15 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 |----------------------	|---------------	|----------	|-----------	|
 | USBHID USBTelemetry  	| MPL-OK 8/11-8/15   	| VAR-OK 8/15 	| MPL-OK 8/11b 	|
 | USBVCP Telemetry     	| MPL-OK 8/12-8/15   	|          	|           	|
-| USBVCP ComBridge     	| MPL-OK 8/15*         	| MPL-FIXED #1836 	|           	|
+| USBVCP ComBridge     	| MPL-OK 8/15*         	| MPL-FIXED #1836* 	|           	|
 | USBVCP PicoC         	| MPL-OK 8/12-8/15     	| MPL-OK #1810  | N/A        	|
 | Rcvr PWM              | N/A                   | VAR-OK 8/15   | N/A           |
 | Rcvr PPM             	| MPL-OK 8/11-8/15    	| SG-OK 8/15    |           	|
 | Flexi I2C            	|               	|          	| N/A       	|
 | SBUS                 	|               	| SG-OK 8/15   	| N/A          	|
-| PicoC                	| MPL-OK 8/12       	| SG- FIXED #1801 | N/A        	|
+| PicoC                	| MPL-OK 8/12       	| SG- FIXED #1801* | N/A        	|
 | DSM                  	| MPL-OK NEXT         	| VAR-OK 8/15	| N/A          	|
-| Combridge           	| MPL-OK 8/15*         	| MPL-FIXED #1836 |           	|
+| Combridge           	| MPL-OK 8/15*         	| MPL-FIXED #1836* |           	|
 | GPS                  	| MPL-OK 8/12    	| SG-OK 8/15  	|           	|
 | MavLink              	| MPL-OK NEXT    	|          	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
