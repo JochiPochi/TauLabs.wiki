@@ -6,11 +6,11 @@ Tau Labs now offers basic support for the [OpenNaze rev. 4](https://github.com/B
 - GCS telemetry on USB/UART1
 - SyncPWM and FastPWM (Oneshot)
 - Autotune
+- UART on receiver pins
+- Serial receivers
 
 ##Currently Unsupported
 - ADC
-- UART on receiver pins
-- Serial receivers
 - Barometer
 - Magnetometer
 
@@ -22,14 +22,9 @@ usermod -a -G dialout user
 
 ##Flashing
 ###Entering Bootloader Mode
-The GCS is not yet capable of flashing Naze boards. A python script is provided to put the board into bootloader mode (ST Microelectronics bootloader, not Tau Labs bootloader) if it already has Tau Labs loaded. The python script can be used with Tau Labs firmware:
-```
-> python ./python/doiap.py -s -b 57600 /dev/ttyUSB0
-3
-1122
-2233
-3344
-```
+####Tau Labs Already On Board
+Connect the board to GCS, go to the Firmware tab and click halt. The board will enter bootloader mode (all three LEDs on solid). See the Flashing Firmware instructions below.
+####Initial Tau Labs Flash
 To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded.
 ###Flashing Firmware
 ####Building firmware from source
