@@ -9,7 +9,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-07-13 | 2015-07-13 | Work begins |
 | 2015-08-09 | 2015-08-08 | Deadline for high risk PRs to be opened |
 | 2015-08-16 | 2015-08-14 | Tagging of high-priority issues for this release complete |
-| 2015-08-31 |  | Feature freeze: all functional work must merge before this date |
+| 2015-08-31 | 2015-09-01 | Feature freeze: all functional work must merge before this date |
 | 2015-09-05 |  | Production of first snapshot build for widespread test |
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
@@ -47,6 +47,4 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 
 # Known new issues / regression in Next branch
 
-* Packaging on OSX
 * QT 5.5 UI regressions / GCS crashes
-* PFD GPS satellite count, still not happy
