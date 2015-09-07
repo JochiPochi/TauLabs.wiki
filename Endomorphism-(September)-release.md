@@ -30,11 +30,11 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * 180-ish size laser cut acrylic, Naze32 clone (eMax Skyline32) (MPL)
   * Not flown yet
 * Vtail, 285mm, Sparky1 (pug)
-  * Sbus; Tested Acro, Leveling, Horizon, AH
+  * Sbus; Tested Autotune, Acro, Leveling, Horizon, AH, BT telemetry
 * XQuad, 480mm, Sparky2 (pug)
-  * PPM; Tested Leveling, AH, PH, RTH, Pipxtreme
+  * PPM; Tested Autotune, Leveling, AH, PH, RTH, Pipxtreme telemetry
 * XQuad, 700mm, Quanton (pug)
-  * PPM; Tested Acro, Leveling, AH, PH, RTH
+  * PPM; Tested Autotune, Acro, Leveling, AH, PH, RTH, Xbee telemetry
 
 # Test matrix for 1759
 
