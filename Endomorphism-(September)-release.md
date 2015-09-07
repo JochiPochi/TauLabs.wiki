@@ -14,6 +14,22 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
 
+## Potential snapshot-1 8515a25c
+
+### Vehicles
+
+* Tricopter; Hobbyking X900; Quanton (MPL)
+** Default tuning good, surprisingly!
+** Flown so far: Leveling, Rate, Autotune
+** SBus, GPS interfaces verified in flight
+* Quadcopter, 500-ish size with DJI arms, Sparky2 (MPL)
+** Flown so far: Leveling, PosHold, RTH
+** PPM, GPS
+* 180-ish size laser cut acrylic, RevoMini
+** Not flown yet
+* 180-ish size laser cut acrylic, Naze32 clone (eMax Skyline32)
+** Not flown yet
+
 # Test matrix for 1759
 
 - [x] DSM on CC - via Varcht
