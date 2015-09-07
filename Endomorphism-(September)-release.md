@@ -50,7 +50,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | DSM                  	| MPL-OK NEXT         	| VAR-OK 8/15	| N/A          	|
 | Combridge           	| MPL-OK 8/15*         	| MPL-FIXED #1836* |           	|
 | GPS                  	| MPL-OK 8/12    	| SG-OK 8/15  	|           	|
-| MavLink              	| MPL-OK NEXT    	|          	| N/A          	|
+| MavLink              	| MPL-OK NEXT    	| SG-OK 8/15  	| N/A          	|
 | LightTelemetry       	|               	|          	| N/A       	|
 | Radio         	| MPL-OK 8/11          	|          	| MPL-OK 8/11b	|
 | Radio (openlrs)	|               	|          	| N/A          	|
