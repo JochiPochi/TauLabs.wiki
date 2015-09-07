@@ -25,9 +25,9 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 * Quadcopter, 500-ish size with DJI arms, Sparky2 (MPL)
   * Flown so far: Leveling, PosHold, RTH
   * PPM, GPS
-* 180-ish size laser cut acrylic, RevoMini
+* 180-ish size laser cut acrylic, RevoMini (MPL)
   * Not flown yet
-* 180-ish size laser cut acrylic, Naze32 clone (eMax Skyline32)
+* 180-ish size laser cut acrylic, Naze32 clone (eMax Skyline32) (MPL)
   * Not flown yet
 
 # Test matrix for 1759
