@@ -14,7 +14,19 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
 
-## Potential snapshot-1 8515a25c
+## Potential snapshot-1 8515a25c / e0d3d513
+
+(Only change is packaging/artifacts).
+
+### Build artifacts
+
+http://jar.lyle.org/~mlyle/e0d3d513/
+
+Use these, not the ones on Jenkins.
+
+- [ ] Verified on amd64-linux
+- [ ] Verified on Windows
+- [ ] Verified on Mac OS X
 
 ### Vehicles
 
