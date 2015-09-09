@@ -24,8 +24,8 @@ http://jar.lyle.org/~mlyle/e0d3d513/
 
 Use these, not the ones on Jenkins.
 
-- [ ] Verified on amd64-linux
-- [ ] Verified on Windows
+- [x] Verified on amd64-linux
+- [x] Verified on Windows
 - [ ] Verified on Mac OS X
 
 ### Vehicles
