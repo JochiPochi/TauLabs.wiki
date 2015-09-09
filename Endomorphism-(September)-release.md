@@ -26,7 +26,7 @@ Use these, not the ones on Jenkins.
 
 - [x] Verified on amd64-linux
 - [x] Verified on Windows
-- [ ] Verified on Mac OS X
+- [x] Verified on Mac OS X
 
 ### Vehicles
 
