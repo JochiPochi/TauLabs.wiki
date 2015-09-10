@@ -4,6 +4,8 @@ This page describes the procedures for setting up a Linux machine to compile _Ta
 
 ## Prerequisites ##
 
+### Ubuntu/Debian ###
+
 Make sure your package manager is up to date
 
 	sudo apt-get update
@@ -19,6 +21,12 @@ If you are running a 64-bit version of Ubuntu, you'll also need to install 32-bi
 If it says 'x86_64' then you have a 64-bit install and you need to run this:
 
 	sudo apt-get install ia32-libs
+
+### Fedora ###
+
+        sudo dnf install libstdc++.i686 arm-none-eabi-binutils-cs gcc-c++ ccache
+
+You may need to replace "dnf" by "yum" if you're using an older or newer version.
 
 ## Creating a workspace directory ##
 
