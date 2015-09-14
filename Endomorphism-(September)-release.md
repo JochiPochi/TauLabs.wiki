@@ -14,39 +14,13 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-19 |  | Creation of release branch; work begins on following release in next |
 | 2015-09-26 |  | Nominal ship date |
 
-## Potential snapshot-1 8515a25c / e0d3d513
+# Snapshot-1 / RC1 2634cd19 
 
-(Only change is packaging/artifacts).
-
-### Build artifacts
-
-http://jar.lyle.org/~mlyle/e0d3d513/
-
-Use these, not the ones on Jenkins.
-
-- [x] Verified on amd64-linux
-- [x] Verified on Windows
-- [x] Verified on Mac OS X
-
-### Vehicles
-
-* Tricopter; Hobbyking X900; Quanton (MPL)
-  * Default tuning good, surprisingly!
-  * Flown so far: Leveling, Rate, Autotune
-  * SBus, GPS interfaces verified in flight
-* Quadcopter, 500-ish size with DJI arms, Sparky2 (MPL)
-  * Flown so far: Leveling, PosHold, RTH
-  * PPM, GPS, Pipxtreme telemetry
-* 180-ish size laser cut acrylic, RevoMini (MPL)
-  * Not flown yet
-* 180-ish size laser cut acrylic, Naze32 clone (eMax Skyline32) (MPL)
-  * Not flown yet
-* Vtail, 285mm, Sparky1 (pug)
-  * Sbus; Tested Autotune, Acro, Leveling, Horizon, AH, BT telemetry
-* XQuad, 480mm, Sparky2 (pug)
-  * PPM; Tested Autotune, Leveling, AH, PH, RTH, Pipxtreme telemetry
-* XQuad, 700mm, Quanton (pug)
-  * PPM; Tested Autotune, Acro, Leveling, AH, PH, RTH, Xbee telemetry
+- Forum post: http://forum.taulabs.org/viewtopic.php?t=888&p=7119#p7119
+- Artifacts
+  - http://jenkins.taulabs.org/artifacts/taulabs_next_20150912_125701_2634cd19af_win32.exe
+  - http://jenkins.taulabs.org/artifacts/taulabs_next_20150912_125701_2634cd19af_linux_i686.tar.xz
+  - http://jenkins.taulabs.org/artifacts/taulabs_next_20150912_125701_2634cd19af_linux_amd64.tar.xz
 
 # Test matrix for 1759
 
