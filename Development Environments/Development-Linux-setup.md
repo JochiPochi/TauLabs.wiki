@@ -28,6 +28,12 @@ If it says 'x86_64' then you have a 64-bit install and you need to run this:
 
 You may need to replace "dnf" by "yum" if you're using an older or newer version.
 
+Other packages needed to build "make standalone" on Fedora:
+
+        sudo dnf install libusb-devel qt5-qtdeclarative-devel qt5-qtimageformats qt5-qtserialport-devel qt5-qtsvg-devel qt5-qtxmlpatterns-devel SDL-devel systemd-devel zlib-devel
+
+Currently "make package" always tries to build a Debian package under Linux. I hope I can further investigate the make scripts to provide a solution for other distributions and ban the deb packing to deb based distributions.
+
 ## Creating a workspace directory ##
 
 You'll need to chose a directory that will hold your entire workspace. The following instructions assume that you've chosen `~/code` as the workspace directory. Your workspace directory can be anywhere but typically you will want to put it somewhere within your home directory for easier access.
@@ -198,4 +204,3 @@ Download, build and install the openocd tools:
 	make openocd_install
 
 The openocd tools will be installed into ./tools/openocd within your Tau Labs work space.
-
