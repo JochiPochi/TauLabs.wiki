@@ -8,13 +8,6 @@ He also resells through these distributors:
 
 <img src="images/sparky2-inarray.jpg" height=400 />
 
-## Software
-Here is the latest software for Sparky2:
- * [Windows](https://www.dropbox.com/s/0hghbndlgaac638/TauLabs-20150514-ee6b6b6b-install.exe)
- * [OSX](https://www.dropbox.com/s/c8y7jvnjkd49s4x/taulabs_next-20150514-b9665ae8.dmg)
- * [Linux 64bit](https://www.dropbox.com/s/kfem0swupxbreu6/taulabs_next_20150514_133516_b9665ae807_linux_amd64.tar.xz)
-
-
 ## Features
 * Runs Tau Labs (of course ;-). Same great flight performance you've come to expect and standard features.
 Open source hardware! (also of course) 
