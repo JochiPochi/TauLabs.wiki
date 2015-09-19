@@ -23,6 +23,14 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
   - http://jenkins.taulabs.org/artifacts/taulabs_next_20150912_125701_2634cd19af_linux_i686.tar.xz
   - http://jenkins.taulabs.org/artifacts/taulabs_next_20150912_125701_2634cd19af_linux_amd64.tar.xz
 
+# RC2 16a16ad3
+- Forum post: http://forum.taulabs.org/viewtopic.php?t=900&p=7179#p7179
+- Artifacts
+  - Win32: http://jenkins.taulabs.org/artifacts/taulabs_next_20150919_011347_16a16ad392_win32.exe
+  - MacOSX: http://jar.lyle.org/~mlyle/TauLabs-20150919-16a16ad3.dmg
+  - Linux-i686: http://jenkins.taulabs.org/artifacts/taulabs_next_20150919_011347_16a16ad392_linux_i686.tar.xz
+  - Linux-amd64: http://jenkins.taulabs.org/artifacts/taulabs_next_20150919_011347_16a16ad392_linux_amd64.tar.xz
+
 # Test matrix for 1759
 
 - [x] DSM on CC - via Varcht
