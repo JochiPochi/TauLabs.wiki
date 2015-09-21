@@ -43,3 +43,5 @@ Pin|     |Sensor
 2  | nc  | 
 3  | PC1 |ADC0 (current)
 4  | PC2 |ADC1 (voltage)
+
+Revo supports OpenLRS with its onboard radio.
