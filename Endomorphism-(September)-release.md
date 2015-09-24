@@ -2,6 +2,8 @@
 
 On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/releases/tag/20150713).  This is the page that summarizes work on the next release cycle, aimed to be nominally 2.5 months long.  The release is codenamed 'endomorphism' (name offered by @solidgoldbomb)  This is to avoid issues where a release has been named something like "September release" in the past and then things got confusing when it didn't ship in September.
 
+The release shipped on 2015-09-24, and can be found at: https://github.com/TauLabs/TauLabs/releases/tag/20150922 .  The next release is [Pyreneus](Pyreneus-release).
+
 ## The nominal schedule
 
 | Date&nbsp;(scheduled) | Date&nbsp;(actual) | Milestone |
@@ -13,7 +15,7 @@ On 2015-07-13, Tau Labs shipped a [release](https://github.com/TauLabs/TauLabs/r
 | 2015-09-05 | 2015-09-13 | Production of first snapshot build for widespread test  2634cd19|
 | | 2015-09-19 | Production of second snapshot build for widespred test 16a16ad3 |
 | 2015-09-19 | 2015-09-21 | Creation of release branch; work begins on following release in next |
-| 2015-09-26 |  | Nominal ship date |
+| 2015-09-26 | 2015-09-24| Nominal ship date (release taged 20150922) |
 
 # Snapshot-1 / RC1 2634cd19 
 
