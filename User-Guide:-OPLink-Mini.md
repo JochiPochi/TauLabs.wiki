@@ -24,18 +24,6 @@ for Revo: navigate to /flight/revomini, select fw_revomini.tlfw<br>
 ![](http://www.klick-punkte.info/download/taulabs/tl_oplm_config_04.png)
 <br><br>
 
-
-* Go to the object browser and navigate to settings/OPLinkSettings, and set<br>
-Coordinator = True (for the modem that will be connected to GCS)<br>
-Coordinator = False (for the modem that will be connected to the flight controller)<br>
-UAVTalk = True (not sure if this is necessary)<br>
-MaxRFPower = xxx (power setting according to the laws of your country, < 10 mW for Europe)
-![](http://www.klick-punkte.info/download/taulabs/tl_oplm_config_05.png)<br>
-![](http://www.klick-punkte.info/download/taulabs/tl_oplm_config_06.png)
-<br><br>
-
-
-For OPLinks, a new tab will appear in the main configuration view. Settings can also be done there.
-
+* From the pull-down wizard, select "RFM 22 bind wizard" and follow the directions there.
 
 OPLink Mini obtainable from [http://store.openpilot.org/](http://store.openpilot.org/)
