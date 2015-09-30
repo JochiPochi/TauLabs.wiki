@@ -25,7 +25,7 @@ usermod -a -G dialout user
 ####Tau Labs Already On Board
 Connect the board to GCS, go to the Firmware tab and click halt. The board will enter bootloader mode (all three LEDs on solid). See the Flashing Firmware instructions below.
 ####Initial Tau Labs Flash
-To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded.
+To flash Tau Labs initially you will need to put it into bootloader mode by another method, either by shorting the "Boot" pads on startup, or sending the character "R" via serial if Baseflight is loaded (on *nix `echo -n "R" > /dev/ttyUSB0`).
 ###Flashing Firmware
 ####Building firmware from source
 ```
