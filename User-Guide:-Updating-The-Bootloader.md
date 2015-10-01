@@ -14,7 +14,7 @@ The basic process is:
 Sometimes bad things happen and the bootloader gets damaged, e.g. you don't wait for the bootloader updater to finish, or the board becomes disconnected while the bootloader updater is running. You can repair the bootloader using the USB or serial interface as described in this section, or using a debugger as described in the OpenOCD section.
 
 ## F1 Boards
-CopterControl/CC3D, Naze.
+CopterControl/CC3D, PipXtreme/TauLink.
 
 *incomplete*
 
