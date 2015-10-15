@@ -3,7 +3,7 @@ The bootloader is what allows you to upgrade your firmware at any time. From tim
 # Updating The Bootloader Using GCS
 *incomplete*
 The basic process is:
-* Flash bu_<target>.tlfw using GCS,
+* Flash `bu_<target>.tlfw` using GCS,
 * boot the board,
 * wait for LED to stop pulsing on board,
 * wait some more,
