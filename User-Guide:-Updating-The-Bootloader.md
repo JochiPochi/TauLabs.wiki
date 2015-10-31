@@ -25,7 +25,7 @@ You can either install dfu-util using the Tau Labs toolchain using the command `
 
 The command to flash the bootloader is:
 ```
-[tools/dfu-util/bin/]dfu-util -R -a 0 -s 0x08000000 -D bl_<target>.bin
+[tools/dfu-util/bin/]dfu-util -d 0483:df11 -R -a 0 -s 0x08000000 -D bl_<target>.bin
 ```
 ### DfuSe
 http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916
