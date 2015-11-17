@@ -6,7 +6,7 @@ Git - http://git-scm.com/downloads
 
 Python 2.7.4 - http://www.python.org/download/releases/2.7.4/
 
-Qt 5.5.x - https://www.qt.io/download-open-source/ (as of 13 Jul 2015 on next) (use version with MinGW included, and make sure you check it on installation)
+Qt 5.5.0 - https://www.qt.io/download-open-source/ (as of 13 Jul 2015 on next) (use version with MinGW included, and make sure you check it on installation)
 
 DD - http://www.chrysocome.net/downloads/dd-0.6beta3.zip
 
