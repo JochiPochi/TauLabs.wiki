@@ -1,0 +1,2 @@
+- Standard servo
+- digital servo (333Hz)
