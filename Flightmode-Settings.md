@@ -12,7 +12,7 @@ This means the fairly typical thing for what Acro mode is called. The roll and p
 
 ### AcroPlus (Acro+)
 
-AcroPlus on Roll, AcroPlus on Pitch with Rate on Yaw. See below for details on AcroPlus.
+AcroPlus on both Roll and Pitch with Rate on Yaw. See [below](https://github.com/TauLabs/TauLabs/wiki/Flightmode-Settings#acroplus) for details on AcroPlus.
 
 ### Leveling
 
