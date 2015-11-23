@@ -12,7 +12,7 @@ This means the fairly typical thing for what Acro mode is called. The roll and p
 
 ### AcroPlus (Acro+)
 
-Roll and Pitch are set to a stabilization mode based on Rate featuring stick and multiplier based Gyro Suppression similar to other flight controllers "PID controllers" like MultiWii Rewrite in Cleanflight, as well as our MWRate. The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". Instead of AxisLock on Yaw like Acro, Rate stabilization is used.
+AcroPlus on Roll, AcroPlus on Pitch with Rate on Yaw. See below for details on AcroPlus.
 
 ### Leveling
 
@@ -56,6 +56,10 @@ No stabilization on this axis. Inputs are directly passed to outputs.
 ### Rate: 
 TauLabs will aim for a target rate of turn around the axis. This target is defined by the manual control. When the manual control is neutral, TauLabs will try to maintain zero rotation.
 E.g. on a multirotor, in "rate mode", the angle of the elevation/aileron sticks determines the rate of change of the pitch and roll axis. If you let go and return to a neutral position, the airframe will keep going in that (possibly inverted) direction. It's up to the pilot to return the craft to level, so it behaves like a "real" aircraft.
+
+
+### AcroPlus:
+Stabilization mode based on Rate inner loop featuring stick and multiplier based Gyro Suppression similar to other flight controllers "PID controllers" like MultiWii Rewrite in Cleanflight, as well as our MWRate. The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". Instead of AxisLock on Yaw like Acro, Rate stabilization is used.
 
 ### Attitude: 
 TauLabs will aim for a target attitude. This target is defined by the manual control. When the manual control is neutral, TauLabs will steer towards level flight. This applies an offset (from TrimAnglesSettings) to the requested attitude. For details on how to trim this go [[here|Level-triming]]
