@@ -59,7 +59,12 @@ E.g. on a multirotor, in "rate mode", the angle of the elevation/aileron sticks 
 
 
 ### AcroPlus:
-Stabilization mode based on Rate inner loop featuring stick and multiplier based Gyro Suppression similar to other flight controllers "PID controllers" like MultiWii Rewrite in Cleanflight, as well as our MWRate. The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor".
+Stabilization mode based on Rate inner loop featuring stick and multiplier based Gyro Suppression such as, but not limited to:
+- OpenPilot Rate with AcroPlus/~~PiroComp/CruiseControl~~ etc.
+- CleanFlight MultiWii Rewrite
+- TauLabs MWRate / MultiWii Rate
+
+The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". The name of the configuration UAVO was preserved to pay homage to the OpenPilot project's implementation.
 
 ### Attitude: 
 TauLabs will aim for a target attitude. This target is defined by the manual control. When the manual control is neutral, TauLabs will steer towards level flight. This applies an offset (from TrimAnglesSettings) to the requested attitude. For details on how to trim this go [[here|Level-triming]]
