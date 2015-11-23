@@ -12,7 +12,7 @@ This means the fairly typical thing for what Acro mode is called. The roll and p
 
 ### AcroPlus (Acro+)
 
-Roll and Pitch are set to a stabilization mode based on Rate featuring stick and multiplier based Gyro Suppression similar to other flight controllers "PID controllers" like MultiWii Rewrite, as well as our MultiWii Rate Roll/PitchRate. The default Gyro Suppression is 40%. It is currently not exposed under any UI panel and only available under the StabilizationSettings.AcroInsanityFactor UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". Instead of AxisLock on Yaw like Acro, Rate stabilization is used.
+Roll and Pitch are set to a stabilization mode based on Rate featuring stick and multiplier based Gyro Suppression similar to other flight controllers "PID controllers" like MultiWii Rewrite in Cleanflight, as well as our MWRate. The default Gyro Suppression is 40%, configured with the `StabilizationSettings.AcroInsanityFactor` UAVO or BrainFPV OSD Menu under Stick Scaling / Expo "Acro Insanity Factor". Instead of AxisLock on Yaw like Acro, Rate stabilization is used.
 
 ### Leveling
 
