@@ -19,7 +19,7 @@ Open source hardware! (also of course)
 * FrSky Telemetry support for either [Sensor Hub](https://vimeo.com/124118272) or [S.Port](https://vimeo.com/124182780) style receivers.
 * Four buffered outputs to drive either LEDs (indicate flight status) or brushed motors. I'm really excited to have different colored LED strips turn on to indicate the direction it is facing relative to home.
 * DAC output for VTX audio telemetry. I'd like to be able to add some prerecorded audio sounds so the headphones can provide useful information for FPV.
-* Dual analog input for voltage and current monitoring. The DAC output can also be used as an analog input.
+* Dual analog output for voltage and current monitoring. The DAC output can also be used as an analog output.
 * CAN Bus which is very useful for talking to external devices like the brushless gimbal to coordinate POI tracking or control the gimbal pitch from transmitter. Also CAN enabled ESCs are coming out which will allow serious improvements in flight quality (**no support currently implemented**).
 * Full sensor suite of course. MS5611 baro and MPU-9250 combined gyro/accel/mag. I was really conflicted on switching from the MPU-9150 to the MPU-9250. However, being able to utilize an SPI bus which is much better handled on the processor side made it worthwhile.
 * Optional single sided assembly - the necessary things to fly are all on the top of the board. The bottom has the CAN bus connector, RFM22b, antenna, external LED drivers. So if you just want a more powerful flight controller with more memory and CPU over Sparky it's still single sided.
