@@ -1,6 +1,9 @@
 # Sparky2
 
 **Sparky2 is now available**
+
+Be aware, boards from vendors not listed here have been found to use out of spec components and have worse performance, especially for the barometer.
+
 Hawkeye is an authorized manufacturer of Sparky2. His store is available here: http://www.hobbiesfly.com/taulabs-sparky2-0.html
 He also resells through these distributors:
  * **Directly in the US** http://www.multirotorsuperstore.com/controllers/controllers-by-firmware/taulabs.html
