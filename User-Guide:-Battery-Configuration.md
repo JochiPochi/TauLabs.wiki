@@ -10,9 +10,9 @@
 
 ![Battery configuration](images/battery-configuration.png)
 
-Sensor|Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset
--------------------------|-------------|-------------|-------------|-------------
-[AttoPilot 180A](https://www.sparkfun.com/products/10644) | 63.69      |  -0,15    | 18.30       | -0,6         
-[AttoPilot 90A](https://www.sparkfun.com/products/9028)   | 63.69        | -0,15       |36.60        | -0,6      
-[RCTimer 90 A](http://www.rctimer.com/product_861.html)   | 63.69        | -0,15       |36.60        | -0,6      
-
+Sensor|Voltage Factor mV/Volt|Voltage Offset V|Current Factor mV/Amp|Current Offset|Tested FC
+-------------------------|-------------|-------------|-------------|-------------|-------------
+[AttoPilot 180A](https://www.sparkfun.com/products/10644) | 63.69      |  -0,15    | 18.30       | -0,6         |
+[AttoPilot 90A](https://www.sparkfun.com/products/9028)   | 63.69        | -0,15       |36.60        | -0,6      |
+[RCTimer 90A](http://www.rctimer.com/product_861.html)   | 63.69        | -0,15       |36.60        | -0,6      |
+[Micro HKPilot Mega PDB, BEC and 4S Volt/60A AMP Sensor](http://www.hobbyking.com/hobbyking/store/__74645__)  | 100.00 | -0.019 | 57.50  | -0.9575 | BrainFPV
