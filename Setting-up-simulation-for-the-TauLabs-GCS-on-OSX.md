@@ -20,7 +20,7 @@ On to the setup steps:
   * `make sim_posix_revolution_clean && make sim_posix_revolution`
  11. let it run if all goes well it should finish after a few minutes
  12. Run the simulator
- 13. Type: `./build/sim_posix_revolution/sim_posix_revolution.elf`
+ 13. Type: `./build/sim_posix/sim_posix.elf`
 
 Next you need to launch the TauLabs GCS
  1. Get it [TauLabs GCS](https://github.com/TauLabs/TauLabs/releases)
