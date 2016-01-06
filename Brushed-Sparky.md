@@ -21,7 +21,7 @@ For development history and additional information see [this](http://buildandcra
 
 # Configuration
 1. Connect to GCS.
-1. Import (File->Import Settings) [this](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/brushedsparky-20140428.uav) configuration file. Click save to flash.
+1. Import (File->Import Settings) [this](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/brushedsparky-20160106.uav) configuration file. Click save to flash.
 1. Power cycle the board.
 1. Import and save again.
 1. Select your VTX channel in the hardware configuration page.
