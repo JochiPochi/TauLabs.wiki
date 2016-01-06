@@ -20,6 +20,7 @@ For development history and additional information see [this](http://buildandcra
 1. Solder power cable to the back, compatible with whichever batteries you use. Many of the 1S batteries are Walkera style connectors.
 
 # Configuration
+1. Download [Endomorphism-Bugfix](https://github.com/TauLabs/TauLabs/releases/tag/20151123) and use the firmware with [two small fixes for OpenLRS](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/fw_brushedsparky_endofix.tlfw)
 1. Connect to GCS.
 1. Import (File->Import Settings) [this](https://raw.githubusercontent.com/wiki/TauLabs/TauLabs/files/brushedsparky-20160106.uav) configuration file. Click save to flash.
 1. Power cycle the board.
