@@ -40,7 +40,7 @@ Pin|          | Rx |SPI2     |TIM      |USART     |CAN2
 Pin|     |Sensor 
 --:| :-- |:--
 1  | GND |GND 
-2  | nc  | 
+2  | NC/VCC_UNREG | Not Connected or VCC (could be found on Chinese boards)
 3  | PC1 |ADC0 (current)
 4  | PC2 |ADC1 (voltage)
 
