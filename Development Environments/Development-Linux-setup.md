@@ -145,7 +145,7 @@ If groud does not exist create it and try again the above step
 
 Disconnect all flight controller boards from your PC and run these commands:
 
-	sudo cp package/linux/deb_common/taulabs.udev /etc/udev/rules.d/45-taulabs-permissions.rules
+	sudo cp package/linux/deb/_package.udev /etc/udev/rules.d/45-dronin-permissions.rules
 	sudo udevadm control --reload-rules
 
 ## Building GCS ##
