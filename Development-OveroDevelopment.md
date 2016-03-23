@@ -34,7 +34,7 @@ Set up to build for the taulabs-datalogger platform:
     # Add the full path of the meta-taulabs-datalogger layer into the BBLAYERS list
     # e.g     /home/ssheldon/yocto/poky/meta-taulabs-datalogger \
     # Note the "\" at the end of the line for continuation
-    
+
 	vi conf/local.conf
     # Set MACHINE = "taulabs-datalogger" at the end of the MACHINE =? list
 	# Set PACKAGE_CLASSES = "package_deb"
