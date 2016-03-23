@@ -80,7 +80,7 @@ Install prerequisites:
 
 Debian/Ubuntu users will likely need to install at least these prerequisites.  When you run bitbake in the next step, it will notify you of any additional missing components.  You'll need to install those and re-run the bitbake command.
 
-    sudo apt-get install diffstat gawk chrpath
+    sudo apt-get install diffstat gawk chrpath texinfo
 
 Start the build:
 
