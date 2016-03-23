@@ -23,6 +23,7 @@ Get the metadata for yocto and the taulabs-datalogger build
     cd ~/yocto
     git clone git://git.yoctoproject.org/poky.git
     cd poky   # make sure the clone is done inside the "poky" directory
+    git checkout dylan # this is the release that is compatible with our overlay
     git clone git@github.com:TauLabs/meta-taulabs-datalogger.git
     source ./oe-init-build-env
 
