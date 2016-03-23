@@ -107,13 +107,9 @@ This will download the large QT installer, and will run it with all of the right
 
 Install development libraries and tools:
 
-	sudo apt-get install libglib2.0-dev libSM-dev libxrender-dev libfontconfig1-dev libxext-dev libusb-dev libphonon-dev
+	sudo apt-get install libglib2.0-dev libSM-dev libxrender-dev libfontconfig1-dev libxext-dev libusb-1.0-0-dev libphonon-dev
 
 This may give a warning that there is no phonon backend, which can be ignored.
-
-Mint needs libusb 1.0.0 instead of libusb 0.1
-
-	sudo apt-get install libusb-1.0-0-dev
 
 The GCS software also depends on the Simple DirectMedia Layer (SDL) so you'll need to install the development versions of that set of libraries in order to build the GCS.
 
