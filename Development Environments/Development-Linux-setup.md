@@ -101,9 +101,13 @@ This will download the large QT installer, and will run it with all of the right
 
 **Note:** You must accept all defaults to get the right things installed in the right place, except for the installation directory - **enter the path as prompted by the install script**. You don't have to let it run QT Creator at the end.
 
+Maybe you need 
+`sudo apt-get install libglu1-mesa-dev`
+with QT 5.5.
+
 ### Installing Extra Dependencies Required by the GCS ###
 
-#### Ubuntu 12.04 (Lucid) (and also Mint 12) Installation ####
+#### Ubuntu (12+) (and also Mint) Installation ####
 
 Install development libraries and tools:
 
