@@ -6,8 +6,7 @@ Be aware, boards from vendors not listed here have been found to use out of spec
 
 Hawkeye is an authorized manufacturer of Sparky2. His store is available here: [http://www.hobbiesfly.com/taulabs-sparky2-0.html](http://www.hobbiesfly.com/taulabs-sparky2-0.html).
 He also resells through these distributors:
- * **Directly in the US** http://www.multirotorsuperstore.com/controllers/controllers-by-firmware/taulabs.html
- * http://www.fpvmodel.com/taulabs-sparky2-0-flight-controller_g954.html
+ * **Directly in the US** http://www.fpvmodel.com/taulabs-sparky2-0-flight-controller_g954.html
 
 <img src="images/sparky2-inarray.jpg" height=400 />
 
