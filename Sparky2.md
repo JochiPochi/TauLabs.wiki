@@ -41,6 +41,7 @@ Top connectors:
 * Rcvr: USART6. Convenient connection for receivers with selectable power between external power or 3.3V. PPM, S.Bus, DSM, HOTT. **NOTE: because of the XOR on this port to support inverter protocols like SBus it is not possible to send a DSM Bind pulse with the receiver port**
 * Analog: current, voltage, RSSI or DAC output
 * Servo outputs: 6 PWM headers. capable of traditional PWM or OneShot.
+* SBL: Bootloader pads. Short them to enter DFU mode for firmware flashing.
 
 Bottom connectors:
 * Radio: U.Fl. header for RFM22b module. Typically 433 MHz module. Either use a [U.Fl whip connector](http://www.digikey.com/product-detail/en/66089-0406/1173-1021-ND/3069143)
